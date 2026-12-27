@@ -5,7 +5,7 @@ reading along. So every work in it was chosen on purpose, in two steps: rules fi
 person looking at every picture. Both steps are in this repository and are re-applied on every
 build (`tools/build.mjs`), so the set can be checked and changed.
 
-**The result:** 183 works out of Wunderkammer's 3,482, in twelve rooms.
+**The result:** 180 works out of Wunderkammer's 3,482, in twelve rooms.
 
 ## Where the works come from
 
@@ -17,8 +17,8 @@ The grown-ups' corner shows them, with the links.
 
 | Source | Works | Image licence |
 |---|---|---|
-| The Metropolitan Museum of Art | 114 | CC0 |
-| Art Institute of Chicago | 51 | CC0 |
+| The Metropolitan Museum of Art | 112 | CC0 |
+| Art Institute of Chicago | 50 | CC0 |
 | Wikidata and Wikimedia Commons | 14 | public domain (per file) |
 | Rijksmuseum | 4 | Public Domain Mark |
 
@@ -26,7 +26,7 @@ This follows Wunderkammer's digital rules, which show public-domain images as th
 them. The tabletop edition is stricter: it prints only the Met and the AIC (CC0), and left the
 Rijksmuseum's Public Domain Mark and Commons out pending a decision. To do the same here, set
 `LICENCES` in `tools/curate.mjs` to `['CC0']`: the set loses 15 works (4 Rijksmuseum, 11 Commons)
-and every room keeps enough.
+and every room keeps enough (the fewest: six works, for the dragons, the horses and music).
 
 ## Step 1: the rules (`tools/curate.mjs`)
 
@@ -83,34 +83,35 @@ teapot", "a vase"), or greeted with "Look!".
 ## Step 2: looking at every picture
 
 All 512 candidates were looked at, 36 to a contact sheet (`tools/sheets.py`), with their number,
-id, word and rooms under each. Then the works kept were looked at again, room by room, and in
-the game itself. **329 were taken out** (`curation/review.tsv`, each with its reason):
+id, word and rooms under each. Then the works kept were looked at again, room by room, in
+the game itself, and after the context-free reviewer's reading of the screenshots. **332 were taken out** (`curation/review.tsv`, each with its reason):
 
-- **unsuitable** (62): death (dead game and fish in still lifes, the cast of a body at Pompeii,
+- **unsuitable** (64): death (dead game and fish in still lifes, the cast of a body at Pompeii,
   a calavera broadside, a funerary lekythos, an effigy, vultures, ancestor portraits made for
   veneration of the dead); sacred or ritual (votive figures from sanctuaries, a temple bell with
   a deity, conch trumpets, ceremonial rattles and drums, a prayer niche and a prayer rug, a Zen
   priest, a dotaku); violence and weapons (actors and officials with swords, knights and riders
   in armour, a horseman trampling a man, a ledger drawing of a war party); frightening (a roaring
   lion's head, a fierce tiger, stern faces, Manet's raven for Poe's The Raven, human-headed
-  guardians); nudity; cups carved from rhinoceros horn;
-- **unclear for a child of four** (267): too small, too faint, too dark, too crowded; grey
+  guardians); nudity; cups carved from rhinoceros horn; smoke over ships that could be cannon fire; a broken
+  conch that looks faintly like a skull;
+- **unclear for a child of four** (268): too small, too faint, too dark, too crowded; grey
   engravings and studio photographs; pages of writing; and works whose word did not match the
   picture (a cabinet named for a butterfly no one can see, carpets whose flowers are only a
-  pattern, celadons whose flowers are too faint).
+  pattern, celadons whose flowers are too faint, a melon-shaped teapot in the fruit room).
 
-The review also corrected 16 works' rooms or words (`curation/fixes.tsv`): a boy riding a sheep
+The review also corrected 18 works' rooms or words (`curation/fixes.tsv`): a boy riding a sheep
 is not in the flower room, a round view of the sea is "the sea", not "a ship".
 
 ## The rooms and their works
 
 | Room | Works | | Room | Works |
 |---|---|---|---|---|
-| Animals | 32 | | Fruit | 15 |
+| Animals | 31 | | Fruit | 14 |
 | Birds | 25 | | Music | 7 |
-| Horses | 8 | | Faces and friends | 40 |
+| Horses | 6 | | Faces and friends | 40 |
 | Dragons and magic creatures | 6 | | Red | 22 |
-| The sea and boats | 15 | | Blue | 13 |
+| The sea and boats | 12 | | Blue | 13 |
 | Flowers and butterflies | 41 | | Yellow and gold | 26 |
 
 A work can be in more than one room (a blue bowl with a bird). A room needs more works than its

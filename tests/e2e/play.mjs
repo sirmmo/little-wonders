@@ -120,6 +120,7 @@ async function run(dev, lang) {
   if (wrong) {
     await move(page, dev, wrong.id, wrong.i, 'drag');
     await page.waitForTimeout(500);
+    check(await page.locator('#rooms .room.show-me').count() >= 1, `${tag}: after a miss, the right room lights up`);
     await page.screenshot({ path: `${OUT}${tag}-3-floats-back.png` });
     await idle(page);
     const after = await page.evaluate(() => ({ basket: window.__kids.st.basket, turn: window.__kids.st.turn, played: window.__kids.played.slice(-4) }));
@@ -155,10 +156,12 @@ async function run(dev, lang) {
       stories++;
     }
     await idle(page);
-    await page.waitForTimeout(450);
+    if (step === 0) { await page.waitForSelector('.turn-moment', { timeout: 3000 }).catch(() => {}); await page.waitForTimeout(350); await page.screenshot({ path: `${OUT}${tag}-4b-turn-moment.png` }); }
+    await page.waitForTimeout(1600);
     const now = await page.evaluate(() => ({ stars: window.__kids.st.stars, turn: window.__kids.st.turn, token: document.querySelector('#turn .token')?.dataset.player }));
     turnsSeen.add(now.token);
     if (step === 0) check(now.turn !== next.turn && now.token === 'bear', `${tag}: after the fox's move, "your turn, bear!"`);
+    if (step === 0) check(await page.evaluate(() => window.__kids.said.some((t) => /bear|orso/i.test(t))), `${tag}: the bear's turn is announced`);
     if (storyShown) check(now.stars === before + 1, `${tag}: a finished room gives a star (${now.stars})`);
     if (!shotPlaced) { await page.screenshot({ path: `${OUT}${tag}-4-placed-turn.png` }); shotPlaced = true; }
   }
@@ -186,9 +189,9 @@ async function run(dev, lang) {
   await page.locator(`#pad button[data-d="${a1 === 9 ? 1 : a1 + 1}"]`).click();
   check(await page.locator('#parent').isHidden(), `${tag}: a wrong number keeps the gate closed`);
   const ask = await page.locator('#gate-ask').innerText();
-  const [x, y] = found(ask);
-  await page.locator(`#pad button[data-d="${x}"]`).click();
-  await page.locator(`#pad button[data-d="${y}"]`).click();
+  const answer = found(ask);
+  check(answer.length === 3, `${tag}: the gate asks for three numbers in words`);
+  for (const d of answer) await page.locator(`#pad button[data-d="${d}"]`).click();
   await page.waitForSelector('#parent:not([hidden])');
   await page.screenshot({ path: `${OUT}${tag}-9-parent-settings.png` });
   check(true, `${tag}: the gate opens for "${ask}"`);

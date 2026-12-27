@@ -154,7 +154,9 @@ export function place(data, st, id, i) {
       res.opened.push(more);
     }
   }
-  st.basket = st.basket.filter((b) => !o.works.includes(b));
+  // A basket work whose room was just finished, and that fits no other open room with a free
+  // place, goes back to the pool: the basket only ever offers works a room on screen can take.
+  st.basket = st.basket.filter((b) => roomsFor(data, st, b).length);
   fillBasket(data, st);
   st.turn = (st.turn + 1) % st.players.length;
   res.turn = st.players[st.turn];

@@ -30,16 +30,16 @@
    "provenance": 1
   },
   "candidates": 512,
-  "reviewed_out": 329,
-  "kept": 183,
+  "reviewed_out": 332,
+  "kept": 180,
   "rooms": {
    "creatures": 6,
-   "horses": 8,
+   "horses": 6,
    "birds": 25,
-   "animals": 32,
-   "sea": 15,
+   "animals": 31,
+   "sea": 12,
    "flowers": 41,
-   "fruit": 15,
+   "fruit": 14,
    "music": 7,
    "faces": 40,
    "red": 22,
@@ -1188,31 +1188,6 @@
     "it": "una brocca"
    },
    "colour": "yellow"
-  },
-  {
-   "id": "aic-64039",
-   "title": "Ewer in the Form of a Melon with Bamboo Spout",
-   "maker": "unknown",
-   "date": "Goryeo dynasty (918–1392), 12th century",
-   "year": 1150,
-   "year_end": 1199,
-   "museum": "Art Institute of Chicago",
-   "source": "aic",
-   "source_url": "https://www.artic.edu/artworks/64039",
-   "image_page": "https://www.artic.edu/artworks/64039",
-   "image_licence": "CC0",
-   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
-   "credit": "Bequest of Russell Tyson",
-   "accession": "1910.21a-b",
-   "qid": "",
-   "rooms": [
-    "fruit"
-   ],
-   "word": {
-    "en": "a melon",
-    "it": "un melone"
-   },
-   "colour": "none"
   },
   {
    "id": "aic-73241",
@@ -2432,31 +2407,6 @@
    "colour": "orange"
   },
   {
-   "id": "met-338712",
-   "title": "Four-master and Two Three-masters Anchored near a Fortified Island, from \"The Sailing Vessels\"",
-   "maker": "Frans Huys",
-   "date": "1561–65",
-   "year": 1563,
-   "year_end": 1565,
-   "museum": "The Metropolitan Museum of Art",
-   "source": "met",
-   "source_url": "https://www.metmuseum.org/art/collection/search/338712",
-   "image_page": "https://www.metmuseum.org/art/collection/search/338712",
-   "image_licence": "CC0",
-   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
-   "credit": "Bequest of Alexandrine Sinsheimer, 1958",
-   "accession": "59.534.23",
-   "qid": "",
-   "rooms": [
-    "sea"
-   ],
-   "word": {
-    "en": "a ship",
-    "it": "una nave"
-   },
-   "colour": "none"
-  },
-  {
    "id": "met-382608",
    "title": "Still Life with Flowers, a Snail and Insects",
    "maker": "Joris Hoefnagel",
@@ -2524,8 +2474,6 @@
    "accession": "55.94.1, .2",
    "qid": "",
    "rooms": [
-    "horses",
-    "sea",
     "yellow"
    ],
    "word": {
@@ -3339,8 +3287,6 @@
    "accession": "46.156.7",
    "qid": "",
    "rooms": [
-    "horses",
-    "animals",
     "red"
    ],
    "word": {
@@ -3953,31 +3899,6 @@
     "it": "un fiore"
    },
    "colour": "red"
-  },
-  {
-   "id": "met-465421",
-   "title": "Shell",
-   "maker": "unknown",
-   "date": "6th–7th century",
-   "year": 600,
-   "year_end": 699,
-   "museum": "The Metropolitan Museum of Art",
-   "source": "met",
-   "source_url": "https://www.metmuseum.org/art/collection/search/465421",
-   "image_page": "https://www.metmuseum.org/art/collection/search/465421",
-   "image_licence": "CC0",
-   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
-   "credit": "Gift of J. Pierpont Morgan, 1917",
-   "accession": "17.193.114",
-   "qid": "",
-   "rooms": [
-    "sea"
-   ],
-   "word": {
-    "en": "a shell",
-    "it": "una conchiglia"
-   },
-   "colour": "orange"
   },
   {
    "id": "met-500904",

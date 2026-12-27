@@ -4,7 +4,7 @@
 
 A little museum of real works from the world's open collections, for children of four to six.
 No reading at all: the child picks a picture from the basket and puts it in the room whose sign
-matches: the cat's room, the birds', the sea's, the red room... When a room is full it comes alive
+matches: the animals' room, the birds', the sea's, the red room... When a room is full it comes alive
 for a moment (the animals wake up, the waves move, the flowers open) and gives a star. Nobody
 loses: no timer, no failing, no score but stars and stickers. One child alone, or two to four
 taking turns on the same screen: a parent and a child, brothers and sisters.
@@ -17,25 +17,26 @@ Play: https://ingmmo.com/wunderkammer-kids/ · Made from [Wunderkammer](https://
   the big green button to start. A hand then shows what to do, and comes back if nothing happens
   for a while.
 - **The rooms**: two at first, more as rooms are finished (up to four on screen). Each is shown
-  by a picture (a cat, a bird, a horse, a dragon, a boat on the sea, a flower, an apple, music
-  notes, a smiling face, a splash of red, blue or yellow) and never by a word. Its empty frames
+  by a picture (a paw print, a bird, a horse, a dragon, a boat on the sea, a flower, an apple,
+  music notes, a smiling face, a pot of red, blue or yellow paint) and never by a word. Its empty frames
   show the same picture, faintly.
 - **The basket** holds three works, each of which belongs in one of the open rooms. Drag a work
   to a room, or tap it and then tap the room. A work picked up is named aloud ("a cat!", "un
   gatto!") and the rooms it belongs in glow.
 - **A wrong room is never punished**: the work floats gently back to the basket and the rooms it
-  belongs in wave (with *gentle help* off, it simply stays where it was put).
+  belongs in light up and wave, whatever the settings (with *gentle help* off, it simply stays
+  where it was put).
 - **A full room** tells its little story: an animation over the works (the works themselves never
   change) and a tune, then a big star flies to the corner. The room's sticker goes to the
   museum's hall at the top; a new room opens in its place.
-- **Playing together**: the animal whose turn it is sits by the basket, in its colour, and the
-  voice says "Your turn, bear!" ("Tocca all'orso!"). A work that floats back leaves the turn
+- **Playing together**: at each turn the animal whose turn it is comes big to the middle of the
+  screen, then sits by the basket, in its colour, and the voice says "Your turn, bear!" ("Tocca all'orso!"). A work that floats back leaves the turn
   where it is. The stars are everyone's.
 
 ## The grown-ups' corner
 
-The padlock in the corner opens a gate a pre-reader cannot pass: "tap seven, then two", in
-words, on a shuffled keypad. Behind it:
+The padlock in the corner opens a gate a pre-reader cannot pass: "tap seven, two, then five",
+in words, on a shuffled keypad (1 chance in 504 for random taps). Behind it:
 
 - **settings**, every feature switchable: the voice, the sounds, English or Italian, rooms on
   screen (2 to 4), who is playing, gentle help, glowing rooms, the showing hand, full or calm
@@ -57,7 +58,7 @@ leaves the game outside the grown-ups' corner.
 
 ## The works
 
-183 works, chosen for young children from Wunderkammer's 3,482, by rules and then by looking at
+180 works, chosen for young children from Wunderkammer's 3,482, by rules and then by looking at
 every picture: see [CURATION.md](CURATION.md). Only images in the public domain (CC0 from the Met
 and the Art Institute of Chicago, public domain on Wikimedia Commons, the Rijksmuseum's Public
 Domain Mark), only works made by 1880.

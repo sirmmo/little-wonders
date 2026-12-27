@@ -196,9 +196,17 @@ function drawTurn(arrive) {
 
 function announceTurn() {
   if (st.players.length < 2) return;
-  drawTurn(true);
+  const p = playerOf(st.players[st.turn]);
+  // The animal whose turn it is comes to the middle of the screen, big, then goes to the basket.
+  document.querySelector('.turn-moment')?.remove();
+  const m = document.createElement('div');
+  m.className = 'turn-moment';
+  m.dataset.player = p.id;
+  m.innerHTML = `<div class="token" style="--tc:${p.colour}">${TOKENS[p.id]}</div>`;
+  document.body.appendChild(m);
+  setTimeout(() => { m.remove(); drawTurn(true); }, 1500);
   play('turn');
-  say(playerOf(st.players[st.turn]).turn[settings.lang]);
+  say(p.turn[settings.lang]);
 }
 
 // ── Touch ────────────────────────────────────────────────────────────────────────────────
@@ -341,9 +349,11 @@ async function attempt(id, i, from) {
     // Not this room: the work floats home, and the rooms it belongs in wave.
     play('back');
     await flyBack(id, from);
+    // Whatever the settings, a miss shows the way: the rooms it belongs in light up and wave.
     for (const j of roomsFor(data, st, id)) {
       const r = document.querySelector(`#rooms .room[data-i="${j}"]`);
-      r?.classList.remove('nudge'); void r?.offsetWidth; r?.classList.add('nudge');
+      r?.classList.remove('show-me'); void r?.offsetWidth; r?.classList.add('show-me');
+      setTimeout(() => r?.classList.remove('show-me'), 1700);
     }
     return;
   }

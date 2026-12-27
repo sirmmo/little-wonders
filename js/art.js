@@ -4,22 +4,24 @@
 
 const S = (body, extra = '') => `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" ${extra}>${body}</svg>`;
 
+// A colour room's sign: a pot of paint of that colour, overflowing, with a brush dipped in it.
 const splat = (fill) => `
-  <path d="M50 10c8 0 11 9 18 8s14-6 17 2-4 12 0 19 12 10 8 18-13 5-16 12 1 16-7 19-12-4-20-2-12 10-20 6-3-12-10-16-17 0-17-8 7-11 5-18-11-10-6-17 13-2 16-9-2-15 5-18 11 5 17 0z" fill="${fill}"/>
-  <ellipse cx="38" cy="36" rx="10" ry="6" fill="#fff" opacity=".45" transform="rotate(-30 38 36)"/>`;
+  <path d="M18 44 H74 L68 90 Q67 94 62 94 H30 Q25 94 24 90 Z" fill="#cfd6dd"/>
+  <path d="M18 44 H74 L73 52 H19 Z" fill="#aab4be"/>
+  <ellipse cx="46" cy="44" rx="28" ry="8" fill="${fill}"/>
+  <path d="M22 46 Q22 60 27 62 Q32 60 31 48 Z M56 47 Q55 66 61 68 Q67 66 65 47 Z" fill="${fill}"/>
+  <path d="M60 40 L86 8" stroke="#9a6a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M54 46 L62 34 L70 40 L64 50 Q58 54 54 46Z" fill="${fill}" stroke="#7a5a3a" stroke-width="2"/>
+  <ellipse cx="36" cy="42" rx="9" ry="2.5" fill="#fff" opacity=".5"/>`;
 
 export const ICONS = {
   animals: S(`
-    <path d="M20 44 L24 12 L44 30 Z" fill="#e9963f"/><path d="M80 44 L76 12 L56 30 Z" fill="#e9963f"/>
-    <path d="M26 38 L27 22 L38 32 Z" fill="#f7c9a8"/><path d="M74 38 L73 22 L62 32 Z" fill="#f7c9a8"/>
-    <ellipse cx="50" cy="56" rx="34" ry="30" fill="#f0a24a"/>
-    <path d="M36 32 q4 8 0 14 M50 28 q0 9 0 16 M64 32 q-4 8 0 14" stroke="#d47f2a" stroke-width="4" fill="none" stroke-linecap="round"/>
-    <ellipse cx="50" cy="68" rx="16" ry="12" fill="#fff3e4"/>
-    <circle cx="37" cy="52" r="6" fill="#2b2118"/><circle cx="63" cy="52" r="6" fill="#2b2118"/>
-    <circle cx="39" cy="50" r="2" fill="#fff"/><circle cx="65" cy="50" r="2" fill="#fff"/>
-    <path d="M46 62 h8 l-4 5 z" fill="#e5708a"/>
-    <path d="M50 67 q-5 6 -10 2 M50 67 q5 6 10 2" stroke="#2b2118" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <path d="M30 64 h-16 M30 69 l-15 4 M70 64 h16 M70 69 l15 4" stroke="#2b2118" stroke-width="2" stroke-linecap="round"/>`),
+    <ellipse cx="50" cy="66" rx="24" ry="21" fill="#e9963f"/>
+    <ellipse cx="22" cy="40" rx="10" ry="13" fill="#e9963f" transform="rotate(-20 22 40)"/>
+    <ellipse cx="40" cy="22" rx="10" ry="13" fill="#e9963f" transform="rotate(-6 40 22)"/>
+    <ellipse cx="62" cy="22" rx="10" ry="13" fill="#e9963f" transform="rotate(6 62 22)"/>
+    <ellipse cx="80" cy="40" rx="10" ry="13" fill="#e9963f" transform="rotate(20 80 40)"/>
+    <ellipse cx="42" cy="60" rx="7" ry="5" fill="#fff" opacity=".4"/>`),
   birds: S(`
     <path d="M18 70 q20 4 30 -8" stroke="#8a6a3a" stroke-width="5" fill="none" stroke-linecap="round"/>
     <ellipse cx="52" cy="54" rx="28" ry="24" fill="#4fa8dc"/>

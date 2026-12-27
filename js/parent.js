@@ -1,5 +1,5 @@
-// The grown-ups' corner, behind a gate a pre-reader cannot pass: two numbers asked for in words
-// ("tap seven, then two") on a shuffled keypad. Inside: the settings (every feature can be
+// The grown-ups' corner, behind a gate a pre-reader cannot pass: three numbers asked for in words
+// ("tap seven, two, then five") on a shuffled keypad. Inside: the settings (every feature can be
 // switched), the real record of every work in the museum with its links (the only links that
 // leave the game), a picture of the museum to save or print, and what the game is.
 import { ICONS, TOKENS, UI } from './art.js';
@@ -14,12 +14,11 @@ let gateGot = [];
 
 function newQuestion(ctx) {
   const T = ctx.T();
-  const a = 1 + Math.floor(Math.random() * 9);
-  let b = 1 + Math.floor(Math.random() * 9);
-  if (b === a) b = (b % 9) + 1;
-  gateAnswer = [a, b];
+  // Three different numbers, in words: 1 in 504 for random taps, and no way in without reading.
+  const pool = [1, 2, 3, 4, 5, 6, 7, 8, 9].sort(() => Math.random() - 0.5);
+  gateAnswer = pool.slice(0, 3);
   gateGot = [];
-  $('gate-ask').textContent = T.gateAsk(T.numbers[a], T.numbers[b]);
+  $('gate-ask').textContent = T.gateAsk(...gateAnswer.map((n) => T.numbers[n]));
   const digits = [1, 2, 3, 4, 5, 6, 7, 8, 9].sort(() => Math.random() - 0.5);
   $('pad').innerHTML = digits.map((d) => `<button type="button" data-d="${d}">${d}</button>`).join('');
 }
@@ -41,7 +40,7 @@ export function openGate(ctx, onPass) {
       newQuestion(ctx);
       return;
     }
-    if (gateGot.length === 2) { $('gate').hidden = true; onPass(); }
+    if (gateGot.length === gateAnswer.length) { $('gate').hidden = true; onPass(); }
   };
   $('gate-back').onclick = () => { $('gate').hidden = true; ctx.closed(); };
 }
