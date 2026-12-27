@@ -1,1 +1,1 @@
-{ "name": "wunderkammer-kids-e2e", "private": true, "type": "module", "dependencies": { "playwright": "1.60.0" } }
+{ "name": "little-wonders-e2e", "private": true, "type": "module", "dependencies": { "playwright": "1.60.0" } }

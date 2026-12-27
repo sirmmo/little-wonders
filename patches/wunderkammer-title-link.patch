@@ -1,20 +1,62 @@
+diff --git a/README.md b/README.md
+index 5d78502..8a91cee 100644
+--- a/README.md
++++ b/README.md
+@@ -9,6 +9,10 @@ beside each other.
+ Play: https://ingmmo.com/wunderkammer/ · Engine: [OpenCurator](https://ingmmo.com/opencurator/)
+ ([sirmmo/opencurator](https://github.com/sirmmo/opencurator))
+ 
++For children aged four to six: [Little Wonders](https://ingmmo.com/little-wonders/) (*Piccole
++meraviglie*, [sirmmo/little-wonders](https://github.com/sirmmo/little-wonders)), a little museum of
++works from this dataset to fill, with no reading; the title page links to it.
++
+ ## How to play
+ 
+ Alone, against a target; two to four curators on one device, passing it between turns behind a
+diff --git a/index.html b/index.html
+index 56c95ae..2570fec 100644
 --- a/index.html
 +++ b/index.html
 @@ -164,6 +164,7 @@
        <p>Every work is real, made by 1750, from collections that give their data to everyone (CC0) and whose images are in the public domain: The Metropolitan Museum of Art, the Art Institute of Chicago, Wikidata and Wikimedia Commons. Open any card to see its maker, its museum, its source and the credit for its image. All of them are listed in <a href="https://github.com/sirmmo/wunderkammer/blob/main/data/CREDITS.md">CREDITS.md</a>.</p>
        <p>Made with <a href="https://ingmmo.com/opencurator/">OpenCurator</a>. Code under GPL-3.0-or-later; type: IM Fell, by Igino Marini (SIL Open Font License).</p>
      </details>
-+    <p class="for-children"><a href="https://ingmmo.com/wunderkammer-kids/">For children of four to six: <b>Wunderkammer for children</b>, a little museum of real works to fill, with no reading.</a></p>
++    <p class="for-children"><a id="for-children" href="https://ingmmo.com/little-wonders/">For children aged four to six: <b>Little Wonders</b></a></p>
      <div class="install-slot" data-button="btn small" data-note="Plays offline, in its own window."></div>
    </div>
  </section>
+diff --git a/js/main.js b/js/main.js
+index 1ac24cc..ead8359 100644
+--- a/js/main.js
++++ b/js/main.js
+@@ -19,7 +19,7 @@ import { initExport } from './export.js';
+ import { initFinds } from './finds-ui.js';
+ import { initGuide } from './guide-ui.js';
+ import { cleanEngine, titleHTML } from './titles.js';
+-import { newQuickGame, saveQuick, loadQuick, isFind, badgeHTML, excavationRows, strip, say } from './finds.js';
++import { newQuickGame, saveQuick, loadQuick, isFind, badgeHTML, excavationRows, strip, say, langOf } from './finds.js';
+ 
+ const $ = (id) => document.getElementById(id);
+ const SAVE = 'wunderkammer.game';
+@@ -971,6 +971,9 @@ async function boot() {
+       showStart();
+     },
+   });
++  // The title page's one-way link to the children's game, in Italian in an Italian browser.
++  const kids = document.getElementById('for-children');
++  if (kids && langOf() === 'it') { kids.innerHTML = 'Per bambini dai quattro ai sei anni: <b>Piccole meraviglie</b>'; kids.lang = 'it'; }
+   guideUi = initGuide({
+     quick: () => (st && !campaignOnly() ? { engine, st, ui, online, picked: hasPicked(ui.seat), finds: !!st.setup?.finds } : null),
+     campaign: () => campaign,
+diff --git a/style.css b/style.css
+index 4746561..b0ed718 100644
 --- a/style.css
 +++ b/style.css
-@@ -1336,3 +1336,7 @@
+@@ -1336,3 +1336,7 @@ a.od-back { text-decoration: none; }
  @media (min-width: 561px) {
    .c-stats .stat-k { font-size: 0.7rem; }
  }
 +
-+/* The one-way link to the children's version, on the title page (a plain line, under the credits). */
++/* The one-way link to the children's game, Little Wonders, on the title page under the credits. */
 +.for-children { margin: 14px 0 0; text-align: center; font-size: 15px; }
 +.for-children a { color: var(--verdigris); text-decoration: none; border-bottom: 1px dotted currentColor; }

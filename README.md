@@ -1,6 +1,4 @@
-# Wunderkammer for children
-
-*(working title: the name is still to be chosen)*
+# Little Wonders · Piccole meraviglie
 
 A little museum of real works from the world's open collections, for children of four to six.
 No reading at all: the child picks a picture from the basket and puts it in the room whose sign
@@ -9,7 +7,7 @@ for a moment (the animals wake up, the waves move, the flowers open) and gives a
 loses: no timer, no failing, no score but stars and stickers. One child alone, or two to four
 taking turns on the same screen: a parent and a child, brothers and sisters.
 
-Play: https://ingmmo.com/wunderkammer-kids/ · Made from [Wunderkammer](https://ingmmo.com/wunderkammer/)
+Play: https://ingmmo.com/little-wonders/ · Made from [Wunderkammer](https://ingmmo.com/wunderkammer/)
 
 ## How it plays
 
@@ -97,15 +95,18 @@ Plain files, no build step but the data: `index.html`, `kids.css`, and `js/`:
 python3 -m http.server 8000      # then open http://localhost:8000/
 # the play-through (Playwright): tablet, phone and desktop, English and Italian
 docker run --rm --network host -v $PWD/tests/e2e:/w -w /w mcr.microsoft.com/playwright:v1.60.0-noble \
-  sh -c 'npm i --silent && BASE=http://127.0.0.1:8000/ node play.mjs'
+  sh -c 'npm i --silent && BASE=http://127.0.0.1:8000/ node play.mjs && BASE=http://127.0.0.1:8000/ node picture.mjs'
 ```
+
+`picture.mjs` makes the museum's picture with one to four players in both languages and checks
+that nothing in its header overlaps.
 
 `.github/workflows/pages.yml` builds the set from the pinned source, checks it is the one
 committed, runs the tests and the play-through, and deploys the site to GitHub Pages. Every path
-is relative, so the site works under `/wunderkammer-kids/` or any other base path.
+is relative, so the site works under `/little-wonders/` or any other base path.
 
 `patches/wunderkammer-title-link.patch` is a small, unapplied patch for Wunderkammer's title page:
-a one-way link, "For children of four to six: Wunderkammer for children".
+a one-way link, "For children aged four to six: Little Wonders" (applied in Wunderkammer).
 
 ## Licence
 

@@ -4,3 +4,4 @@ _site/
 data/packs/
 tests/e2e/out/
 node_modules/
+tests/e2e/out-*.log

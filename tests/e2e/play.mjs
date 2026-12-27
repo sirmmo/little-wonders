@@ -216,6 +216,11 @@ async function run(dev, lang) {
   const pic = await page.evaluate(() => window.__kids.picture);
   check(pic.width >= 700 && pic.bytes > 50000 && /\.png$/.test(pic.name), `${tag}: the museum's picture, a PNG of ${pic.width}×${pic.height} (${Math.round(pic.bytes / 1024)} kB)`);
   check(await page.locator('#picture-download[download]').count() === 1, `${tag}: the picture can be saved`);
+  const lay = await page.evaluate(() => window.__kids.pictureLayout);
+  const ov = (a, b) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+  const keys = Object.keys(lay.boxes);
+  const clash = keys.flatMap((k, i) => keys.slice(i + 1).filter((j) => ov(lay.boxes[k], lay.boxes[j])).map((j) => `${k}×${j}`));
+  check(!clash.length && keys.every((k) => lay.boxes[k][2] <= lay.W), `${tag}: nothing overlaps in the picture's header (${lay.W}px wide) ${clash.join(' ')}`);
   await page.screenshot({ path: `${OUT}${tag}-11-parent-picture.png` });
   if (dev.name === 'tablet') {
     const dataUrl = await page.evaluate(async () => { const b = await (await fetch(document.getElementById('picture-preview').src)).blob(); return new Promise((r) => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(b); }); });

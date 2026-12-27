@@ -1,6 +1,6 @@
 # How the works were chosen
 
-Wunderkammer for children is played by children of four to six, mostly without a grown-up
+Little Wonders (Piccole meraviglie) is played by children of four to six, mostly without a grown-up
 reading along. So every work in it was chosen on purpose, in two steps: rules first, then a
 person looking at every picture. Both steps are in this repository and are re-applied on every
 build (`tools/build.mjs`), so the set can be checked and changed.

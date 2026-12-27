@@ -12,15 +12,27 @@ import { openGate, openParent, closeParent } from './parent.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
-const KEY_MUSEUM = 'wk-kids.museum.v1';
-const KEY_SETTINGS = 'wk-kids.settings.v1';
+const KEY_MUSEUM = 'little-wonders.museum.v1';
+const KEY_SETTINGS = 'little-wonders.settings.v1';
+// The prototype's keys, from before the game had its name: moved once to the new ones.
+const OLD_KEYS = { [KEY_MUSEUM]: 'wk-kids.museum.v1', [KEY_SETTINGS]: 'wk-kids.settings.v1' };
 
 const store = {
   get(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch { return null; } },
+  migrate() {
+    try {
+      for (const [now, old] of Object.entries(OLD_KEYS)) {
+        const v = localStorage.getItem(old);
+        if (v !== null && localStorage.getItem(now) === null) localStorage.setItem(now, v);
+        if (v !== null) localStorage.removeItem(old);
+      }
+    } catch { /* storage unavailable: nothing to move */ }
+  },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode: the museum lasts this visit */ } },
   del(k) { try { localStorage.removeItem(k); } catch { /* ignore */ } },
 };
 
+store.migrate();
 const DEFAULTS = { voice: true, sound: true, lang: langOf(navigator.language), hints: true, help: true, hand: true, motion: 'full', rooms: 4 };
 const settings = { ...DEFAULTS, ...(store.get(KEY_SETTINGS) || {}) };
 if (params.get('lang')) settings.lang = langOf(params.get('lang'));

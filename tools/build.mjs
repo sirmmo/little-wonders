@@ -90,7 +90,7 @@ export function build(src) {
     colour: colour ? colour.name : 'none',
   }));
   const out = {
-    about: 'The works of Wunderkammer for children: a subset of Wunderkammer\'s open dataset (https://github.com/sirmmo/wunderkammer), chosen for children of four to six by tools/curate.mjs and a visual review (curation/), each with its real record and links. Built by tools/build.mjs; do not edit.',
+    about: 'The works of Little Wonders (Piccole meraviglie), the children\'s museum game: a subset of Wunderkammer\'s open dataset (https://github.com/sirmmo/wunderkammer), chosen for children of four to six by tools/curate.mjs and a visual review (curation/), each with its real record and links. Built by tools/build.mjs; do not edit.',
     source: { repo: PIN.repo, commit: src.commit, built_from: src.local ? 'local checkout' : 'pinned commit' },
     licences: [...new Set(works.map((w) => w.image_licence))].sort(),
     stats,

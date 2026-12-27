@@ -3,7 +3,7 @@
 
 export const TEXT = {
   en: {
-    title: 'Wunderkammer for children',
+    title: 'Little Wonders',
     tagline: 'A little museum of real works from the world\'s open collections, for children of four to six.',
     loading: 'Getting the pictures ready…',
     grownups: 'For grown-ups',
@@ -36,10 +36,10 @@ export const TEXT = {
       intro: 'A picture of the museum as it is now, to keep or print.',
       make: 'Make the picture', download: 'Save the picture (PNG)', print: 'Print it',
       caption: 'Our little museum', stars: (n) => `${n} ${n === 1 ? 'star' : 'stars'}`,
-      credit: 'Wunderkammer for children · works from The Metropolitan Museum of Art, the Art Institute of Chicago, Wikimedia Commons and the Rijksmuseum, in the public domain',
+      credit: 'Little Wonders, a game made from Wunderkammer · works from The Metropolitan Museum of Art, the Art Institute of Chicago, Wikimedia Commons and the Rijksmuseum, in the public domain',
     },
     about: [
-      'Wunderkammer for children is a little museum game for children of four to six, made from Wunderkammer, a game of real works from the world\'s open collections. The child picks a picture from the basket and puts it in the room whose sign matches; a full room comes alive for a moment and gives a star. Nobody loses: there is no timer and no score but stars.',
+      'Little Wonders is a little museum game for children of four to six, made from Wunderkammer, a game of real works from the world\'s open collections. The child picks a picture from the basket and puts it in the room whose sign matches; a full room comes alive for a moment and gives a star. Nobody loses: there is no timer and no score but stars.',
       'Two to four can play together on one screen, taking turns: set the players here or tap the animals on the first screen.',
       'The works were chosen for young children, first by rules and then by looking at every picture: no nudity, violence, weapons, death or funerary objects, human remains, sacred or ritual objects, nothing frightening, nothing whose history is contested. Only works made by 1880, whose images are in the public domain everywhere.',
       'Privacy: no accounts, no tracking, no advertising. The game loads only its own files; the voice is this device\'s own and is used only if it speaks on the device. The museum and these settings are kept in this browser only. The only links that leave the game are in this corner.',
@@ -50,7 +50,7 @@ export const TEXT = {
     licence: 'The code is free software (GPL-3.0-or-later). The works\' records are CC0 from their museums; their images are in the public domain as the museums mark them (CC0, public domain on Wikimedia Commons, or the Rijksmuseum\'s Public Domain Mark).',
   },
   it: {
-    title: 'Wunderkammer per bambini',
+    title: 'Piccole meraviglie',
     tagline: 'Un piccolo museo di opere vere delle collezioni aperte del mondo, per bambini dai quattro ai sei anni.',
     loading: 'Prepariamo le figure…',
     grownups: 'Per i grandi',
@@ -83,10 +83,10 @@ export const TEXT = {
       intro: 'Una foto del museo com\'è adesso, da tenere o stampare.',
       make: 'Fai la foto', download: 'Salva la foto (PNG)', print: 'Stampala',
       caption: 'Il nostro piccolo museo', stars: (n) => `${n} ${n === 1 ? 'stella' : 'stelle'}`,
-      credit: 'Wunderkammer per bambini · opere del Metropolitan Museum of Art, dell\'Art Institute of Chicago, di Wikimedia Commons e del Rijksmuseum, di pubblico dominio',
+      credit: 'Piccole meraviglie, un gioco nato da Wunderkammer · opere del Metropolitan Museum of Art, dell\'Art Institute of Chicago, di Wikimedia Commons e del Rijksmuseum, di pubblico dominio',
     },
     about: [
-      'Wunderkammer per bambini è un piccolo gioco del museo per bambini dai quattro ai sei anni, nato da Wunderkammer, un gioco di opere vere delle collezioni aperte del mondo. Il bambino prende una figura dal cestino e la mette nella sala con l\'insegna giusta; una sala piena prende vita per un momento e dà una stella. Nessuno perde: niente tempo, nessun punteggio, solo stelle.',
+      'Piccole meraviglie è un piccolo gioco del museo per bambini dai quattro ai sei anni, nato da Wunderkammer, un gioco di opere vere delle collezioni aperte del mondo. Il bambino prende una figura dal cestino e la mette nella sala con l\'insegna giusta; una sala piena prende vita per un momento e dà una stella. Nessuno perde: niente tempo, nessun punteggio, solo stelle.',
       'Si può giocare in due, tre o quattro sullo stesso schermo, a turno: scegliete i giocatori qui o toccate gli animali nella prima schermata.',
       'Le opere sono state scelte per i più piccoli, prima con delle regole e poi guardando ogni figura: niente nudi, violenza, armi, morte od oggetti funerari, resti umani, oggetti sacri o rituali, niente che faccia paura, niente dalla storia contesa. Solo opere fatte entro il 1880, le cui immagini sono di pubblico dominio ovunque.',
       'Privacy: niente account, niente tracciamento, niente pubblicità. Il gioco carica solo i propri file; la voce è quella di questo dispositivo e si usa solo se parla sul dispositivo. Il museo e le impostazioni restano solo in questo browser. Gli unici collegamenti che escono dal gioco sono in quest\'angolo.',

@@ -2,7 +2,7 @@
 # Assembles the site into a folder: the page, its code and pictures, the rooms, the children's
 # works (data/works.json) and their packed images (data/packs/, made by tools/build.mjs). Every
 # path in the game is relative, so the folder works under any base path (the site serves it at
-# /wunderkammer-kids/).
+# /little-wonders/).
 #   sh tools/assemble.sh <folder>
 set -e
 cd "$(dirname "$0")/.."

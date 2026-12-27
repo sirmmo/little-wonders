@@ -7,7 +7,7 @@ import { imageUrl } from './assets.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const REPO = 'https://github.com/sirmmo/wunderkammer-kids';
+const REPO = 'https://github.com/sirmmo/little-wonders';
 
 let gateAnswer = [];
 let gateGot = [];
@@ -200,7 +200,33 @@ export async function museumPicture(ctx) {
   const gap = 26;
   const W = cols * tw + (cols + 1) * gap;
   const rowsN = Math.max(1, Math.ceil(rooms.length / cols));
-  const H = 190 + rowsN * (th + gap) + 90;
+  const FONT = 'ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif';
+  const inner = W - 2 * gap;
+  const measure = document.createElement('canvas').getContext('2d');
+  // The header, laid out before drawing so that nothing overlaps whatever the title's length,
+  // the language or the number of players: the title (shrunk to the width if it must), the date
+  // and stars in words, then a row with the stars on the left and the players' animals on the
+  // right (as many stars as fit beside them; a number after them if there are more).
+  let titleSize = 64;
+  measure.font = `bold ${titleSize}px ${FONT}`;
+  while (titleSize > 34 && measure.measureText(T.caption).width > inner) { titleSize -= 2; measure.font = `bold ${titleSize}px ${FONT}`; }
+  const yTitle = 34;
+  const yDate = yTitle + titleSize + 14;
+  const yRow = yDate + 28 + 18;
+  const tokenSize = 72;
+  const tokensW = st.players.length * (tokenSize + 10) - 10;
+  const rowH = tokenSize;
+  const yRooms = yRow + rowH + 24;
+  // The credit line, wrapped to the width.
+  measure.font = `20px ${FONT}`;
+  const creditLines = [];
+  let line = '';
+  for (const word of T.credit.split(' ')) {
+    const tryLine = line ? `${line} ${word}` : word;
+    if (measure.measureText(tryLine).width > inner && line) { creditLines.push(line); line = word; } else line = tryLine;
+  }
+  if (line) creditLines.push(line);
+  const H = yRooms + rowsN * (th + gap) + 20 + creditLines.length * 28 + 24;
   const c = document.createElement('canvas');
   c.width = W;
   c.height = H;
@@ -210,28 +236,44 @@ export async function museumPicture(ctx) {
   grad.addColorStop(1, '#fde7c8');
   g.fillStyle = grad;
   g.fillRect(0, 0, W, H);
-  g.fillStyle = '#a3343a';
-  g.font = 'bold 64px ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif';
   g.textBaseline = 'top';
-  g.fillText(T.caption, gap + 4, 36);
+  g.fillStyle = '#a3343a';
+  g.font = `bold ${titleSize}px ${FONT}`;
+  g.fillText(T.caption, gap, yTitle);
   g.fillStyle = '#6d5442';
-  g.font = '28px ui-rounded, system-ui, sans-serif';
+  g.font = `28px ${FONT}`;
   const date = new Date().toLocaleDateString(ctx.settings.lang === 'it' ? 'it-IT' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-  g.fillText(`${date} · ${T.stars(st.stars)}`, gap + 6, 112);
-  // The players' animals, and the stars, at the top right.
-  let x = W - gap - 90;
+  g.fillText(`${date} · ${T.stars(st.stars)}`, gap, yDate, inner);
+  let x = W - gap - tokenSize;
   for (const p of st.players.slice().reverse()) {
     const im = await svgImg(TOKENS[p]);
-    if (im) g.drawImage(im, x, 40, 86, 86);
-    x -= 96;
+    if (im) g.drawImage(im, x, yRow, tokenSize, tokenSize);
+    x -= tokenSize + 10;
   }
   const star = await svgImg(UI.star);
-  for (let k = 0; k < Math.min(st.stars, 10); k++) if (star) g.drawImage(star, gap + 6 + k * 46, 150, 40, 40);
+  const starRoom = inner - tokensW - 30;
+  const fit = Math.max(1, Math.floor((starRoom - 60) / 46));
+  const shown = Math.min(st.stars, fit);
+  for (let k = 0; k < shown; k++) if (star) g.drawImage(star, gap + k * 46, yRow + (rowH - 40) / 2, 40, 40);
+  if (st.stars > shown) {
+    g.fillStyle = '#6d5442';
+    g.font = `bold 26px ${FONT}`;
+    g.fillText(`+${st.stars - shown}`, gap + shown * 46 + 4, yRow + (rowH - 26) / 2);
+  }
+  // For the tests: the boxes drawn in the header, to check that none overlaps another.
+  g.font = `bold ${titleSize}px ${FONT}`;
+  const boxes = {
+    title: [gap, yTitle, gap + g.measureText(T.caption).width, yTitle + titleSize],
+    date: [gap, yDate, W - gap, yDate + 28],
+    stars: [gap, yRow, gap + shown * 46 + (st.stars > shown ? 60 : 0), yRow + rowH],
+    tokens: [x + tokenSize + 10, yRow, W - gap, yRow + rowH],
+  };
+  if (window.__kids) window.__kids.pictureLayout = { W, boxes };
   for (let n = 0; n < rooms.length; n++) {
     const o = rooms[n];
     const r = ctx.data.roomById.get(o.room);
     const rx = gap + (n % cols) * (tw + gap);
-    const ry = 210 + Math.floor(n / cols) * (th + gap);
+    const ry = yRooms + Math.floor(n / cols) * (th + gap);
     g.fillStyle = r.colour;
     roundRect(g, rx, ry, tw, th, 26);
     g.fill();
@@ -266,8 +308,8 @@ export async function museumPicture(ctx) {
     }
   }
   g.fillStyle = '#6d5442';
-  g.font = '20px ui-rounded, system-ui, sans-serif';
-  g.fillText(T.credit, gap + 4, H - 60, W - 2 * gap);
+  g.font = `20px ${FONT}`;
+  creditLines.forEach((l, k) => g.fillText(l, gap, H - 24 - (creditLines.length - k) * 28));
   return c;
 }
 

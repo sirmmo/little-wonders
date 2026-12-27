@@ -1,5 +1,8 @@
 {
-  "name": "wunderkammer-kids",
+  "name": "little-wonders",
+  "description": "Little Wonders (Piccole meraviglie): a little museum of real open-collection works for children of four to six",
+  "homepage": "https://ingmmo.com/little-wonders/",
+  "repository": "github:sirmmo/little-wonders",
   "version": "0.1.0",
   "private": true,
   "type": "module",
