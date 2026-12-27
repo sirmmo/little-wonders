@@ -1,0 +1,5 @@
+{
+  "about": "Where the works come from: Wunderkammer's dataset at a pinned commit (its data/artworks-long.json, already carrying the curated corrections of data/overrides.tsv, its raw records and its images). tools/source.mjs fetches that commit into .cache/; set WUNDERKAMMER=/path/to/a/checkout to use a local one instead, in development.",
+  "repo": "https://github.com/sirmmo/wunderkammer",
+  "commit": "28fa955c9cac1d47917e224dd5308970af4f8b4e"
+}

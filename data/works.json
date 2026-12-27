@@ -1,0 +1,4694 @@
+{
+ "about": "The works of Wunderkammer for children: a subset of Wunderkammer's open dataset (https://github.com/sirmmo/wunderkammer), chosen for children of four to six by tools/curate.mjs and a visual review (curation/), each with its real record and links. Built by tools/build.mjs; do not edit.",
+ "source": {
+  "repo": "https://github.com/sirmmo/wunderkammer",
+  "commit": "28fa955c9cac1d47917e224dd5308970af4f8b4e",
+  "built_from": "pinned commit"
+ },
+ "licences": [
+  "CC0",
+  "Public Domain Mark",
+  "Public domain"
+ ],
+ "stats": {
+  "works": 3482,
+  "reasons": {
+   "subject": 290,
+   "no room": 486,
+   "policy": 375,
+   "copyright caution": 488,
+   "kind": 319,
+   "licence": 382,
+   "grown_up": 168,
+   "burial": 148,
+   "nudity": 66,
+   "death": 44,
+   "sacred": 100,
+   "violence": 66,
+   "weapons": 24,
+   "frightening": 13,
+   "provenance": 1
+  },
+  "candidates": 512,
+  "reviewed_out": 329,
+  "kept": 183,
+  "rooms": {
+   "creatures": 6,
+   "horses": 8,
+   "birds": 25,
+   "animals": 32,
+   "sea": 15,
+   "flowers": 41,
+   "fruit": 15,
+   "music": 7,
+   "faces": 40,
+   "red": 22,
+   "blue": 13,
+   "yellow": 26
+  }
+ },
+ "works": [
+  {
+   "id": "aic-102180",
+   "title": "White Dog",
+   "maker": "Wenceslaus Hollar",
+   "date": "1649",
+   "year": 1649,
+   "year_end": 1649,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/102180",
+   "image_page": "https://www.artic.edu/artworks/102180",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of James Wells",
+   "accession": "1984.125",
+   "qid": "",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a dog",
+    "it": "un cane"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "aic-103887",
+   "title": "A Young Lady with a Parrot",
+   "maker": "Rosalba Carriera",
+   "date": "c. 1730",
+   "year": 1730,
+   "year_end": 1735,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/103887",
+   "image_page": "https://www.artic.edu/artworks/103887",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "The Regenstein Collection",
+   "accession": "1985.40",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "animals",
+    "flowers"
+   ],
+   "word": {
+    "en": "a parrot",
+    "it": "un pappagallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-10435",
+   "title": "Vase Depicting a Phoenixlike Bird",
+   "maker": "unknown",
+   "date": "1700–50",
+   "year": 1725,
+   "year_end": 1750,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/10435",
+   "image_page": "https://www.artic.edu/artworks/10435",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Eva Lewis in memory of her husband, Herbert Pickering Lewis",
+   "accession": "1923.1445",
+   "qid": "",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-10604",
+   "title": "Basin",
+   "maker": "unknown",
+   "date": "1650–1750",
+   "year": 1700,
+   "year_end": 1750,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/10604",
+   "image_page": "https://www.artic.edu/artworks/10604",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Eva Lewis in memory of her husband, Herbert Pickering Lewis",
+   "accession": "1923.1501",
+   "qid": "",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a bowl",
+    "it": "una ciotola"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-111559",
+   "title": "Boy on a Ram",
+   "maker": "unknown",
+   "date": "1786–87",
+   "year": 1787,
+   "year_end": 1787,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/111559",
+   "image_page": "https://www.artic.edu/artworks/111559",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Brooks McCormick",
+   "accession": "1979.479",
+   "qid": "Q5795925",
+   "rooms": [
+    "animals",
+    "faces"
+   ],
+   "word": {
+    "en": "a sheep",
+    "it": "una pecorella"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-11272",
+   "title": "Maize and Cockscombs",
+   "maker": "unknown",
+   "date": "mid 17th century",
+   "year": 1650,
+   "year_end": 1675,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/11272",
+   "image_page": "https://www.artic.edu/artworks/11272",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Kate S. Buckingham Endowment",
+   "accession": "1959.599",
+   "qid": "Q58019412",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-12362",
+   "title": "Long Shawl",
+   "maker": "unknown",
+   "date": "1800/15",
+   "year": 1808,
+   "year_end": 1815,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/12362",
+   "image_page": "https://www.artic.edu/artworks/12362",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Martin A. Ryerson",
+   "accession": "1932.878",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-12713",
+   "title": "Actors Segawa Kikunojô III as Yasukata and Iwai Hanshirô IV as Utôin Performing a Hobbyhorse Dance (Harugoma odori) in “The Fifth Genji Mitsugi’s Robe (“Godai Genji Mitsugi no Furisode”)",
+   "maker": "Katsukawa Shunsho",
+   "date": "About 1782",
+   "year": 1782,
+   "year_end": 1787,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/12713",
+   "image_page": "https://www.artic.edu/artworks/12713",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Clarence Buckingham Collection",
+   "accession": "1932.1000",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a dress",
+    "it": "un vestito"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-130617",
+   "title": "Bowl with Peonies",
+   "maker": "unknown",
+   "date": "Qing dynasty (1644–1911), Jiaqing period (1796–1821)",
+   "year": 1809,
+   "year_end": 1821,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/130617",
+   "image_page": "https://www.artic.edu/artworks/130617",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Henry C. Schwab",
+   "accession": "1941.650.2",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-130629",
+   "title": "Architectural Panel with Parrots",
+   "maker": "unknown",
+   "date": "9th/10th century",
+   "year": 901,
+   "year_end": 1000,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/130629",
+   "image_page": "https://www.artic.edu/artworks/130629",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Marilynn B. Alsdorf",
+   "accession": "2016.111",
+   "qid": "",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a parrot",
+    "it": "un pappagallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-132084",
+   "title": "Sprinkler or Dropper Bottle",
+   "maker": "unknown",
+   "date": "3rd-4th century",
+   "year": 301,
+   "year_end": 400,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/132084",
+   "image_page": "https://www.artic.edu/artworks/132084",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Theodore W. and Frances S. Robinson",
+   "accession": "1944.438",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a bottle",
+    "it": "una bottiglia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-137672",
+   "title": "Two Charging Elephants",
+   "maker": "unknown",
+   "date": "c. 1730",
+   "year": 1730,
+   "year_end": 1735,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/137672",
+   "image_page": "https://www.artic.edu/artworks/137672",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Everett McNear Collection",
+   "accession": "2019.904",
+   "qid": "",
+   "rooms": [
+    "animals",
+    "yellow"
+   ],
+   "word": {
+    "en": "an elephant",
+    "it": "un elefante"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-13987",
+   "title": "Bowl with Incised Decoration",
+   "maker": "unknown",
+   "date": "11th/12th century",
+   "year": 1101,
+   "year_end": 1200,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/13987",
+   "image_page": "https://www.artic.edu/artworks/13987",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Arthur Upham Pope, Logan-Patten-Ryerson collection",
+   "accession": "1933.17",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a bowl",
+    "it": "una ciotola"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-141240",
+   "title": "Ring: Figure of Seated Cat",
+   "maker": "unknown",
+   "date": "New Kingdom, Dynasty 18 (about 1390 BCE)",
+   "year": -1390,
+   "year_end": -1390,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/141240",
+   "image_page": "https://www.artic.edu/artworks/141240",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "The Art Institute of Chicago",
+   "accession": "X80",
+   "qid": "",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a cat",
+    "it": "un gatto"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-147030",
+   "title": "Large Foliate Dish with Garden Rock and Plants",
+   "maker": "unknown",
+   "date": "Ming dynasty (1368–1644), late 15th/early 16th century",
+   "year": 1450,
+   "year_end": 1475,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/147030",
+   "image_page": "https://www.artic.edu/artworks/147030",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Stanley Herzman in memory of Gladys Wolfson Herzman",
+   "accession": "1997.390",
+   "qid": "",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a plate",
+    "it": "un piatto"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-147508",
+   "title": "Oil or Vinegar Cruet",
+   "maker": "Meissen Porcelain Manufactory",
+   "date": "c. 1737",
+   "year": 1737,
+   "year_end": 1742,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/147508",
+   "image_page": "https://www.artic.edu/artworks/147508",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Samuel Grober in honor of Ian Wardropper and Ghenete Zelleke through the Antiquarian Society",
+   "accession": "1998.504a-b",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a rooster",
+    "it": "un gallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-14917",
+   "title": "Picture of Mantis and Three Children 蟷螂三童図 (Tourou sandou zu)",
+   "maker": "unknown",
+   "date": "late 18th century",
+   "year": 1784,
+   "year_end": 1800,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/14917",
+   "image_page": "https://www.artic.edu/artworks/14917",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Japanese Print Purchase Fund Purchased from Carl H. Boehringer, Bay City, Michigan",
+   "accession": "1962.675",
+   "qid": "",
+   "rooms": [
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "children",
+    "it": "dei bambini"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-154238",
+   "title": "Machinist's Apprentice",
+   "maker": "unknown",
+   "date": "c. 1859",
+   "year": 1859,
+   "year_end": 1859,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/154238",
+   "image_page": "https://www.artic.edu/artworks/154238",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by the Antiquarian Society",
+   "accession": "2000.13.2",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "aic-156887",
+   "title": "Table Clock",
+   "maker": "André Charles Boulle",
+   "date": "c. 1675",
+   "year": 1675,
+   "year_end": 1680,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/156887",
+   "image_page": "https://www.artic.edu/artworks/156887",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Through prior gift of Mr. and Mrs. A. Watson Armour",
+   "accession": "2001.117",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a clock",
+    "it": "un orologio"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-157056",
+   "title": "Mrs. Herbert Duckworth",
+   "maker": "Julia Margaret Cameron",
+   "date": "April 1867",
+   "year": 1867,
+   "year_end": 1867,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/157056",
+   "image_page": "https://www.artic.edu/artworks/157056",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "The Mary and Leigh Block Endowment Fund",
+   "accession": "2001.59",
+   "qid": "",
+   "rooms": [
+    "faces",
+    "red"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-159136",
+   "title": "Portrait Bust of a Woman",
+   "maker": "unknown",
+   "date": "Mid–2nd century",
+   "year": 145,
+   "year_end": 150,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/159136",
+   "image_page": "https://www.artic.edu/artworks/159136",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by The Antiquarian Society in honor of Ian Wardropper, the Classical Art Society, Mr. and Mrs. Isak V. Gerson, James and Bonnie Pritchard, and Mrs. Hugo Sonnenschein…",
+   "accession": "2002.11",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-179781",
+   "title": "Pallu (Shawl Border) Fragment",
+   "maker": "unknown",
+   "date": "c. 1820",
+   "year": 1820,
+   "year_end": 1830,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/179781",
+   "image_page": "https://www.artic.edu/artworks/179781",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of the Mr. and Mrs. Martin A. Ryerson Collection",
+   "accession": "1937.1231c",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-179782",
+   "title": "Shawl Border (Pallu)",
+   "maker": "unknown",
+   "date": "c. 1820",
+   "year": 1820,
+   "year_end": 1830,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/179782",
+   "image_page": "https://www.artic.edu/artworks/179782",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of the Mr. and Mrs. Martin A. Ryerson Collection",
+   "accession": "1937.1231b",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-181173",
+   "title": "Panel",
+   "maker": "unknown",
+   "date": "Probably Saadi (السعديون; Saʿdī) dynasty (1510-1659), 16th-17th century",
+   "year": 1575,
+   "year_end": 1650,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/181173",
+   "image_page": "https://www.artic.edu/artworks/181173",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mrs. Gulnar Kheirallah Bosch",
+   "accession": "2003.105",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-185613",
+   "title": "Wall Hanging Composed of Three Panels",
+   "maker": "unknown",
+   "date": "1825/75",
+   "year": 1850,
+   "year_end": 1875,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/185613",
+   "image_page": "https://www.artic.edu/artworks/185613",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Guido Goldman",
+   "accession": "2005.600",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-19169",
+   "title": "A Hawk on a Cliff near a Kiri Tree",
+   "maker": "Torii Kiyomasu I",
+   "date": "c. 1716",
+   "year": 1716,
+   "year_end": 1721,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/19169",
+   "image_page": "https://www.artic.edu/artworks/19169",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Clarence Buckingham Collection",
+   "accession": "1925.1735",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "yellow"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-19183",
+   "title": "The Treasure Ship",
+   "maker": "Furuyama Moromasa",
+   "date": "c. 1712",
+   "year": 1712,
+   "year_end": 1717,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/19183",
+   "image_page": "https://www.artic.edu/artworks/19183",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Clarence Buckingham Collection",
+   "accession": "1925.1742",
+   "qid": "",
+   "rooms": [
+    "sea",
+    "yellow"
+   ],
+   "word": {
+    "en": "a ship",
+    "it": "una nave"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-210511",
+   "title": "A Monumental Portrait of a Monkey",
+   "maker": "unknown",
+   "date": "c. 1705–1710",
+   "year": 1708,
+   "year_end": 1715,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/210511",
+   "image_page": "https://www.artic.edu/artworks/210511",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Lacy Armour Fund, James and Marilynn Alsdorf Acquisition Fund",
+   "accession": "2011.248",
+   "qid": "Q20268511",
+   "rooms": [
+    "animals",
+    "yellow"
+   ],
+   "word": {
+    "en": "a monkey",
+    "it": "una scimmietta"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-21932",
+   "title": "Melon-Shaped Ewer with Chrysanthemum and Peony Motifs",
+   "maker": "unknown",
+   "date": "Goryeo dynasty (918–1392), 13th century",
+   "year": 1251,
+   "year_end": 1300,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/21932",
+   "image_page": "https://www.artic.edu/artworks/21932",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Russell Tyson",
+   "accession": "1964.952",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "aic-21940",
+   "title": "Ewer with Stylized Peonies and Chrysanthemums",
+   "maker": "unknown",
+   "date": "Goryeo dynasty (918–1392), late 12th century",
+   "year": 1182,
+   "year_end": 1199,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/21940",
+   "image_page": "https://www.artic.edu/artworks/21940",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Russell Tyson",
+   "accession": "1964.955a-b",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "aic-243168",
+   "title": "Portraits of Serafina, Gaetanino and Ciccillo di Ottaiano",
+   "maker": "Marquis Filippo Petrone",
+   "date": "1815",
+   "year": 1815,
+   "year_end": 1815,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/243168",
+   "image_page": "https://www.artic.edu/artworks/243168",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Grace R. Smith Textile Endowment and Pauline S. Armstrong Fund",
+   "accession": "2018.206.2",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "faces"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-272364",
+   "title": "Confectionary Box",
+   "maker": "Meissen Porcelain Manufactory",
+   "date": "1746",
+   "year": 1746,
+   "year_end": 1746,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/272364",
+   "image_page": "https://www.artic.edu/artworks/272364",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by Norman and Virginia Bobins, The Robert Thomas Bobins Foundation",
+   "accession": "2024.64a-b",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-276141",
+   "title": "Ewer and Basin",
+   "maker": "Real Fabbrica della porcellana di Capodimonte",
+   "date": "c. 1745",
+   "year": 1745,
+   "year_end": 1750,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/276141",
+   "image_page": "https://www.artic.edu/artworks/276141",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Robert Norman Chatain in memory of Professor Alfred Chatain",
+   "accession": "1957.490a-b",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-34306",
+   "title": "Portrait of Louis XV",
+   "maker": "Jacob Christoph Le Blon",
+   "date": "1739",
+   "year": 1739,
+   "year_end": 1739,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/34306",
+   "image_page": "https://www.artic.edu/artworks/34306",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "William McCallin McKee Memorial Collection",
+   "accession": "1927.390",
+   "qid": "Q123378341",
+   "rooms": [
+    "faces",
+    "blue"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-38930",
+   "title": "Two Plant Specimens",
+   "maker": "William Henry Fox Talbot",
+   "date": "1839",
+   "year": 1839,
+   "year_end": 1839,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/38930",
+   "image_page": "https://www.artic.edu/artworks/38930",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Edward E. Ayer Endowment in memory of Charles L. Hutchinson",
+   "accession": "1972.325",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-40074",
+   "title": "Ewer and Basin",
+   "maker": "unknown",
+   "date": "c. 1720",
+   "year": 1720,
+   "year_end": 1725,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/40074",
+   "image_page": "https://www.artic.edu/artworks/40074",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by the Antiquarian Society, S. J. Phillips, and Frank Partridge, Ltd.; gift in honor of Charles C. Cunningham; Emily Crane Chadbourne Fund",
+   "accession": "1972.759a-b",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a bowl",
+    "it": "una ciotola"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-40130",
+   "title": "Interior with a Portrait of a Young Lady Before a Bust",
+   "maker": "Claude Jean Baptiste Hoin",
+   "date": "1788",
+   "year": 1788,
+   "year_end": 1788,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/40130",
+   "image_page": "https://www.artic.edu/artworks/40130",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by Mrs. Henry C. Woods",
+   "accession": "1972.775",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-41952",
+   "title": "Bowl with Floral Scrolls",
+   "maker": "unknown",
+   "date": "Qing dynasty (1644–1911), Daoguang period (1821–1850)",
+   "year": 1836,
+   "year_end": 1850,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/41952",
+   "image_page": "https://www.artic.edu/artworks/41952",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Henry C. Schwab",
+   "accession": "1941.528",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-43060",
+   "title": "Incense Burner in the Form of a Duck",
+   "maker": "unknown",
+   "date": "Song dynasty (960–1279), 12th century",
+   "year": 1150,
+   "year_end": 1200,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/43060",
+   "image_page": "https://www.artic.edu/artworks/43060",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Russell Tyson",
+   "accession": "1941.963",
+   "qid": "Q136444059",
+   "rooms": [
+    "birds",
+    "animals",
+    "flowers"
+   ],
+   "word": {
+    "en": "a duck",
+    "it": "un'anatra"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "aic-45717",
+   "title": "Amphoriskos (Container for Oil)",
+   "maker": "unknown",
+   "date": "late 6th-early 5th century BCE",
+   "year": -500,
+   "year_end": -450,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/45717",
+   "image_page": "https://www.artic.edu/artworks/45717",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Theodore W. and Frances S. Robinson",
+   "accession": "1942.641",
+   "qid": "",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a glass",
+    "it": "un bicchiere"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-4706",
+   "title": "Relief Fragments Depicting a Winged Woman and Two Deer",
+   "maker": "unknown",
+   "date": "Early 1st century",
+   "year": 51,
+   "year_end": 100,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/4706",
+   "image_page": "https://www.artic.edu/artworks/4706",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mrs. Edith Healy Hill",
+   "accession": "1922.4429",
+   "qid": "",
+   "rooms": [
+    "animals",
+    "blue"
+   ],
+   "word": {
+    "en": "a deer",
+    "it": "un cervo"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-49691",
+   "title": "Bed Rug",
+   "maker": "unknown",
+   "date": "1796",
+   "year": 1796,
+   "year_end": 1796,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/49691",
+   "image_page": "https://www.artic.edu/artworks/49691",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Purchased with funds provided by the Needlework and Textile Guild",
+   "accession": "1944.27",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-53767",
+   "title": "Ko-Kutani ware plate with design of a squirrel in a tree",
+   "maker": "unknown",
+   "date": "17th century",
+   "year": 1700,
+   "year_end": 1705,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/53767",
+   "image_page": "https://www.artic.edu/artworks/53767",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "James W. and Marilynn Alsdorf Collection",
+   "accession": "1978.810",
+   "qid": "",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a squirrel",
+    "it": "uno scoiattolo"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "aic-55996",
+   "title": "Wallpaper Panel with Birds and Flowering Trees",
+   "maker": "unknown",
+   "date": "Late 18th/early 19th century",
+   "year": 1800,
+   "year_end": 1825,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/55996",
+   "image_page": "https://www.artic.edu/artworks/55996",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mrs. E. Marshall Field",
+   "accession": "1928.194",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "flowers"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "aic-62053",
+   "title": "Pitcher",
+   "maker": "unknown",
+   "date": "4th-5th century",
+   "year": 401,
+   "year_end": 500,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/62053",
+   "image_page": "https://www.artic.edu/artworks/62053",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Theodore W. and Frances S. Robinson",
+   "accession": "1947.945",
+   "qid": "",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a jug",
+    "it": "una brocca"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-64039",
+   "title": "Ewer in the Form of a Melon with Bamboo Spout",
+   "maker": "unknown",
+   "date": "Goryeo dynasty (918–1392), 12th century",
+   "year": 1150,
+   "year_end": 1199,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/64039",
+   "image_page": "https://www.artic.edu/artworks/64039",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Russell Tyson",
+   "accession": "1910.21a-b",
+   "qid": "",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "a melon",
+    "it": "un melone"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "aic-73241",
+   "title": "Ewer with Peonies and Scrolling Leaves",
+   "maker": "unknown",
+   "date": "Goryeo dynasty (918–1392), early 12th century",
+   "year": 1118,
+   "year_end": 1135,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/73241",
+   "image_page": "https://www.artic.edu/artworks/73241",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mr. Russell Tyson",
+   "accession": "1950.1632",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "aic-7768",
+   "title": "Sugar Bowl with Cover",
+   "maker": "unknown",
+   "date": "1790–1800",
+   "year": 1795,
+   "year_end": 1800,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/7768",
+   "image_page": "https://www.artic.edu/artworks/7768",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Frederick S. Colburn",
+   "accession": "1958.217a-b",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a boat",
+    "it": "una barca"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "aic-78530",
+   "title": "Kani Jamawar (Fabric for a Jama Coat or Shawl)",
+   "maker": "unknown",
+   "date": "1825–75",
+   "year": 1850,
+   "year_end": 1875,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/78530",
+   "image_page": "https://www.artic.edu/artworks/78530",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mrs. C. Phillip Miller",
+   "accession": "1952.1024",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "aic-7855",
+   "title": "Tea Caddy with Cover",
+   "maker": "unknown",
+   "date": "c. 1750",
+   "year": 1750,
+   "year_end": 1750,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/7855",
+   "image_page": "https://www.artic.edu/artworks/7855",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Bequest of Frederick S. Colburn",
+   "accession": "1958.246a-b",
+   "qid": "",
+   "rooms": [
+    "animals",
+    "sea",
+    "flowers"
+   ],
+   "word": {
+    "en": "a dog",
+    "it": "un cane"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "aic-93900",
+   "title": "Portrait of a Man in Costume",
+   "maker": "unknown",
+   "date": "c. 1767–68",
+   "year": 1768,
+   "year_end": 1768,
+   "museum": "Art Institute of Chicago",
+   "source": "aic",
+   "source_url": "https://www.artic.edu/artworks/93900",
+   "image_page": "https://www.artic.edu/artworks/93900",
+   "image_licence": "CC0",
+   "image_credit": "Art Institute of Chicago, Open Access (CC0)",
+   "credit": "Gift of Mary and Leigh Block in honor of John Maxon",
+   "accession": "1977.123",
+   "qid": "Q20268103",
+   "rooms": [
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-1047",
+   "title": "Bureau table",
+   "maker": "John Townsend",
+   "date": "ca. 1765",
+   "year": 1764,
+   "year_end": 1765,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/1047",
+   "image_page": "https://www.metmuseum.org/art/collection/search/1047",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mrs. Russell Sage, 1909",
+   "accession": "10.125.83",
+   "qid": "Q29382878",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a table",
+    "it": "un tavolo"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-10969",
+   "title": "George Washington",
+   "maker": "Horatio Greenough",
+   "date": "1827–28; carved, ca. 1832",
+   "year": 1828,
+   "year_end": 1828,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/10969",
+   "image_page": "https://www.metmuseum.org/art/collection/search/10969",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mrs. John Falconer, 1884",
+   "accession": "84.8.2",
+   "qid": "Q83560183",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-11734",
+   "title": "Still Life: Balsam Apple and Vegetables",
+   "maker": "James Peale",
+   "date": "ca. 1820s",
+   "year": 1819,
+   "year_end": 1820,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/11734",
+   "image_page": "https://www.metmuseum.org/art/collection/search/11734",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Maria DeWitt Jesup Fund, 1939",
+   "accession": "39.52",
+   "qid": "Q20170246",
+   "rooms": [
+    "fruit",
+    "yellow"
+   ],
+   "word": {
+    "en": "an apple",
+    "it": "una mela"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-11938",
+   "title": "Still Life: Flowers and Fruit",
+   "maker": "Severin Roesen",
+   "date": "1850–55",
+   "year": 1853,
+   "year_end": 1855,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/11938",
+   "image_page": "https://www.metmuseum.org/art/collection/search/11938",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Bequest of Charles Allen Munn, by exchange, Fosburgh Fund Inc. and Mr. and Mrs. J. William Middendorf II Gifts, and Henry G. Keasbey Bequest, 1967",
+   "accession": "67.111",
+   "qid": "Q19924124",
+   "rooms": [
+    "flowers",
+    "fruit"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-13141",
+   "title": "William Tilden Blodgett",
+   "maker": "John Quincy Adams Ward",
+   "date": "1865",
+   "year": 1865,
+   "year_end": 1865,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/13141",
+   "image_page": "https://www.metmuseum.org/art/collection/search/13141",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mrs. John Quincy Adams Ward, 1910",
+   "accession": "10.200",
+   "qid": "Q20176828",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-13349",
+   "title": "Still Life: Peaches and Grapes",
+   "maker": "John A. Woodside",
+   "date": "Ca. 1825",
+   "year": 1825,
+   "year_end": 1830,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/13349",
+   "image_page": "https://www.metmuseum.org/art/collection/search/13349",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1941",
+   "accession": "41.152.1",
+   "qid": "Q20172005",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "grapes",
+    "it": "l'uva"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-13350",
+   "title": "Still Life: Peaches, Apple, and Pear",
+   "maker": "John A. Woodside",
+   "date": "ca. 1825",
+   "year": 1824,
+   "year_end": 1825,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/13350",
+   "image_page": "https://www.metmuseum.org/art/collection/search/13350",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1941",
+   "accession": "41.152.2",
+   "qid": "Q19925295",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "an apple",
+    "it": "una mela"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-14472",
+   "title": "The Contest for the Bouquet: The Family of Robert Gordon in Their New York Dining-Room",
+   "maker": "Seymour Joseph Guy",
+   "date": "1866",
+   "year": 1866,
+   "year_end": 1866,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/14472",
+   "image_page": "https://www.metmuseum.org/art/collection/search/14472",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Gift of William E. Dodge, by exchange, and Lila Acheson Wallace Gift, 1992",
+   "accession": "1992.128",
+   "qid": "Q20170511",
+   "rooms": [
+    "flowers",
+    "faces"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-193410",
+   "title": "Watch in the form of an Egyptian lyre",
+   "maker": "Philippe Meynadier",
+   "date": "ca. 1800–10",
+   "year": 1805,
+   "year_end": 1815,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/193410",
+   "image_page": "https://www.metmuseum.org/art/collection/search/193410",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Laura Frances Hearn, 1917",
+   "accession": "17.101.86",
+   "qid": "Q116310557",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "music",
+    "it": "la musica"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-193544",
+   "title": "Cup in the form of a stag",
+   "maker": "Christoph Beham",
+   "date": "ca. 1600–1610",
+   "year": 1600,
+   "year_end": 1605,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/193544",
+   "image_page": "https://www.metmuseum.org/art/collection/search/193544",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.190.564a, b",
+   "qid": "",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a deer",
+    "it": "un cervo"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-193582",
+   "title": "Nautilus cup",
+   "maker": "unknown",
+   "date": "1602",
+   "year": 1602,
+   "year_end": 1602,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/193582",
+   "image_page": "https://www.metmuseum.org/art/collection/search/193582",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.190.604",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-193606",
+   "title": "Celestial globe with clockwork",
+   "maker": "Gerhard Emmoser",
+   "date": "1579",
+   "year": 1579,
+   "year_end": 1579,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/193606",
+   "image_page": "https://www.metmuseum.org/art/collection/search/193606",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.190.636",
+   "qid": "Q29383537",
+   "rooms": [
+    "creatures"
+   ],
+   "word": {
+    "en": "a flying horse",
+    "it": "un cavallo con le ali"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-193806",
+   "title": "Snuffbox with miniature of the Empress Marie-Louise, the King of Rome, and Napoléon I",
+   "maker": "Gabriel-Raoul Morel",
+   "date": "ca. 1815",
+   "year": 1815,
+   "year_end": 1820,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/193806",
+   "image_page": "https://www.metmuseum.org/art/collection/search/193806",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.190.1114",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-194458",
+   "title": "The Triumph of Love over Time",
+   "maker": "Augustin Pajou",
+   "date": "ca. 1780–90",
+   "year": 1785,
+   "year_end": 1795,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/194458",
+   "image_page": "https://www.metmuseum.org/art/collection/search/194458",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.190.2126",
+   "qid": "Q116310483",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a clock",
+    "it": "un orologio"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-195223",
+   "title": "Display dish with Charles II (1630–1685) in a tree",
+   "maker": "Thomas Toft",
+   "date": "ca. 1680",
+   "year": 1680,
+   "year_end": 1685,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/195223",
+   "image_page": "https://www.metmuseum.org/art/collection/search/195223",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1924",
+   "accession": "24.241.2",
+   "qid": "Q29383551",
+   "rooms": [
+    "creatures",
+    "animals"
+   ],
+   "word": {
+    "en": "a unicorn",
+    "it": "un unicorno"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-196378",
+   "title": "Louis Nicolas Victor de Félix, Comte du Muy and Marshal of France (1711–1775)",
+   "maker": "Jean Jacques Caffiéri",
+   "date": "1776",
+   "year": 1776,
+   "year_end": 1776,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/196378",
+   "image_page": "https://www.metmuseum.org/art/collection/search/196378",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1928",
+   "accession": "28.193",
+   "qid": "Q116374109",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-199036",
+   "title": "Young girl identified as Anne Audéoud of Geneva (1776–1840)",
+   "maker": "Jean Antoine Houdon",
+   "date": "first modeled ca. 1779–80",
+   "year": 1780,
+   "year_end": 1785,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/199036",
+   "image_page": "https://www.metmuseum.org/art/collection/search/199036",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Bertha H. Buswell, 1941",
+   "accession": "42.23.2",
+   "qid": "Q116374068",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a girl",
+    "it": "una bambina"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-199404",
+   "title": "Ewer from Burghley House, Lincolnshire",
+   "maker": "unknown",
+   "date": "Chinese porcelain 1573– ca. 1585, British mounts ca. 1585",
+   "year": 1579,
+   "year_end": 1585,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/199404",
+   "image_page": "https://www.metmuseum.org/art/collection/search/199404",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1944",
+   "accession": "44.14.2",
+   "qid": "Q29383570",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-205005",
+   "title": "Nautilus shell box",
+   "maker": "unknown",
+   "date": "1619/20, with later restorations",
+   "year": 1620,
+   "year_end": 1620,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/205005",
+   "image_page": "https://www.metmuseum.org/art/collection/search/205005",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Irwin Untermyer, 1968",
+   "accession": "68.141.228",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-205719",
+   "title": "Denis Diderot (1713–1784)",
+   "maker": "Jean Antoine Houdon",
+   "date": "1773",
+   "year": 1773,
+   "year_end": 1773,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/205719",
+   "image_page": "https://www.metmuseum.org/art/collection/search/205719",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Charles Wrightsman, 1974",
+   "accession": "1974.291",
+   "qid": "Q116373979",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-206992",
+   "title": "Wall clock (cartel)",
+   "maker": "Etienne LeNoir",
+   "date": "ca. 1735–40",
+   "year": 1738,
+   "year_end": 1745,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/206992",
+   "image_page": "https://www.metmuseum.org/art/collection/search/206992",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Jack and Belle Linsky Collection, 1982",
+   "accession": "1982.60.84",
+   "qid": "Q116307281",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-207266",
+   "title": "Pendant in the form of a parrot",
+   "maker": "unknown",
+   "date": "late 16th–early 17th century",
+   "year": 1600,
+   "year_end": 1615,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/207266",
+   "image_page": "https://www.metmuseum.org/art/collection/search/207266",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Jack and Belle Linsky Collection, 1982",
+   "accession": "1982.60.390",
+   "qid": "Q116309968",
+   "rooms": [
+    "birds",
+    "red"
+   ],
+   "word": {
+    "en": "a parrot",
+    "it": "un pappagallo"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-207551",
+   "title": "Floral still life",
+   "maker": "Dirck van Rijswijck",
+   "date": "1662",
+   "year": 1662,
+   "year_end": 1662,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/207551",
+   "image_page": "https://www.metmuseum.org/art/collection/search/207551",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, The Howard Bayne and Rogers Funds, 1986",
+   "accession": "1986.21",
+   "qid": "Q116307560",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-229658",
+   "title": "Panel of brocaded silk",
+   "maker": "James Leman (British, 1688–1745)",
+   "date": "ca. 1720",
+   "year": 1720,
+   "year_end": 1725,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/229658",
+   "image_page": "https://www.metmuseum.org/art/collection/search/229658",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1979",
+   "accession": "1979.387.2",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-240553",
+   "title": "Terracotta krater with lid surmounted by a small hydria",
+   "maker": "Cesnola Painter",
+   "date": "ca. 750–740 BCE",
+   "year": -749,
+   "year_end": -700,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/240553",
+   "image_page": "https://www.metmuseum.org/art/collection/search/240553",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Cesnola Collection, Purchased by subscription, 1874–76",
+   "accession": "74.51.965",
+   "qid": "Q18708810",
+   "rooms": [
+    "horses",
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-240554",
+   "title": "Terracotta chariot krater",
+   "maker": "unknown",
+   "date": "ca. 1300–1230 BCE",
+   "year": -1499,
+   "year_end": -1000,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/240554",
+   "image_page": "https://www.metmuseum.org/art/collection/search/240554",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Cesnola Collection, Purchased by subscription, 1874–76",
+   "accession": "74.51.966",
+   "qid": "Q116295887",
+   "rooms": [
+    "horses"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-244853",
+   "title": "Terracotta alabastron (perfume vase)",
+   "maker": "Kerameikos Group",
+   "date": "ca. 630–615 BCE",
+   "year": -622,
+   "year_end": -615,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/244853",
+   "image_page": "https://www.metmuseum.org/art/collection/search/244853",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of L. P. di Cesnola, 1876",
+   "accession": "76.12.2",
+   "qid": "Q116288789",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-244854",
+   "title": "Terracotta alabastron (perfume vase)",
+   "maker": "Potnia Painter",
+   "date": "ca. 620–590 BCE",
+   "year": -605,
+   "year_end": -590,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/244854",
+   "image_page": "https://www.metmuseum.org/art/collection/search/244854",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of L. P. di Cesnola, 1876",
+   "accession": "76.12.3",
+   "qid": "Q116288792",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a swan",
+    "it": "un cigno"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-245193",
+   "title": "Glass hemispherical bowl",
+   "maker": "unknown",
+   "date": "mid-2nd–early 1st century BCE",
+   "year": -112,
+   "year_end": -75,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/245193",
+   "image_page": "https://www.metmuseum.org/art/collection/search/245193",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Henry G. Marquand, 1881",
+   "accession": "81.10.36",
+   "qid": "Q116295399",
+   "rooms": [
+    "yellow"
+   ],
+   "word": {
+    "en": "a bowl",
+    "it": "una ciotola"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-263192",
+   "title": "Pekin. No. 923",
+   "maker": "Lai Afong",
+   "date": "1867",
+   "year": 1867,
+   "year_end": 1867,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/263192",
+   "image_page": "https://www.metmuseum.org/art/collection/search/263192",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert O. Dougan Collection, Gift of Warner Communications Inc., 1981",
+   "accession": "1981.1229.51.1",
+   "qid": "Q97152491",
+   "rooms": [
+    "animals",
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a camel",
+    "it": "un cammello"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-267019",
+   "title": "American Barque \"Jane Tudor,\" Conway Bay",
+   "maker": "David Johnson",
+   "date": "ca. 1855",
+   "year": 1855,
+   "year_end": 1857,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/267019",
+   "image_page": "https://www.metmuseum.org/art/collection/search/267019",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Nancy and Edwin Marks, Joyce and Robert Menschel, and Harriette and Noel Levine Gifts, 1994",
+   "accession": "1994.182",
+   "qid": "Q29384055",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a ship",
+    "it": "una nave"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-269242",
+   "title": "[Seated Lady in Striped Dress with Four Little Girls]",
+   "maker": "Franz Antoine",
+   "date": "1850s–60s",
+   "year": 1860,
+   "year_end": 1869,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/269242",
+   "image_page": "https://www.metmuseum.org/art/collection/search/269242",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "David Hunter McAlpin Fund, 1948",
+   "accession": "48.83.26",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a girl",
+    "it": "una bambina"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-269245",
+   "title": "[Hermine, Alfons and Eugen Antoine and Mathias Häusermann on a fallen tree]",
+   "maker": "Franz Antoine",
+   "date": "1850s–60s",
+   "year": 1860,
+   "year_end": 1869,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/269245",
+   "image_page": "https://www.metmuseum.org/art/collection/search/269245",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "David Hunter McAlpin Fund, 1948",
+   "accession": "48.83.29",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a girl",
+    "it": "una bambina"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-282043",
+   "title": "Zoe, Maid of Athens",
+   "maker": "Julia Margaret Cameron",
+   "date": "1866",
+   "year": 1866,
+   "year_end": 1866,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/282043",
+   "image_page": "https://www.metmuseum.org/art/collection/search/282043",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Rubel Collection, Purchase, Lila Acheson Wallace, Ann Tenenbaum and Thomas H. Lee, and Muriel Kallis Newman Gifts, 1997",
+   "accession": "1997.382.38",
+   "qid": "Q29384117",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-283087",
+   "title": "[Still Life with Fruit]",
+   "maker": "Roger Fenton",
+   "date": "1860",
+   "year": 1860,
+   "year_end": 1860,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/283087",
+   "image_page": "https://www.metmuseum.org/art/collection/search/283087",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gilman Collection, Gift of The Howard Gilman Foundation, 2005",
+   "accession": "2005.100.15",
+   "qid": "Q104213312",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "grapes",
+    "it": "l'uva"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-283171",
+   "title": "Interprète de la légation Austro-Hongroise",
+   "maker": "Raimund von Stillfried",
+   "date": "1870s",
+   "year": 1875,
+   "year_end": 1879,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/283171",
+   "image_page": "https://www.metmuseum.org/art/collection/search/283171",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gilman Collection, Museum Purchase, 2005",
+   "accession": "2005.100.505.1 (3a)",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-322499",
+   "title": "Belt clasp",
+   "maker": "unknown",
+   "date": "ca. 1st–2nd century CE",
+   "year": 101,
+   "year_end": 200,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/322499",
+   "image_page": "https://www.metmuseum.org/art/collection/search/322499",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1921",
+   "accession": "21.166.5",
+   "qid": "Q29384411",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-322585",
+   "title": "Panel with striding lion",
+   "maker": "unknown",
+   "date": "ca. 604–562 BCE",
+   "year": -583,
+   "year_end": -562,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/322585",
+   "image_page": "https://www.metmuseum.org/art/collection/search/322585",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1931",
+   "accession": "31.13.1",
+   "qid": "Q29384413",
+   "rooms": [
+    "animals",
+    "blue"
+   ],
+   "word": {
+    "en": "a lion",
+    "it": "un leone"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "met-324290",
+   "title": "Plaque with horned lion-griffins",
+   "maker": "unknown",
+   "date": "ca. 6th–4th century BCE",
+   "year": -450,
+   "year_end": -300,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/324290",
+   "image_page": "https://www.metmuseum.org/art/collection/search/324290",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1954",
+   "accession": "54.3.2",
+   "qid": "Q29384459",
+   "rooms": [
+    "creatures",
+    "yellow"
+   ],
+   "word": {
+    "en": "a griffin",
+    "it": "un grifone"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-324291",
+   "title": "Vessel terminating in the forepart of a fantastic leonine creature",
+   "maker": "unknown",
+   "date": "ca. 5th century BCE",
+   "year": -450,
+   "year_end": -400,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/324291",
+   "image_page": "https://www.metmuseum.org/art/collection/search/324291",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1954",
+   "accession": "54.3.3",
+   "qid": "Q5901143",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a lion",
+    "it": "un leone"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-324917",
+   "title": "Storage jar decorated with mountain goats",
+   "maker": "unknown",
+   "date": "ca. 4000–3600 BCE",
+   "year": -3800,
+   "year_end": -3595,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/324917",
+   "image_page": "https://www.metmuseum.org/art/collection/search/324917",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Joseph Pulitzer Bequest, 1959",
+   "accession": "59.52",
+   "qid": "Q29384476",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a goat",
+    "it": "una capra"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-325511",
+   "title": "Cup with a frieze of gazelles",
+   "maker": "unknown",
+   "date": "ca. early 1st millennium BCE",
+   "year": -875,
+   "year_end": -750,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/325511",
+   "image_page": "https://www.metmuseum.org/art/collection/search/325511",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1962",
+   "accession": "62.84",
+   "qid": "Q29384483",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "an animal",
+    "it": "un animale"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-336461",
+   "title": "Portrait of Charlotte Duchesne",
+   "maker": "Philippe de Champaigne",
+   "date": "ca. 1628",
+   "year": 1628,
+   "year_end": 1628,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/336461",
+   "image_page": "https://www.metmuseum.org/art/collection/search/336461",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Lila Acheson Wallace Gift; Gifts in memory of Jacob Bean, Lawrence Turcic, and Howard J. Barnet; and The Schiff Foundation, David L. Klein Jr. Memorial Foundation Inc. and Harry Liebovitz…",
+   "accession": "1994.7",
+   "qid": "",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-338712",
+   "title": "Four-master and Two Three-masters Anchored near a Fortified Island, from \"The Sailing Vessels\"",
+   "maker": "Frans Huys",
+   "date": "1561–65",
+   "year": 1563,
+   "year_end": 1565,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/338712",
+   "image_page": "https://www.metmuseum.org/art/collection/search/338712",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Alexandrine Sinsheimer, 1958",
+   "accession": "59.534.23",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a ship",
+    "it": "una nave"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-382608",
+   "title": "Still Life with Flowers, a Snail and Insects",
+   "maker": "Joris Hoefnagel",
+   "date": "1589",
+   "year": 1589,
+   "year_end": 1589,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/382608",
+   "image_page": "https://www.metmuseum.org/art/collection/search/382608",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Charles and Jessie Price, Jean A. Bonna, and Annette de la Renta Gifts, and The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 2008",
+   "accession": "2008.110",
+   "qid": "",
+   "rooms": [
+    "animals",
+    "flowers"
+   ],
+   "word": {
+    "en": "a snail",
+    "it": "una lumaca"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-39664",
+   "title": "Irises at Yatsuhashi (Eight Bridges)",
+   "maker": "Ogata Kōrin",
+   "date": "after 1709",
+   "year": 1713,
+   "year_end": 1716,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/39664",
+   "image_page": "https://www.metmuseum.org/art/collection/search/39664",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Louisa Eldridge McBurney Gift, 1953",
+   "accession": "53.7.1, .2",
+   "qid": "Q83562223",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-39665",
+   "title": "“An Imperial Excursion” (Miyuki), “A Boat Cast Adrift” (Ukifune), and “The Barrier Gate” (Sekiya)",
+   "maker": "Tosa Mitsuyoshi",
+   "date": "mid-16th–early 17th century",
+   "year": 1592,
+   "year_end": 1633,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/39665",
+   "image_page": "https://www.metmuseum.org/art/collection/search/39665",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1955",
+   "accession": "55.94.1, .2",
+   "qid": "",
+   "rooms": [
+    "horses",
+    "sea",
+    "yellow"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-42301",
+   "title": "Maebyeong (plum bottle) decorated with cranes and clouds",
+   "maker": "unknown",
+   "date": "second half 12th century",
+   "year": 1175,
+   "year_end": 1199,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/42301",
+   "image_page": "https://www.metmuseum.org/art/collection/search/42301",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Sadajiro Yamanaka, 1911",
+   "accession": "11.8.1",
+   "qid": "",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a crane",
+    "it": "una gru"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-42311",
+   "title": "Brush holder with lotus decoration",
+   "maker": "unknown",
+   "date": "mid-19th century",
+   "year": 1850,
+   "year_end": 1866,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/42311",
+   "image_page": "https://www.metmuseum.org/art/collection/search/42311",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Frederick C. Hewitt Fund, 1911",
+   "accession": "11.142.1",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "none"
+  },
+  {
+   "id": "met-42585",
+   "title": "Small Shoulder Drum (Kotsuzumi) with Hydrangeas for Noh Performance",
+   "maker": "unknown",
+   "date": "17th century",
+   "year": 1650,
+   "year_end": 1699,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/42585",
+   "image_page": "https://www.metmuseum.org/art/collection/search/42585",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Yukikazu Iwasa, in honor of Mrs. Shizuko Iwasa, 1992",
+   "accession": "1992.254a–e",
+   "qid": "Q116314275",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "a drum",
+    "it": "un tamburo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-435779",
+   "title": "Portrait of a Woman",
+   "maker": "British Painter",
+   "date": "ca. 1600",
+   "year": 1600,
+   "year_end": 1605,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435779",
+   "image_page": "https://www.metmuseum.org/art/collection/search/435779",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1911",
+   "accession": "11.149.1",
+   "qid": "Q19912680",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-435802",
+   "title": "Portrait of a Young Man",
+   "maker": "Bronzino (Agnolo di Cosimo di Mariano)",
+   "date": "1530s",
+   "year": 1535,
+   "year_end": 1539,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/435802",
+   "image_page": "https://www.metmuseum.org/art/collection/search/435802",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+   "accession": "29.100.16",
+   "qid": "Q3937730",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-436252",
+   "title": "James Stuart (1612–1655), Duke of Richmond and Lennox",
+   "maker": "Anthony van Dyck",
+   "date": "ca. 1633–35",
+   "year": 1634,
+   "year_end": 1635,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436252",
+   "image_page": "https://www.metmuseum.org/art/collection/search/436252",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Marquand Collection, Gift of Henry G. Marquand, 1889",
+   "accession": "89.15.16",
+   "qid": "Q3937577",
+   "rooms": [
+    "animals",
+    "faces"
+   ],
+   "word": {
+    "en": "a dog",
+    "it": "un cane"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-436290",
+   "title": "Flowers by a Stone Vase",
+   "maker": "Peter Faes",
+   "date": "1786",
+   "year": 1786,
+   "year_end": 1786,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436290",
+   "image_page": "https://www.metmuseum.org/art/collection/search/436290",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Catherine D. Wentworth, 1948",
+   "accession": "48.187.737",
+   "qid": "Q19913392",
+   "rooms": [
+    "flowers",
+    "yellow"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-436545",
+   "title": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+   "maker": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1787–88",
+   "year": 1788,
+   "year_end": 1788,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436545",
+   "image_page": "https://www.metmuseum.org/art/collection/search/436545",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Jules Bache Collection, 1949",
+   "accession": "49.7.41",
+   "qid": "Q3035829",
+   "rooms": [
+    "birds",
+    "animals",
+    "faces"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-436658",
+   "title": "Hermann von Wedigh III (died 1560)",
+   "maker": "Hans Holbein the Younger",
+   "date": "1532",
+   "year": 1532,
+   "year_end": 1532,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436658",
+   "image_page": "https://www.metmuseum.org/art/collection/search/436658",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Edward S. Harkness, 1940",
+   "accession": "50.135.4",
+   "qid": "Q19911428",
+   "rooms": [
+    "faces",
+    "blue"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-436896",
+   "title": "Portrait of a Woman with a Man at a Casement",
+   "maker": "Fra Filippo Lippi",
+   "date": "ca. 1440",
+   "year": 1440,
+   "year_end": 1445,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/436896",
+   "image_page": "https://www.metmuseum.org/art/collection/search/436896",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Marquand Collection, Gift of Henry G. Marquand, 1889",
+   "accession": "89.15.19",
+   "qid": "Q3937681",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-437053",
+   "title": "The Afternoon Meal (La Merienda)",
+   "maker": "Luis Meléndez",
+   "date": "ca. 1772",
+   "year": 1772,
+   "year_end": 1772,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437053",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437053",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Jack and Belle Linsky Collection, 1982",
+   "accession": "1982.60.39",
+   "qid": "Q19911689",
+   "rooms": [
+    "fruit",
+    "yellow"
+   ],
+   "word": {
+    "en": "grapes",
+    "it": "l'uva"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-437263",
+   "title": "Princess Elizabeth (1596–1662), Later Queen of Bohemia",
+   "maker": "Robert Peake the Elder",
+   "date": "ca. 1606",
+   "year": 1606,
+   "year_end": 1611,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437263",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437263",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Kate T. Davison, in memory of her husband, Henry Pomeroy Davison, 1951",
+   "accession": "51.194.1",
+   "qid": "Q19912130",
+   "rooms": [
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-437317",
+   "title": "Still Life with Apples and Pitcher",
+   "maker": "Camille Pissarro",
+   "date": "1872",
+   "year": 1872,
+   "year_end": 1872,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437317",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437317",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Mr. and Mrs. Richard J. Bernhard Gift, by exchange, 1983",
+   "accession": "1983.166",
+   "qid": "Q19912054",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "an apple",
+    "it": "una mela"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-437487",
+   "title": "Francesco d'Este (born ca. 1429, died after 1486)",
+   "maker": "Rogier van der Weyden",
+   "date": "ca. 1460",
+   "year": 1460,
+   "year_end": 1465,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437487",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437487",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Friedsam Collection, Bequest of Michael Friedsam, 1931",
+   "accession": "32.100.43",
+   "qid": "Q3399428",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-437532",
+   "title": "Rubens, Helena Fourment (1614–1673), and Their Son Frans (1633–1678)",
+   "maker": "Peter Paul Rubens",
+   "date": "ca. 1635",
+   "year": 1635,
+   "year_end": 1640,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437532",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437532",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Charles Wrightsman, in honor of Sir John Pope-Hennessy, 1981",
+   "accession": "1981.238",
+   "qid": "Q19547185",
+   "rooms": [
+    "birds",
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a parrot",
+    "it": "un pappagallo"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-437867",
+   "title": "A Bouquet of Flowers in a Crystal Vase",
+   "maker": "Nicolaes van Veerendael",
+   "date": "1662",
+   "year": 1662,
+   "year_end": 1662,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437867",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437867",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Stephen Whitney Phoenix, 1881",
+   "accession": "81.1.652",
+   "qid": "Q19912888",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-437869",
+   "title": "Juan de Pareja (ca. 1608–1670)",
+   "maker": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+   "date": "1650",
+   "year": 1650,
+   "year_end": 1650,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437869",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437869",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Fletcher and Rogers Funds, and Bequest of Miss Adelaide Milton de Groot (1876-1967), by exchange, supplemented by gifts from friends of the Museum, 1971",
+   "accession": "1971.86",
+   "qid": "Q4717953",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-437879",
+   "title": "Study of a Young Woman",
+   "maker": "Johannes Vermeer",
+   "date": "ca. 1665–67",
+   "year": 1666,
+   "year_end": 1667,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437879",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437879",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mr. and Mrs. Charles Wrightsman, in memory of Theodore Rousseau Jr., 1979",
+   "accession": "1979.396.1",
+   "qid": "Q958088",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-437989",
+   "title": "Dish of Apples",
+   "maker": "Paul Cézanne",
+   "date": "ca. 1876–77",
+   "year": 1877,
+   "year_end": 1877,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/437989",
+   "image_page": "https://www.metmuseum.org/art/collection/search/437989",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1997, Bequest of Walter H. Annenberg, 2002",
+   "accession": "1997.60.1",
+   "qid": "Q19904864",
+   "rooms": [
+    "fruit"
+   ],
+   "word": {
+    "en": "an apple",
+    "it": "una mela"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-438543",
+   "title": "Still Life with Shells and a Chip-Wood Box",
+   "maker": "Sebastian Stoskopff",
+   "date": "late 1620s",
+   "year": 1628,
+   "year_end": 1629,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/438543",
+   "image_page": "https://www.metmuseum.org/art/collection/search/438543",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Wrightsman Fund, 2002",
+   "accession": "2002.68",
+   "qid": "Q19912305",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-444897",
+   "title": "Tile with Floral and Cloud-band Design",
+   "maker": "unknown",
+   "date": "ca. 1578",
+   "year": 1578,
+   "year_end": 1603,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/444897",
+   "image_page": "https://www.metmuseum.org/art/collection/search/444897",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of William B. Osgood Field, 1902",
+   "accession": "02.5.91",
+   "qid": "Q29384959",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-44632",
+   "title": "One Hundred Horses",
+   "maker": "Giuseppe Castiglione (Lang Shining 郎世寧)",
+   "date": "datable to 1723–25",
+   "year": 1724,
+   "year_end": 1725,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/44632",
+   "image_page": "https://www.metmuseum.org/art/collection/search/44632",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Friends of Asian Art Gifts, 1991",
+   "accession": "1991.134",
+   "qid": "Q28126677",
+   "rooms": [
+    "horses"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-446646",
+   "title": "Carpet with Scrolling Vines and Blossoms",
+   "maker": "unknown",
+   "date": "ca. 1650",
+   "year": 1650,
+   "year_end": 1675,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446646",
+   "image_page": "https://www.metmuseum.org/art/collection/search/446646",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Benjamin Altman, 1913",
+   "accession": "14.40.725",
+   "qid": "Q29385032",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-446860",
+   "title": "Luster Bowl with Winged Horse",
+   "maker": "unknown",
+   "date": "late 12th century",
+   "year": 1187,
+   "year_end": 1199,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446860",
+   "image_page": "https://www.metmuseum.org/art/collection/search/446860",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1916",
+   "accession": "16.87",
+   "qid": "Q29385034",
+   "rooms": [
+    "creatures",
+    "horses"
+   ],
+   "word": {
+    "en": "a magic animal",
+    "it": "un animale magico"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-446895",
+   "title": "Blue-Ground Dish with Floral Design",
+   "maker": "unknown",
+   "date": "ca. 1560",
+   "year": 1560,
+   "year_end": 1585,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446895",
+   "image_page": "https://www.metmuseum.org/art/collection/search/446895",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Mr. and Mrs. Isaac D. Fletcher Collection, Bequest of Isaac D. Fletcher, 1917",
+   "accession": "17.120.19",
+   "qid": "Q116242676",
+   "rooms": [
+    "flowers",
+    "blue"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-447122",
+   "title": "Portrait of a Girl in a Round Pendant",
+   "maker": "unknown",
+   "date": "late 18th–early 19th century",
+   "year": 1800,
+   "year_end": 1825,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447122",
+   "image_page": "https://www.metmuseum.org/art/collection/search/447122",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mrs. Frederick F. Thompson, 1920",
+   "accession": "20.106.2",
+   "qid": "Q116242725",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a girl",
+    "it": "una bambina"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-447608",
+   "title": "Tile Panel with Wavy-vine Design",
+   "maker": "unknown",
+   "date": "16th–17th century",
+   "year": 1600,
+   "year_end": 1699,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447608",
+   "image_page": "https://www.metmuseum.org/art/collection/search/447608",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1922",
+   "accession": "22.185.13a–f",
+   "qid": "Q116281111",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-447821",
+   "title": "Hanging or Bed Cover",
+   "maker": "unknown",
+   "date": "late 18th century",
+   "year": 1787,
+   "year_end": 1799,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447821",
+   "image_page": "https://www.metmuseum.org/art/collection/search/447821",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1925",
+   "accession": "25.166.1",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-44918",
+   "title": "Rough Waves",
+   "maker": "Ogata Kōrin",
+   "date": "ca. 1704–9",
+   "year": 1707,
+   "year_end": 1719,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/44918",
+   "image_page": "https://www.metmuseum.org/art/collection/search/44918",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1926",
+   "accession": "26.117",
+   "qid": "Q29383342",
+   "rooms": [
+    "sea",
+    "yellow"
+   ],
+   "word": {
+    "en": "the sea",
+    "it": "il mare"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-449457",
+   "title": "Animal-Spouted Pitcher",
+   "maker": "unknown",
+   "date": "9th–10th century",
+   "year": 900,
+   "year_end": 999,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/449457",
+   "image_page": "https://www.metmuseum.org/art/collection/search/449457",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1938",
+   "accession": "38.40.247",
+   "qid": "Q29385093",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-45063",
+   "title": "Butterflies and Peonies",
+   "maker": "Nam Gye-u",
+   "date": "mid- to late19th century",
+   "year": 1851,
+   "year_end": 1867,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/45063",
+   "image_page": "https://www.metmuseum.org/art/collection/search/45063",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Anonymous Gift, 1977",
+   "accession": "1977.448",
+   "qid": "Q78850286",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a butterfly",
+    "it": "una farfalla"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-450724",
+   "title": "Textile Depicting a Scene from Nizami's Khamsa",
+   "maker": "Nizami",
+   "date": "16th–17th century",
+   "year": 1600,
+   "year_end": 1699,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/450724",
+   "image_page": "https://www.metmuseum.org/art/collection/search/450724",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1946",
+   "accession": "46.156.7",
+   "qid": "",
+   "rooms": [
+    "horses",
+    "animals",
+    "red"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-451042",
+   "title": "Incense Burner of Amir Saif al-Dunya wa’l-Din ibn Muhammad al-Mawardi",
+   "maker": "Ja`far ibn Muhammad ibn `Ali",
+   "date": "dated 577 AH/1181–82 CE",
+   "year": 1182,
+   "year_end": 1182,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451042",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451042",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1951",
+   "accession": "51.56",
+   "qid": "Q29385124",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "an animal",
+    "it": "un animale"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-451097",
+   "title": "Loom Width with Serrated Leaf Design",
+   "maker": "unknown",
+   "date": "ca. 1600–1625",
+   "year": 1613,
+   "year_end": 1650,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451097",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451097",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Joseph Pulitzer Bequest, 1952",
+   "accession": "52.20.17",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-451101",
+   "title": "Fragmentary Loom Width with Wavy-Vine Pattern",
+   "maker": "unknown",
+   "date": "ca. 1565–80",
+   "year": 1573,
+   "year_end": 1605,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451101",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451101",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Joseph Pulitzer Bequest, 1952",
+   "accession": "52.20.21",
+   "qid": "Q29385132",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-451261",
+   "title": "\"Study of a Nilgai (Blue Bull)\", Folio from the Shah Jahan Album",
+   "maker": "Mansur",
+   "date": "verso: ca. 1620; recto ca. 1540",
+   "year": 1580,
+   "year_end": 1645,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451261",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451261",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Rogers Fund and The Kevorkian Foundation Gift, 1955",
+   "accession": "55.121.10.13",
+   "qid": "",
+   "rooms": [
+    "animals"
+   ],
+   "word": {
+    "en": "a bull",
+    "it": "un toro"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-451490",
+   "title": "Dish Depicting Two Birds among Flowering Plants",
+   "maker": "unknown",
+   "date": "ca. 1575–90",
+   "year": 1583,
+   "year_end": 1615,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451490",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451490",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of James J. Rorimer in appreciation of Maurice S. Dimand's curatorship, 1933–1959, 1959",
+   "accession": "59.69.1",
+   "qid": "Q29385168",
+   "rooms": [
+    "birds",
+    "flowers"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-451804",
+   "title": "Dish with Two Intertwined Dragons",
+   "maker": "unknown",
+   "date": "ca. 1640",
+   "year": 1640,
+   "year_end": 1665,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451804",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451804",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Harris Brisbane Dick Fund, 1965",
+   "accession": "65.109.2",
+   "qid": "Q29385181",
+   "rooms": [
+    "creatures"
+   ],
+   "word": {
+    "en": "a dragon",
+    "it": "un drago"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-451835",
+   "title": "Dish with Sailing-Ship Design",
+   "maker": "unknown",
+   "date": "17th century",
+   "year": 1650,
+   "year_end": 1699,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451835",
+   "image_page": "https://www.metmuseum.org/art/collection/search/451835",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Harris Brisbane Dick Fund, 1966",
+   "accession": "66.4.4",
+   "qid": "Q116385904",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a ship",
+    "it": "una nave"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-45190",
+   "title": "Noh Costume (Karaori) with Cherry Blossoms and Fretwork",
+   "maker": "unknown",
+   "date": "first half of the 18th century",
+   "year": 1725,
+   "year_end": 1749,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/45190",
+   "image_page": "https://www.metmuseum.org/art/collection/search/45190",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1919",
+   "accession": "19.88.2",
+   "qid": "Q96756268",
+   "rooms": [
+    "flowers",
+    "fruit"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-452214",
+   "title": "Plate",
+   "maker": "unknown",
+   "date": "first half 18th century",
+   "year": 1725,
+   "year_end": 1750,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452214",
+   "image_page": "https://www.metmuseum.org/art/collection/search/452214",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1971",
+   "accession": "1971.84",
+   "qid": "",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a plate",
+    "it": "un piatto"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-452297",
+   "title": "Dish with Floral Design",
+   "maker": "unknown",
+   "date": "second half 16th century",
+   "year": 1550,
+   "year_end": 1599,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452297",
+   "image_page": "https://www.metmuseum.org/art/collection/search/452297",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Fletcher Fund, 1971",
+   "accession": "1971.235.3",
+   "qid": "Q116281053",
+   "rooms": [
+    "flowers",
+    "blue"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-452598",
+   "title": "Salor Main Carpet",
+   "maker": "unknown",
+   "date": "late 18th–early 19th century",
+   "year": 1800,
+   "year_end": 1825,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452598",
+   "image_page": "https://www.metmuseum.org/art/collection/search/452598",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Bequest of Joseph V. McMullan, 1973",
+   "accession": "1974.149.46",
+   "qid": "Q29385204",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a carpet",
+    "it": "un tappeto"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-452946",
+   "title": "Dish with Bird, Rabbit, and Quadruped Design",
+   "maker": "unknown",
+   "date": "last quarter 16th century",
+   "year": 1587,
+   "year_end": 1599,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452946",
+   "image_page": "https://www.metmuseum.org/art/collection/search/452946",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Richard S. Perkins Gift and Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, 1979",
+   "accession": "1979.412",
+   "qid": "Q116409824",
+   "rooms": [
+    "birds",
+    "animals"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "met-453054",
+   "title": "Floral Tent Panel",
+   "maker": "unknown",
+   "date": "ca. 1635",
+   "year": 1635,
+   "year_end": 1660,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/453054",
+   "image_page": "https://www.metmuseum.org/art/collection/search/453054",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Bequest of Helen W. D. Mileham, by exchange, Wendy Findlay Gift, and funds from various donors, 1981",
+   "accession": "1981.321",
+   "qid": "Q29385218",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a poppy",
+    "it": "un papavero"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-453324",
+   "title": "Dish with 'Kaleidoscope' Design",
+   "maker": "unknown",
+   "date": "ca. 1580–85",
+   "year": 1583,
+   "year_end": 1610,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/453324",
+   "image_page": "https://www.metmuseum.org/art/collection/search/453324",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Philippe and Edith de Montebello, 1991",
+   "accession": "1991.172",
+   "qid": "Q116385933",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a plate",
+    "it": "un piatto"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-453336",
+   "title": "A Stallion",
+   "maker": "Habiballah of Sava",
+   "date": "ca. 1601–6",
+   "year": 1603,
+   "year_end": 1630,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/453336",
+   "image_page": "https://www.metmuseum.org/art/collection/search/453336",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, The Edward Joseph Gallagher III Memorial Collection, Edward J. Gallagher Jr. Bequest, and Richard S. Perkins and Margaret…",
+   "accession": "1992.51",
+   "qid": "Q29385234",
+   "rooms": [
+    "horses"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-453354",
+   "title": "A Syce (Groom) Holding Two Carriage Horses",
+   "maker": "Shaikh Muhammad Amir of Karraya",
+   "date": "ca. 1845",
+   "year": 1845,
+   "year_end": 1870,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/453354",
+   "image_page": "https://www.metmuseum.org/art/collection/search/453354",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Louis E. and Theresa S. Seley Purchase Fund for Islamic Art and Rogers Fund, 1994",
+   "accession": "1994.280",
+   "qid": "",
+   "rooms": [
+    "horses"
+   ],
+   "word": {
+    "en": "a horse",
+    "it": "un cavallo"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-454011",
+   "title": "Black Stork in a Landscape",
+   "maker": "unknown",
+   "date": "ca. 1780",
+   "year": 1780,
+   "year_end": 1805,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/454011",
+   "image_page": "https://www.metmuseum.org/art/collection/search/454011",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Louis E. and Theresa S. Seley Purchase Fund for Islamic Art and Rogers Fund, 2000",
+   "accession": "2000.266",
+   "qid": "Q29385249",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a heron",
+    "it": "un airone"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-456923",
+   "title": "Ashoka Tree Flower, Leaves, Pod, and Seed",
+   "maker": "unknown",
+   "date": "first half 19th century",
+   "year": 1825,
+   "year_end": 1850,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/456923",
+   "image_page": "https://www.metmuseum.org/art/collection/search/456923",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Shamina Talyarkhan Gift, 2008",
+   "accession": "2008.562",
+   "qid": "",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "green"
+  },
+  {
+   "id": "met-45729",
+   "title": "Birds and Flowers of Autumn and Winter",
+   "maker": "Kano Chikanobu",
+   "date": "early 18th century",
+   "year": 1717,
+   "year_end": 1733,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/45729",
+   "image_page": "https://www.metmuseum.org/art/collection/search/45729",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Richard W. Courts, in memory of Mr. and Mrs. Thomas J. Watson, 1966",
+   "accession": "66.149",
+   "qid": "",
+   "rooms": [
+    "birds",
+    "flowers"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-459072",
+   "title": "Margaret of Austria",
+   "maker": "Jean Hey (called Master of Moulins)",
+   "date": "ca. 1490",
+   "year": 1490,
+   "year_end": 1493,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459072",
+   "image_page": "https://www.metmuseum.org/art/collection/search/459072",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.130",
+   "qid": "Q20187138",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a girl",
+    "it": "una bambina"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-459080",
+   "title": "Erasmus of Rotterdam",
+   "maker": "Hans Holbein the Younger",
+   "date": "ca. 1532",
+   "year": 1532,
+   "year_end": 1537,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/459080",
+   "image_page": "https://www.metmuseum.org/art/collection/search/459080",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.138",
+   "qid": "Q20181435",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "cyan"
+  },
+  {
+   "id": "met-460652",
+   "title": "Phoenix-head ewer, Tang sancai ware",
+   "maker": "Chinese",
+   "date": "late 7th century–first half 8th century",
+   "year": 710,
+   "year_end": 749,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/460652",
+   "image_page": "https://www.metmuseum.org/art/collection/search/460652",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.1648",
+   "qid": "",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-460678",
+   "title": "Small covered vase",
+   "maker": "Chinese",
+   "date": "ca. late 18th century",
+   "year": 1785,
+   "year_end": 1803,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/460678",
+   "image_page": "https://www.metmuseum.org/art/collection/search/460678",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.1726",
+   "qid": "Q20188123",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-461264",
+   "title": "Hexagonal teapot or winepot (pair with 1975.1.1706)",
+   "maker": "Chinese",
+   "date": "late 18th century",
+   "year": 1786,
+   "year_end": 1800,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/461264",
+   "image_page": "https://www.metmuseum.org/art/collection/search/461264",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Robert Lehman Collection, 1975",
+   "accession": "1975.1.1707",
+   "qid": "Q20184163",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-465421",
+   "title": "Shell",
+   "maker": "unknown",
+   "date": "6th–7th century",
+   "year": 600,
+   "year_end": 699,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/465421",
+   "image_page": "https://www.metmuseum.org/art/collection/search/465421",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of J. Pierpont Morgan, 1917",
+   "accession": "17.193.114",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-500904",
+   "title": "Clarinet in C",
+   "maker": "Graves & Company",
+   "date": "ca. 1845",
+   "year": 1845,
+   "year_end": 1855,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/500904",
+   "image_page": "https://www.metmuseum.org/art/collection/search/500904",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Gift of Barnard College, by exchange, 1997",
+   "accession": "1997.55.1, .2",
+   "qid": "",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "music",
+    "it": "la musica"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-501867",
+   "title": "Tenor Slide Trombone in B-flat",
+   "maker": "José Ramis",
+   "date": "early 19th century",
+   "year": 1813,
+   "year_end": 1825,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/501867",
+   "image_page": "https://www.metmuseum.org/art/collection/search/501867",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Crosby Brown Collection of Musical Instruments, 1889",
+   "accession": "89.4.1301",
+   "qid": "",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "music",
+    "it": "la musica"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-503467",
+   "title": "Pair of Transverse Flutes",
+   "maker": "Johann Wilhelm Oberlender (the Elder)",
+   "date": "mid-18th century",
+   "year": 1850,
+   "year_end": 1867,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/503467",
+   "image_page": "https://www.metmuseum.org/art/collection/search/503467",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Clara Mertens Bequest, in memory of André Mertens, and The Vincent Astor Foundation Gift, 1996",
+   "accession": "1996.13.1",
+   "qid": "Q29385621",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "a flute",
+    "it": "un flauto"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "met-504065",
+   "title": "Bugle in C",
+   "maker": "Thomas Key",
+   "date": "1811",
+   "year": 1810,
+   "year_end": 1820,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/504065",
+   "image_page": "https://www.metmuseum.org/art/collection/search/504065",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1975",
+   "accession": "1975.270a, b",
+   "qid": "Q116241364",
+   "rooms": [
+    "music"
+   ],
+   "word": {
+    "en": "music",
+    "it": "la musica"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-585",
+   "title": "Double-gourd Bottle",
+   "maker": "unknown",
+   "date": "ca. 1800",
+   "year": 1799,
+   "year_end": 1800,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/585",
+   "image_page": "https://www.metmuseum.org/art/collection/search/585",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Gift of Mrs. Robert W. de Forest, 1911",
+   "accession": "11.87.30",
+   "qid": "Q83560023",
+   "rooms": [
+    "blue"
+   ],
+   "word": {
+    "en": "a bottle",
+    "it": "una bottiglia"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "met-63640",
+   "title": "Seeds and Aleurities Cordata (?): Page from The Mustard Seed Garden Manual of Painting (Jieziyuan huazhuan)",
+   "maker": "Dao Cheng",
+   "date": "1782, 2nd edition",
+   "year": 1782,
+   "year_end": 1782,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/63640",
+   "image_page": "https://www.metmuseum.org/art/collection/search/63640",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Harris Brisbane Dick Fund, 1941",
+   "accession": "CP281",
+   "qid": "",
+   "rooms": [
+    "birds"
+   ],
+   "word": {
+    "en": "a bird",
+    "it": "un uccellino"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "met-717562",
+   "title": "Women's Acoma Cape or Dress",
+   "maker": "unknown",
+   "date": "ca. 1850",
+   "year": 1850,
+   "year_end": 1855,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/717562",
+   "image_page": "https://www.metmuseum.org/art/collection/search/717562",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "The Charles and Valerie Diker Collection of Native American Art, Gift of Charles and Valerie Diker, 2023",
+   "accession": "2023.646.2",
+   "qid": "",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a dress",
+    "it": "un vestito"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-8163",
+   "title": "Tall clock",
+   "maker": "John Townsend",
+   "date": "1789",
+   "year": 1789,
+   "year_end": 1789,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/8163",
+   "image_page": "https://www.metmuseum.org/art/collection/search/8163",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Rogers Fund, 1927",
+   "accession": "27.57.2",
+   "qid": "Q116337941",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a clock",
+    "it": "un orologio"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-820215",
+   "title": "Eight-Day Tall Case Clock with Musical Movement",
+   "maker": "Daniel Burnap",
+   "date": "1790–95",
+   "year": 1793,
+   "year_end": 1795,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/820215",
+   "image_page": "https://www.metmuseum.org/art/collection/search/820215",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Mr. and Mrs. Frank L. Hohmann III Gift, and Purchase, Ronald S. Kane Bequest, in memory of Berry B. Tracy, 2019",
+   "accession": "2019.94a–l",
+   "qid": "Q104413244",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a clock",
+    "it": "un orologio"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "met-888924",
+   "title": "Still Life with a Vase of Flowers, Melon, Peaches, and Grapes",
+   "maker": "Charlotte Eustache Sophie de Fuligny Damas, marquise de Grollier",
+   "date": "1780",
+   "year": 1780,
+   "year_end": 1780,
+   "museum": "The Metropolitan Museum of Art",
+   "source": "met",
+   "source_url": "https://www.metmuseum.org/art/collection/search/888924",
+   "image_page": "https://www.metmuseum.org/art/collection/search/888924",
+   "image_licence": "CC0",
+   "image_credit": "The Metropolitan Museum of Art, Open Access (CC0)",
+   "credit": "Purchase, Friends of European Paintings Gifts, 2022",
+   "accession": "2022.264",
+   "qid": "Q113727375",
+   "rooms": [
+    "flowers",
+    "fruit"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "rijks-BK-1953-23",
+   "title": "Nautilus cup",
+   "maker": "unknown",
+   "date": "c. 1590",
+   "year": 1590,
+   "year_end": 1590,
+   "museum": "Rijksmuseum",
+   "source": "rijksmuseum",
+   "source_url": "https://www.rijksmuseum.nl/nl/collectie/object/BK-1953-23--67965a55791912cadbdc739b2f763553",
+   "image_page": "https://www.rijksmuseum.nl/nl/collectie/object/BK-1953-23--67965a55791912cadbdc739b2f763553",
+   "image_licence": "Public Domain Mark",
+   "image_credit": "Rijksmuseum, Amsterdam (public domain)",
+   "credit": "",
+   "accession": "BK-1953-23",
+   "qid": "",
+   "rooms": [
+    "sea"
+   ],
+   "word": {
+    "en": "a shell",
+    "it": "una conchiglia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "rijks-SK-A-3266",
+   "title": "Portrait of a Boy",
+   "maker": "August Allebé",
+   "date": "1856",
+   "year": 1856,
+   "year_end": 1856,
+   "museum": "Rijksmuseum",
+   "source": "rijksmuseum",
+   "source_url": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-3266--c99511c7fd4f8eab313f3f8c3ba0f6ff",
+   "image_page": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-3266--c99511c7fd4f8eab313f3f8c3ba0f6ff",
+   "image_licence": "Public Domain Mark",
+   "image_credit": "Rijksmuseum, Amsterdam (public domain)",
+   "credit": "W.M.H. Ramaer-Drognat Landré Bequest, Amsterdam",
+   "accession": "SK-A-3266",
+   "qid": "Q17334123",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a boy",
+    "it": "un bambino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "rijks-SK-A-3344",
+   "title": "Portrait of a Boy, thought to be Giovanni de' Medici (1543-1562)",
+   "maker": "Angelo Bronzino [rejected attribution]",
+   "date": "1545 - 1570",
+   "year": 1558,
+   "year_end": 1570,
+   "museum": "Rijksmuseum",
+   "source": "rijksmuseum",
+   "source_url": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-3344--1a6b480f0aec0df2b1b75026cabef3a8",
+   "image_page": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-3344--1a6b480f0aec0df2b1b75026cabef3a8",
+   "image_licence": "Public Domain Mark",
+   "image_credit": "Rijksmuseum, Amsterdam (public domain)",
+   "credit": "Gift of Mr and Mrs Kessler-Hülsmann, Kapelle op den Bosch",
+   "accession": "SK-A-3344",
+   "qid": "Q17334213",
+   "rooms": [
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a boy",
+    "it": "un bambino"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "rijks-SK-A-4137",
+   "title": "Portrait of a Woman and a Man",
+   "maker": "Jan Willem Pieneman, Netherlands",
+   "date": "1829",
+   "year": 1829,
+   "year_end": 1829,
+   "museum": "Rijksmuseum",
+   "source": "rijksmuseum",
+   "source_url": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-4137--173f4e490ccf3fa17662483afba96894",
+   "image_page": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-4137--173f4e490ccf3fa17662483afba96894",
+   "image_licence": "Public Domain Mark",
+   "image_credit": "Rijksmuseum, Amsterdam (public domain)",
+   "credit": "",
+   "accession": "SK-A-4137",
+   "qid": "Q17338213",
+   "rooms": [
+    "faces",
+    "yellow"
+   ],
+   "word": {
+    "en": "a face",
+    "it": "una faccia"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "wd-Q107438866",
+   "title": "Bouquet of Flowers",
+   "maker": "Jan Brueghel the Elder",
+   "date": "1610–1630",
+   "year": 1620,
+   "year_end": 1630,
+   "museum": "Gemäldegalerie Berlin",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q107438866",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Blumenstrau%C3%9F_-_Gem%C3%A4ldegalerie_Berlin_-_5396800.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Blumenstrauß - Gemäldegalerie Berlin - 5396800.jpg (public domain)",
+   "credit": "",
+   "accession": "688A",
+   "qid": "Q107438866",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "wd-Q107646769",
+   "title": "Flowers in a vase (840.9.1)",
+   "maker": "Jean-Baptiste Monnoyer",
+   "date": "1650–1679",
+   "year": 1665,
+   "year_end": 1679,
+   "museum": "Musée d'art et d'histoire de Narbonne",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q107646769",
+   "image_page": "https://commons.wikimedia.org/wiki/File:(Narbonne)_Fleurs_dans_un_vase_840.9.1_-_Jean-Baptiste_Monnoyer_-_Mus%C3%A9e_des_Beaux-Arts_de_Narbonne.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:(Narbonne) Fleurs dans un vase 840.9.1 - Jean-Baptiste Monnoyer - Musée des Beaux-Arts de Narbonne.jpg (public domain)",
+   "credit": "",
+   "accession": "840.9.1",
+   "qid": "Q107646769",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a tulip",
+    "it": "un tulipano"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q112687423",
+   "title": "‘Medallion’ carpet",
+   "maker": "unknown",
+   "date": "17th century",
+   "year": 1651,
+   "year_end": 1700,
+   "museum": "Calouste Gulbenkian Museum",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q112687423",
+   "image_page": "https://commons.wikimedia.org/wiki/File:%E2%80%98Medallion%E2%80%99_carpet_(MCG_T62).jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:‘Medallion’ carpet (MCG T62).jpg (public domain)",
+   "credit": "",
+   "accession": "T62",
+   "qid": "Q112687423",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a carpet",
+    "it": "un tappeto"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "wd-Q12132612",
+   "title": "Still life with artichokes, flowers and glass vessels",
+   "maker": "Juan van der Hamen",
+   "date": "1627",
+   "year": 1627,
+   "year_end": 1627,
+   "museum": "Museo del Prado",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q12132612",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Bodeg%C3%B3n_con_alcachofas,_flores_y_recipientes_de_vidrio.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Bodegón con alcachofas, flores y recipientes de vidrio.jpg (public domain)",
+   "credit": "",
+   "accession": "P007907",
+   "qid": "Q12132612",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "yellow"
+  },
+  {
+   "id": "wd-Q12158721",
+   "title": "Still Life with Wild Strawberries",
+   "maker": "Adriaen Coorte",
+   "date": "1705",
+   "year": 1705,
+   "year_end": 1705,
+   "museum": "Mauritshuis",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q12158721",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Adriaen_Coorte_-_Still_Life_with_Wild_Strawberries_-_1106_-_Mauritshuis.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Adriaen Coorte - Still Life with Wild Strawberries - 1106 - Mauritshuis.jpg (public domain)",
+   "credit": "",
+   "accession": "1106",
+   "qid": "Q12158721",
+   "rooms": [
+    "flowers",
+    "fruit"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q123145831",
+   "title": "Charger, between 1480 and 1500",
+   "maker": "unknown",
+   "date": "1480–1500",
+   "year": 1490,
+   "year_end": 1500,
+   "museum": "Detroit Institute of Arts",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q123145831",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Charger,_between_1480_and_1500.jpg",
+   "image_licence": "CC0",
+   "image_credit": "Wikimedia Commons: File:Charger, between 1480 and 1500.jpg (CC0)",
+   "credit": "",
+   "accession": "2006.58",
+   "qid": "Q123145831",
+   "rooms": [
+    "flowers",
+    "blue"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "blue"
+  },
+  {
+   "id": "wd-Q137053440",
+   "title": "Plate with Unicorn, Deer, and Lion",
+   "maker": "unknown",
+   "date": "1650",
+   "year": 1650,
+   "year_end": 1650,
+   "museum": "Ashmolean Museum",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q137053440",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Ottoman_dish_-_Ashmolean_EA_1978-1464.jpeg",
+   "image_licence": "CC0",
+   "image_credit": "Wikimedia Commons: File:Ottoman dish - Ashmolean EA 1978-1464.jpeg (CC0)",
+   "credit": "",
+   "accession": "EA1978.1464",
+   "qid": "Q137053440",
+   "rooms": [
+    "creatures",
+    "animals"
+   ],
+   "word": {
+    "en": "a unicorn",
+    "it": "un unicorno"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q22965733",
+   "title": "Still Life with a Peacock",
+   "maker": "Alexandre-François Desportes",
+   "date": "1714",
+   "year": 1714,
+   "year_end": 1714,
+   "museum": "Department of Paintings of the Louvre",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q22965733",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Nature_morte_au_paon.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Nature morte au paon.jpg (public domain)",
+   "credit": "",
+   "accession": "A 54",
+   "qid": "Q22965733",
+   "rooms": [
+    "birds",
+    "animals",
+    "fruit"
+   ],
+   "word": {
+    "en": "a peacock",
+    "it": "un pavone"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q2471800",
+   "title": "Old Woman Cooking Eggs",
+   "maker": "Diego Velázquez",
+   "date": "1618",
+   "year": 1618,
+   "year_end": 1618,
+   "museum": "National Galleries Scotland",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q2471800",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Diego Velazquez - An Old Woman Cooking Eggs - Google Art Project.jpg (public domain)",
+   "credit": "",
+   "accession": "NG 2180",
+   "qid": "Q2471800",
+   "rooms": [
+    "faces"
+   ],
+   "word": {
+    "en": "a boy",
+    "it": "un bambino"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q25384870",
+   "title": "Still life with chssboard",
+   "maker": "Lubin Baugin",
+   "date": "1600–1650",
+   "year": 1625,
+   "year_end": 1650,
+   "museum": "Department of Paintings of the Louvre",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q25384870",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Lubin_Baugin_002.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Lubin Baugin 002.jpg (public domain)",
+   "credit": "",
+   "accession": "RF 3968",
+   "qid": "Q25384870",
+   "rooms": [
+    "music",
+    "red"
+   ],
+   "word": {
+    "en": "a lute",
+    "it": "un liuto"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "wd-Q26526534",
+   "title": "A Cup of Water and a Rose in a Plate of Silver",
+   "maker": "Francisco de Zurbarán",
+   "date": "1630",
+   "year": 1630,
+   "year_end": 1630,
+   "museum": "National Gallery",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q26526534",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Cup_of_Water_and_a_Rose_on_a_Silver_Plate_-_WGA26060.jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Francisco de Zurbarán - Cup of Water and a Rose on a Silver Plate - WGA26060.jpg (public domain)",
+   "credit": "",
+   "accession": "NG6566",
+   "qid": "Q26526534",
+   "rooms": [
+    "flowers"
+   ],
+   "word": {
+    "en": "a rose",
+    "it": "una rosa"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q28482108",
+   "title": "Still life with porcelain, fruit and nuts",
+   "maker": "Antonio Ponce",
+   "date": "1601–1650",
+   "year": 1626,
+   "year_end": 1650,
+   "museum": "National Museum in Wrocław",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q28482108",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Ponce_Still_life_with_fruit_and_nuts.JPG",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Ponce Still life with fruit and nuts.JPG (public domain)",
+   "credit": "",
+   "accession": "Dep.5065",
+   "qid": "Q28482108",
+   "rooms": [
+    "flowers",
+    "fruit"
+   ],
+   "word": {
+    "en": "a flower",
+    "it": "un fiore"
+   },
+   "colour": "orange"
+  },
+  {
+   "id": "wd-Q60746157",
+   "title": "Tent Hanging (Part of a Larger Piece)",
+   "maker": "unknown",
+   "date": "1570–1610",
+   "year": 1590,
+   "year_end": 1610,
+   "museum": "Cleveland Museum of Art",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q60746157",
+   "image_page": "https://commons.wikimedia.org/wiki/File:Clevelandart_1953.474.jpg",
+   "image_licence": "CC0",
+   "image_credit": "Wikimedia Commons: File:Clevelandart 1953.474.jpg (CC0)",
+   "credit": "",
+   "accession": "1953.474",
+   "qid": "Q60746157",
+   "rooms": [
+    "red"
+   ],
+   "word": {
+    "en": "a cloth",
+    "it": "una stoffa"
+   },
+   "colour": "red"
+  },
+  {
+   "id": "wd-Q90563978",
+   "title": "Quince, Cabbage, Melon, and Cucumber",
+   "maker": "Juan Sánchez Cotán",
+   "date": "1602",
+   "year": 1602,
+   "year_end": 1602,
+   "museum": "San Diego Museum of Art",
+   "source": "wikidata",
+   "source_url": "https://www.wikidata.org/wiki/Q90563978",
+   "image_page": "https://commons.wikimedia.org/wiki/File:S%C3%A1nchez_Cot%C3%A1n_(Bodeg%C3%B3n_con_membrillo,_repollo,_mel%C3%B3n_y_pepino).jpg",
+   "image_licence": "Public domain",
+   "image_credit": "Wikimedia Commons: File:Sánchez Cotán (Bodegón con membrillo, repollo, melón y pepino).jpg (public domain)",
+   "credit": "",
+   "accession": "1945.43",
+   "qid": "Q90563978",
+   "rooms": [
+    "fruit",
+    "yellow"
+   ],
+   "word": {
+    "en": "a melon",
+    "it": "un melone"
+   },
+   "colour": "yellow"
+  }
+ ]
+}

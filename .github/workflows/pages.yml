@@ -1,0 +1,87 @@
+# Builds the children's set of works from Wunderkammer's dataset at the commit pinned in
+# source.json, checks it is the one committed, tests it, plays it through in a browser, then
+# deploys the site to GitHub Pages (https://ingmmo.com/wunderkammer-kids/).
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Fetches Wunderkammer's data/ at the pinned commit into .cache/ and builds data/works.json,
+      # the curation lists and data/packs/.
+      - run: node tools/build.mjs
+      # The committed set must be what the pinned source and the committed curation make.
+      - run: git diff --exit-code -- data/works.json curation/
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packs
+          path: data/packs/
+          retention-days: 1
+
+  play:
+    needs: test
+    runs-on: ubuntu-latest
+    container: mcr.microsoft.com/playwright:v1.60.0-noble
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: packs
+          path: data/packs/
+      # The play-through: tablet, phone and desktop, English and Italian.
+      - name: Play it through
+        run: |
+          python3 -m http.server 18733 --bind 127.0.0.1 >/dev/null 2>&1 &
+          cd tests/e2e && npm i --silent && BASE=http://127.0.0.1:18733/ node play.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: tests/e2e/out/
+          retention-days: 7
+
+  build:
+    needs: [test, play]
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: packs
+          path: data/packs/
+      - name: Assemble site
+        run: sh tools/assemble.sh _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

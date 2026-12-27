@@ -1,0 +1,454 @@
+# The visual review: every candidate of the automatic filter (curation/candidates.tsv) was looked at in
+# contact sheets (tools/sheets.py), 36 to a sheet, by the curator. These were taken out, each with its reason.
+# Reasons: unsuitable (death, violence, weapons, nudity, sacred, frightening), or unclear for a child of four to
+# six (too small, too faint, too dark, nothing to recognise, the word does not match the picture).
+id	decision	reason
+aic-105105	out	the cabinet shows no butterfly a child can see
+aic-109038	out	grey engraved portrait, hard to make out
+aic-114926	out	grey architectural drawing on a fan, nothing to recognise
+aic-117357	out	tiny figures on a screen, nothing to recognise
+aic-117745	out	an actor holding swords
+aic-121629	out	nudity
+aic-123402	out	an actor with a sword
+aic-12581	out	struggling figures, frightening
+aic-12791	out	a knight in armour
+aic-131154	out	a dark rod, nothing to recognise
+aic-131896	out	pages of writing
+aic-132659	out	grey engraved portrait with text
+aic-140527	out	the dolphin is too small to see
+aic-148330	out	a thin carved figure, perhaps made for ritual
+aic-150819	out	a faint sketch, nothing to see
+aic-15123	out	a faint sketch on red paper, nothing to see
+aic-15933	out	moccasins: no room shows them
+aic-159801	out	a small grey portrait
+aic-17465	out	a clay whistle that looks strange, not friendly
+aic-17472	out	nothing to recognise
+aic-184672	out	the sideboard shows no bird a child can see
+aic-188989	out	a page of writing
+aic-193071	out	a plain bowl, no flower to see
+aic-19335	out	a crowded print, nothing to recognise
+aic-19349	out	a crowded print, nothing to recognise
+aic-19418	out	a crowded print, the cow is hard to find
+aic-19668	out	an actor with a sword
+aic-19682	out	a crowded print, nothing to recognise
+aic-196873	out	a night scene, not clearly yellow
+aic-19728	out	a grey etching, no dragon to see
+aic-197574	out	a stern carved face, grey
+aic-19781	out	a crowded print, nothing to recognise
+aic-198729	out	a stereo photograph: only its card is yellow
+aic-198732	out	a stereo photograph: only its card is yellow
+aic-198733	out	a stereo photograph: only its card is yellow
+aic-198734	out	a stereo photograph: only its card is yellow
+aic-198741	out	a stereo photograph: only its card is yellow
+aic-198859	out	a crowded mythological scene
+aic-199023	out	a stereo photograph: only its card is yellow
+aic-20004	out	a print with nothing a child would recognise
+aic-20508	out	a crowded miniature, nothing to recognise
+aic-210676	out	the cast of a body at Pompeii: human remains, death
+aic-21133	out	the phoenix is too faint to see
+aic-21138	out	the crane is too faint to see
+aic-21706	out	a crowded print, nothing to recognise
+aic-21871	out	the phoenix is too faint to see
+aic-21948	out	the flower is too faint to see
+aic-21967	out	the flower is too faint to see
+aic-22008	out	no grapes to see
+aic-223189	out	no fish to see (only a scale pattern)
+aic-229996	out	a dark mezzotint, hard to see
+aic-23528	out	a crowded print, the dragon is hard to find
+aic-24089	out	a crowded print, nothing to recognise
+aic-250330	out	a dark stereo photograph
+aic-27592	out	a line drawing, the cat is hard to find
+aic-31638	out	a crowded print, nothing to recognise
+aic-32106	out	a crowded print, nothing to recognise
+aic-35320	out	a strange clay figure
+aic-36066	out	a crowded print, nothing to recognise
+aic-37247	out	a child's apron: no room shows it
+aic-38378	out	a grey interior, nothing to recognise
+aic-39087	out	a dark screen, nothing to see
+aic-41665	out	a clay figure, hard to tell what animal it is
+aic-46140	out	a worn fragment, nothing to recognise
+aic-4702	out	broken fragments
+aic-47328	out	a grey portrait drawing
+aic-47899	out	a crowded print, nothing to recognise
+aic-4809	out	a dark etching
+aic-49273	out	a broadside of text
+aic-49341	out	a broadside of text
+aic-49489	out	a grey engraved portrait
+aic-52239	out	a broadside of text
+aic-52258	out	a calavera broadside with skulls: death
+aic-52432	out	a songbook cover with a bullfighter
+aic-52949	out	a dark mirror, nothing to see
+aic-54774	out	a crowded print, nothing to recognise
+aic-60211	out	no rose to see
+aic-61950	out	a dull pot, nothing to recognise
+aic-64030	out	a grey bowl, no flower to see
+aic-69725	out	a white ewer, no flower to see
+aic-70435	out	a worn fragment
+aic-70594	out	a faint drawing, the lion is hard to find
+aic-73216	out	no crane to see
+aic-7571	out	a stylised actor's face that may frighten
+aic-76279	out	a faint scroll, nothing to see
+aic-76440	out	an anatomy book with nudes
+aic-81128	out	a crowded print, nothing to recognise
+aic-81499	out	a crowded print, nothing to recognise
+aic-8216	out	a figure with a sword
+aic-8232	out	a faint screen, nothing to see
+aic-83317	out	a sketchy drawing, hard to make out
+aic-83648	out	a faint drawing, hard to make out
+aic-84312	out	a faint sketch
+aic-84709	out	dead game birds hanging: death
+aic-85929	out	a faint landscape drawing
+aic-86747	out	a dark mirror, nothing to see
+aic-869	out	no duck to see
+aic-89044	out	a crowded print, nothing to recognise
+aic-89200	out	a crowded print, nothing to recognise
+aic-95720	out	a faint drawing
+met-10476	out	dead fish: death
+met-10573	out	a marble figure lying like an effigy
+met-11937	out	a small grey miniature
+met-12013	out	a veiled figure, like a mourner
+met-13365	out	a clock, no eagle to see
+met-15480	out	a small white relief, hard to make out
+met-187194	out	a watch, no bird to see
+met-188481	out	a tiny cameo
+met-188844	out	a sundial, not music
+met-188861	out	a sundial, no bird to see
+met-191742	out	a gilt cup, no face to see
+met-191950	out	a stained-glass scene with fighting figures
+met-192046	out	a teapot, no flying horse to see
+met-192286	out	a spoon, not music
+met-193412	out	a black-and-white photograph of a pattern
+met-193768	out	the figures are too small to see
+met-193838	out	a black-and-white photograph of a box
+met-194011	out	a scene hard to read, perhaps religious
+met-194185	out	a grey pomander, nothing to recognise
+met-195987	out	the dog is too small to see
+met-196918	out	the horses are too small to see
+met-196983	out	the portrait is too small to see
+met-198294	out	nothing to recognise
+met-198332	out	a black-and-white photograph
+met-198715	out	a desk, no boy to see
+met-199705	out	a busy tapestry, nothing to recognise
+met-199706	out	a busy tapestry, nothing to recognise
+met-199773	out	a clock, the bull is hard to find
+met-200386	out	the portrait is too small to see
+met-200597	out	a tureen, no face to see
+met-200748	out	no bird to see
+met-201588	out	a busy tapestry, nothing to recognise
+met-205052	out	the bird is too small to see
+met-207039	out	a clock, the dog is too small to see
+met-207125	out	a figurine, not music
+met-207361	out	a grey watch with a small portrait
+met-207362	out	the portrait is too small to see
+met-207365	out	the portrait is too small to see
+met-211383	out	a table, no dolphin to see
+met-236991	out	a cup, no horse to see
+met-240426	out	a vase, no horse to see
+met-241169	out	a broken figure, hard to make out
+met-242068	out	a votive figure from a sanctuary (sacred)
+met-242070	out	a votive figure from a sanctuary (sacred)
+met-242088	out	a votive figure from a sanctuary (sacred)
+met-242165	out	a votive figure from a sanctuary (sacred)
+met-242192	out	a votive figure from a sanctuary (sacred)
+met-242421	out	a votive figure from a sanctuary (sacred)
+met-244912	out	a tiny gem
+met-248182	out	a white-ground lekythos, a funerary vessel
+met-248310	out	a damaged marble head
+met-250325	out	a worn seal, nothing to recognise
+met-252884	out	a stern marble head
+met-253042	out	a tiny jewel
+met-253055	out	a veiled bust, perhaps the Virgin
+met-254843	out	the figures are too small to see
+met-259569	out	a faint photogram, hard to make out
+met-261361	out	a grey studio photograph
+met-261363	out	a grey studio photograph
+met-263835	out	a building, no lion to see
+met-264743	out	a man in uniform with a sword
+met-265294	out	a faint photograph
+met-269257	out	a grey studio photograph
+met-269267	out	a grey studio photograph
+met-270349	out	a dark photograph
+met-270350	out	a dark photograph
+met-270616	out	a faint photograph
+met-271267	out	a faint photograph
+met-271276	out	a faint photograph
+met-283099	out	a dark, stern portrait
+met-283188	out	a grey photograph in an album with writing
+met-285456	out	a grey photograph
+met-306151	out	a grey studio photograph
+met-308523	out	an ancient vessel of the Americas, likely from a burial
+met-309385	out	an ancient vessel of the Americas, likely from a burial
+met-309388	out	an ancient vessel of the Americas, likely from a burial
+met-310508	out	an ancient ornament of the Americas, likely from a burial
+met-310509	out	an ancient figure of the Americas, likely from a burial
+met-310532	out	an ancient figure of the Americas, likely from a burial
+met-310542	out	an ancient vessel of the Americas, likely from a burial
+met-310552	out	an ancient vessel of the Americas, likely from a burial
+met-313629	out	a carved figure, perhaps made for ritual
+met-313818	out	a stick, nothing to recognise
+met-315082	out	a black-and-white photograph
+met-318359	out	a ledger drawing of riders, perhaps a war party
+met-318360	out	a ledger drawing of riders, perhaps a war party
+met-322608	out	a human-headed winged guardian (protective deity), stern
+met-322609	out	a human-headed winged guardian (protective deity), stern
+met-322625	out	a worn relief, hard to make out
+met-322964	out	nothing to recognise
+met-323164	out	a grey stone, nothing to recognise
+met-323304	out	a small worn object, nothing to recognise
+met-324023	out	a bull's head from the Royal Tombs of Ur (a grave good)
+met-324029	out	a silver beaker, the bird is hard to find
+met-324739	out	a broken ivory, hard to make out
+met-325089	out	a carved figure, hard to make out
+met-325562	out	a roaring lion's head, frightening
+met-325693	out	nothing to recognise
+met-334194	out	a grey sketch
+met-336392	out	Manet's raven for Poe's The Raven, ominous
+met-336397	out	Manet's raven for Poe's The Raven, ominous
+met-337062	out	a faint sketch
+met-337088	out	a grey drawing
+met-337338	out	a title page, writing
+met-337489	out	a faint drawing
+met-337632	out	a dark interior
+met-337844	out	a grey drawing
+met-344584	out	a black-and-white photograph
+met-36082	out	an ancestor portrait, made for veneration of the dead
+met-362330	out	a poster with writing
+met-36457	out	a dark scroll, nothing to see
+met-39589	out	a ewer, no bird to see
+met-39649	out	the dragon is too faint to see
+met-39857	out	a cup carved from rhinoceros horn
+met-39888	out	a dark scroll, nothing to see
+met-40012	out	a tiny netsuke, hard to make out
+met-40055	out	a dark scroll, the horses are hard to find
+met-40069	out	a dark scroll, the tiger is hard to find
+met-40070	out	a dark scroll, the dragon is hard to find
+met-40434	out	a faint painting, nothing to recognise
+met-40447	out	a dark scroll, hard to make out
+met-40505	out	a busy carving, hard to make out
+met-41478	out	a crowded scroll of officials
+met-41491	out	a faint ink painting
+met-41874	out	a cup carved from rhinoceros horn
+met-41877	out	a cup carved from rhinoceros horn
+met-41880	out	a cup carved from rhinoceros horn
+met-42298	out	a grey box, no bird to see
+met-42344	out	a faint screen, nothing to see
+met-435663	out	a dark still life
+met-435737	out	the cows are too small to see
+met-435810	out	a busy landscape, the dog is hard to find
+met-435887	out	a still life with a dead hare and bird: death
+met-435906	out	the cows are too small to see
+met-436186	out	a busy still life
+met-436253	out	a dark portrait, not music
+met-436305	out	a dark still life, the bird is hard to find
+met-436555	out	a dark landscape, nothing to recognise
+met-436637	out	a dark still life
+met-436650	out	the portrait is too small to see
+met-436805	out	a dark still life
+met-436817	out	a dark landscape, nothing to recognise
+met-437394	out	a dark painting
+met-437506	out	a dark seascape
+met-437533	out	a half-dressed old man, a study
+met-437534	out	a busy sketch, hard to make out
+met-437868	out	a rider in armour
+met-437873	out	a dark portrait
+met-437874	out	a dark, stern portrait
+met-437875	out	a dark, stern portrait
+met-437983	out	a landscape, not clearly blue
+met-438641	out	a pale landscape, nothing to recognise
+met-438645	out	a landscape, nothing to recognise
+met-443591	out	a worn carpet, nothing to recognise
+met-444429	out	nothing to recognise
+met-444561	out	a vessel, no dragon to see
+met-445282	out	a dark bottle, the animals are hard to find
+met-445953	out	a tile panel shaped as a prayer niche (sacred)
+met-44696	out	a faint screen, nothing to see
+met-447365	out	a flask, no deer to see
+met-447501	out	a prayer rug (sacred)
+met-447693	out	a black-and-white photograph
+met-44831	out	a ritual bronze bell (dotaku)
+met-448401	out	a tiny jewel
+met-44857	out	a faint scroll
+met-44858	out	a screen of pine trees, no flower to see
+met-44861	out	a page of calligraphy
+met-448672	out	a plate, not music
+met-449186	out	nothing to recognise
+met-449647	out	a plain clay figure, hard to tell what it is
+met-449891	out	a plain clay figure, hard to tell what it is
+met-450386	out	the rooster is too small to see
+met-450716	out	a carpet, the peacock is hard to find
+met-450748	out	a ewer, no cat to see
+met-451259	out	the figures are too small to see
+met-451260	out	vultures
+met-451270	out	the figure is too small to see
+met-451272	out	the figure is too small to see
+met-451275	out	the figures are too small to see
+met-451283	out	the figures are too small to see
+met-451297	out	the figures are too small to see
+met-451405	out	a faint drawing
+met-451699	out	an astrolabe, nothing a child would recognise
+met-452195	out	a dull textile, nothing to recognise
+met-452801	out	a figure with a dagger at the belt
+met-453183	out	a crowded court scene
+met-454015	out	a page of calligraphy
+met-454738	out	the griffin is too small to see
+met-455249	out	a book cover, nothing to recognise
+met-456314	out	a pale botanical drawing
+met-457058	out	a faint sketch
+met-459082	out	a dark portrait
+met-459184	out	a faint sketch
+met-459186	out	a horseman trampling a fallen man
+met-459246	out	a busy scene, hard to make out
+met-463188	out	a tapestry, the cat is hard to find
+met-488927	out	made after 1880
+met-494772	out	a faint, busy drawing
+met-49596	out	a fierce tiger
+met-500729	out	a horn that is hard to recognise
+met-500736	out	a temple bell with a deity (sacred)
+met-500764	out	a plain tube, hard to recognise
+met-500918	out	hard to recognise as an instrument
+met-500950	out	a frame drum, perhaps ceremonial
+met-501021	out	hard to recognise as an instrument
+met-501032	out	a black-and-white photograph
+met-501132	out	a conch trumpet in black and white (conches are ritual trumpets)
+met-501177	out	a drum, perhaps ceremonial
+met-501212	out	a plain stick, hard to recognise
+met-501213	out	hard to recognise
+met-501216	out	a musical bow, hard to recognise
+met-501227	out	a ceremonial rattle (Northwest Coast)
+met-501247	out	a drum, perhaps ceremonial
+met-501252	out	hard to recognise as an instrument
+met-501400	out	a conch trumpet (ritual)
+met-501426	out	hard to recognise as an instrument
+met-501886	out	a frame drum, perhaps ceremonial
+met-501887	out	a black-and-white photograph
+met-501923	out	hard to recognise
+met-502064	out	hard to recognise
+met-502342	out	a plain horn, hard to recognise
+met-502422	out	a conch trumpet (ritual)
+met-502761	out	hard to recognise as an instrument
+met-502895	out	a drum, perhaps ceremonial
+met-502914	out	a plain pipe, hard to recognise
+met-503050	out	a plain tube, hard to recognise
+met-503204	out	a dark photograph, hard to recognise
+met-503519	out	a plain horn, hard to recognise
+met-503615	out	a plain pipe, hard to recognise
+met-503669	out	hard to recognise on black
+met-503737	out	a rattle with feathers in black and white, perhaps ceremonial
+met-504526	out	a black-and-white photograph
+met-504749	out	a black-and-white photograph
+met-504828	out	a dark, narrow instrument, hard to recognise
+met-505131	out	a plain pipe, hard to recognise
+met-505134	out	a black-and-white photograph
+met-505135	out	a black-and-white photograph
+met-505495	out	a plain pipe, hard to recognise
+met-50680	out	a black-and-white photograph
+met-512837	out	a group photograph, perhaps ethnographic
+met-56382	out	a cabinet, no phoenix to see
+met-646996	out	a faint screen
+met-656430	out	an official's portrait, perhaps made for veneration
+met-659906	out	a gilt panel, no bird to see
+met-680854	out	made after 1880, a poster with writing
+met-680855	out	made after 1880, a poster with writing
+met-692470	out	made after 1880, a poster with writing
+met-701565	out	a small grey medallion
+met-717653	out	a broadside of text
+met-740620	out	a stern portrait
+met-751521	out	riders, hard to make out
+met-751537	out	hard to recognise as an instrument
+met-764755	out	a studio photograph of a man with a broom, hard to read
+met-764821	out	a grey studio photograph
+met-767763	out	the portrait is too small to see
+met-773289	out	a busy drawing, the lion is hard to find
+met-786120	out	a faint portrait drawing
+met-786123	out	a faint portrait drawing
+met-824236	out	the portrait is too small to see
+met-853449	out	a devotional portrait holding a religious image
+met-881755	out	a small jewel
+met-881765	out	a small jewel
+met-918072	out	the birds are too small to see
+met-929079	out	a faint scroll
+met-929265	out	the birds are too small to see
+rijks-AK-MAK-95	out	a portrait of a Zen priest (religious)
+rijks-BK-1957-7	out	a clock, no flower to see
+rijks-NG-1991-20	out	nothing to recognise
+rijks-RP-F-2016-76-34	out	a grey group photograph
+rijks-SK-A-1529	out	a still life with dead fish: death
+rijks-SK-A-364	out	a dark portrait
+rijks-SK-A-4864	out	a crowded, dark interior
+rijks-SK-C-1556	out	a dull portrait
+wd-Q101541940	out	a lake in the mountains, not the sea
+wd-Q102036942	out	a small landscape in a frame
+wd-Q106819216	out	a small dark relief
+wd-Q112772484	out	a thin carpet, nothing to recognise
+wd-Q115483334	out	the figure is too small to see
+wd-Q116136465	out	Beatrice Cenci, whose story is of murder and execution
+wd-Q117188517	out	a still life with dead fish: death
+wd-Q119141703	out	a dark portrait
+wd-Q123301144	out	a carpet with animals fighting
+wd-Q132201342	out	a white vase, no butterfly to see
+wd-Q138306954	out	a dull portrait
+wd-Q140685289	out	a dark photograph
+wd-Q15633390	out	nothing to recognise
+wd-Q17025984	out	made after 1880
+wd-Q17083478	out	made after 1880
+wd-Q17086791	out	made after 1880
+wd-Q18237141	out	made after 1880
+wd-Q18683417	out	made after 1880
+wd-Q17276060	out	a dark still life
+wd-Q19318258	out	a still life with dead fish: death
+wd-Q19318865	out	a dark still life
+wd-Q19838007	out	made after 1880
+wd-Q19862867	out	a dark still life
+wd-Q20056641	out	a larder of dead game: death
+wd-Q20087071	out	made after 1880, a poster with writing
+wd-Q20087072	out	made after 1880, a poster
+wd-Q2324510	out	a room of machines, nothing to recognise
+wd-Q23948055	out	a dark still life
+wd-Q27513054	out	made after 1880, a poster with writing
+wd-Q27513056	out	made after 1880, a poster with writing
+wd-Q27513060	out	made after 1880, a poster with writing
+wd-Q27513109	out	made after 1880, a poster with writing
+wd-Q27513131	out	made after 1880, a poster
+wd-Q27515228	out	made after 1880, a poster with writing
+wd-Q27574299	out	made after 1880, a poster
+wd-Q27883668	out	a dark, busy scene
+wd-Q3337119	out	a dark still life
+wd-Q42573217	out	a busy landscape, nothing to recognise
+wd-Q47015689	out	a dark still life
+wd-Q56027118	out	an astrolabe, nothing a child would recognise
+wd-Q5731135	out	a still life with dead birds: death
+wd-Q5731138	out	a still life with dead birds: death
+wd-Q61707682	out	an astrolabe, nothing a child would recognise
+wd-Q7091582	out	a dark landscape
+wd-Q7492201	out	made after 1880
+wd-Q7737036	out	made after 1880
+wd-Q84418086	out	made after 1880, a poster with writing
+wd-Q97989470	out	made after 1880, a poster with writing
+aic-69077	out	second look: the plate's centre is an inscription, perhaps religious
+met-445345	out	second look: a tile shaped like a prayer niche (sacred)
+met-454718	out	second look: grey shapes, the fish are hard to recognise
+aic-21936	out	second look: a print with nothing a child would recognise
+met-446642	out	second look, in the game: a carpet: its animals and flowers are a pattern, not something a child picks out
+met-450509	out	second look, in the game: a carpet: its animals and flowers are a pattern, not something a child picks out
+met-451091	out	second look, in the game: a velvet: its flowers are a pattern, not something a child picks out
+met-446999	out	second look, in the game: a carpet: its animals and flowers are a pattern, not something a child picks out
+met-446218	out	second look, in the game: a textile: its flowers are a pattern
+met-446950	out	second look, in the game: a velvet: its flowers are a pattern
+met-447568	out	second look, in the game: a carpet: its flowers are a pattern
+met-451470	out	second look, in the game: a carpet: its flowers are a pattern
+aic-185619	out	second look, in the game: a robe: its pattern is not flowers a child would see
+met-452081	out	second look, in the game: a dish with a radial pattern, no flower to see
+met-453280	out	second look, in the game: a dish, the flowers are too faint to see
+met-454013	out	second look, in the game: a bowl, the flowers are too faint to see
+aic-12704	out	second look, in the game: a celadon, the flowers are too faint to see
+aic-193063	out	second look, in the game: a celadon, the flowers are too faint to see
+aic-193067	out	second look, in the game: a celadon, the flowers are too faint to see
+aic-21905	out	second look, in the game: a celadon, the flowers are too faint to see
+aic-21908	out	second look, in the game: a celadon box, the flowers are too faint to see
+aic-21930	out	second look, in the game: a celadon ewer, no flower to see
+aic-64068	out	second look, in the game: a celadon, the flower is too faint to see
+met-42282	out	second look, in the game: a celadon, the flowers are too faint to see
+aic-132889	out	second look, in the game: a jar, no flower to see
+aic-9512	out	second look, in the game: a teapot, the flowers are too faint to see
+met-194169	out	second look, in the game: a silver pomander, its flowers are a pattern
+met-187231	out	second look, in the game: a snuffbox, its flowers are too small to see

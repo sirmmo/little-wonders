@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="A little museum of real works from the world's open collections, for children of four to six. No reading needed. Nobody loses.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Wunderkammer for children</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="kids.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main id="app">
+    <!-- The first screen: who plays (tap the animals) and a big green play button. No words for the child. -->
+    <section id="start" class="screen" aria-label="Start">
+      <div class="start-art" id="start-art"></div>
+      <div class="who" id="who" role="group"></div>
+      <button class="big-play" id="play" type="button" disabled>
+        <span class="ring" id="load-ring"></span>
+        <span class="icon" id="play-icon"></span>
+      </button>
+      <div class="grown-note">
+        <strong id="t-title">Wunderkammer for children</strong>
+        <span id="t-tagline"></span>
+        <span id="t-loading" class="loading"></span>
+        <button type="button" class="lock-small" id="lock-start"></button>
+      </div>
+    </section>
+
+    <!-- The game: the museum's hall (finished rooms, stars), the rooms, the basket. -->
+    <section id="game" class="screen" hidden>
+      <header class="top">
+        <div class="hall" id="hall"></div>
+        <div class="stars" id="stars"></div>
+        <button type="button" class="lock" id="lock"></button>
+      </header>
+      <div class="rooms" id="rooms"></div>
+      <footer class="basket-zone" id="basket-zone">
+        <div class="turn" id="turn"></div>
+        <div class="basket" id="basket"></div>
+      </footer>
+    </section>
+
+    <div class="story" id="story" hidden></div>
+    <div class="hand" id="hand" hidden></div>
+    <div class="fly-layer" id="fly-layer"></div>
+
+    <!-- Grown-ups only: the gate asks for two numbers written as words, which a pre-reader cannot read. -->
+    <div class="veil" id="gate" hidden>
+      <div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+        <button type="button" class="gate-back" id="gate-back"></button>
+        <h2 id="gate-title"></h2>
+        <p id="gate-ask"></p>
+        <p id="gate-msg" class="gate-msg"></p>
+        <div class="pad" id="pad"></div>
+      </div>
+    </div>
+    <div class="veil" id="parent" hidden>
+      <div class="parent-card" role="dialog" aria-modal="true" aria-labelledby="parent-title" id="parent-card"></div>
+    </div>
+  </main>
+  <div id="print-area" class="print-area"></div>
+</body>
+</html>

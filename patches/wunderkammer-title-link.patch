@@ -1,0 +1,20 @@
+--- a/index.html
++++ b/index.html
+@@ -164,6 +164,7 @@
+       <p>Every work is real, made by 1750, from collections that give their data to everyone (CC0) and whose images are in the public domain: The Metropolitan Museum of Art, the Art Institute of Chicago, Wikidata and Wikimedia Commons. Open any card to see its maker, its museum, its source and the credit for its image. All of them are listed in <a href="https://github.com/sirmmo/wunderkammer/blob/main/data/CREDITS.md">CREDITS.md</a>.</p>
+       <p>Made with <a href="https://ingmmo.com/opencurator/">OpenCurator</a>. Code under GPL-3.0-or-later; type: IM Fell, by Igino Marini (SIL Open Font License).</p>
+     </details>
++    <p class="for-children"><a href="https://ingmmo.com/wunderkammer-kids/">For children of four to six: <b>Wunderkammer for children</b>, a little museum of real works to fill, with no reading.</a></p>
+     <div class="install-slot" data-button="btn small" data-note="Plays offline, in its own window."></div>
+   </div>
+ </section>
+--- a/style.css
++++ b/style.css
+@@ -1336,3 +1336,7 @@
+ @media (min-width: 561px) {
+   .c-stats .stat-k { font-size: 0.7rem; }
+ }
++
++/* The one-way link to the children's version, on the title page (a plain line, under the credits). */
++.for-children { margin: 14px 0 0; text-align: center; font-size: 15px; }
++.for-children a { color: var(--verdigris); text-decoration: none; border-bottom: 1px dotted currentColor; }

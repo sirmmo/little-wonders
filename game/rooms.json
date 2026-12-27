@@ -1,0 +1,1717 @@
+{
+  "about": "The rooms of the children's museum. A room is shown by its picture (icon, wall colour) and never by a word; its name is only spoken (if the voice is on) and written in the parent corner. A work belongs to a room when one of the room's words matches its subjects (tools/curate.mjs: the museum's own subject terms, then its title) or, for the colour rooms, when its image is mostly of that colour (data/colours.json). The first word that matches names the work aloud. Rooms are tried in this order, so the first room listed that a work matches gives its word.",
+  "params": {
+    "slots": 4,
+    "start_rooms": 2,
+    "max_rooms": 4,
+    "basket": 3,
+    "players_max": 4
+  },
+  "players": [
+    {
+      "id": "fox",
+      "colour": "#e8813a",
+      "name": {
+        "en": "fox",
+        "it": "volpe"
+      },
+      "turn": {
+        "en": "Your turn, fox!",
+        "it": "Tocca alla volpe!"
+      }
+    },
+    {
+      "id": "bear",
+      "colour": "#8a5a3c",
+      "name": {
+        "en": "bear",
+        "it": "orso"
+      },
+      "turn": {
+        "en": "Your turn, bear!",
+        "it": "Tocca all'orso!"
+      }
+    },
+    {
+      "id": "owl",
+      "colour": "#6c63b5",
+      "name": {
+        "en": "owl",
+        "it": "gufo"
+      },
+      "turn": {
+        "en": "Your turn, owl!",
+        "it": "Tocca al gufo!"
+      }
+    },
+    {
+      "id": "frog",
+      "colour": "#4f9a52",
+      "name": {
+        "en": "frog",
+        "it": "rana"
+      },
+      "turn": {
+        "en": "Your turn, frog!",
+        "it": "Tocca alla rana!"
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "creatures",
+      "colour": "#9b6fc9",
+      "story": "puff",
+      "name": {
+        "en": "Dragons and magic creatures",
+        "it": "Draghi e creature magiche"
+      },
+      "say": {
+        "en": "Dragons!",
+        "it": "I draghi!"
+      },
+      "tale": {
+        "en": "The dragons wake up and say hello!",
+        "it": "I draghi si svegliano e ci salutano!"
+      },
+      "words": [
+        {
+          "t": [
+            "dragon",
+            "dragons",
+            "draak"
+          ],
+          "en": "a dragon",
+          "it": "un drago"
+        },
+        {
+          "t": [
+            "phoenix",
+            "phoenixes",
+            "fenghuang",
+            "ho-o"
+          ],
+          "en": "a phoenix",
+          "it": "una fenice"
+        },
+        {
+          "t": [
+            "unicorn",
+            "unicorns"
+          ],
+          "en": "a unicorn",
+          "it": "un unicorno"
+        },
+        {
+          "t": [
+            "pegasus"
+          ],
+          "en": "a flying horse",
+          "it": "un cavallo con le ali"
+        },
+        {
+          "t": [
+            "griffin",
+            "griffins",
+            "griffon",
+            "griffons",
+            "gryphon"
+          ],
+          "en": "a griffin",
+          "it": "un grifone"
+        },
+        {
+          "t": [
+            "qilin",
+            "kirin",
+            "lion-dog",
+            "lion-dogs",
+            "lion dog",
+            "lion dogs",
+            "shishi",
+            "foo dog",
+            "fu dog",
+            "buddhist lion",
+            "mythical creature",
+            "mythical creatures",
+            "mythical animal",
+            "mythical animals",
+            "fabulous animal",
+            "fabulous animals",
+            "mythological creature"
+          ],
+          "en": "a magic animal",
+          "it": "un animale magico"
+        }
+      ]
+    },
+    {
+      "id": "horses",
+      "colour": "#c98a4b",
+      "story": "gallop",
+      "name": {
+        "en": "Horses",
+        "it": "Cavalli"
+      },
+      "say": {
+        "en": "Horses!",
+        "it": "I cavalli!"
+      },
+      "tale": {
+        "en": "Clip-clop! The horses go for a gallop!",
+        "it": "Cloppete cloppete! I cavalli galoppano!"
+      },
+      "words": [
+        {
+          "t": [
+            "pony",
+            "ponies"
+          ],
+          "en": "a pony",
+          "it": "un pony"
+        },
+        {
+          "t": [
+            "foal",
+            "foals",
+            "colt"
+          ],
+          "en": "a foal",
+          "it": "un puledro"
+        },
+        {
+          "t": [
+            "horse",
+            "horses",
+            "mare",
+            "stallion",
+            "steed",
+            "horseman",
+            "horsemen",
+            "horsewoman",
+            "rider",
+            "riders",
+            "equestrian",
+            "paard",
+            "paarden"
+          ],
+          "en": "a horse",
+          "it": "un cavallo"
+        }
+      ]
+    },
+    {
+      "id": "birds",
+      "colour": "#5fb3d9",
+      "story": "fly",
+      "name": {
+        "en": "Birds",
+        "it": "Uccelli"
+      },
+      "say": {
+        "en": "Birds!",
+        "it": "Gli uccellini!"
+      },
+      "tale": {
+        "en": "Tweet tweet! The birds fly and sing!",
+        "it": "Cip cip! Gli uccellini volano e cantano!"
+      },
+      "words": [
+        {
+          "t": [
+            "peacock",
+            "peacocks",
+            "peahen",
+            "peafowl"
+          ],
+          "en": "a peacock",
+          "it": "un pavone"
+        },
+        {
+          "t": [
+            "crane",
+            "cranes"
+          ],
+          "en": "a crane",
+          "it": "una gru"
+        },
+        {
+          "t": [
+            "eagle",
+            "eagles"
+          ],
+          "en": "an eagle",
+          "it": "un'aquila"
+        },
+        {
+          "t": [
+            "duck",
+            "ducks",
+            "mandarin duck",
+            "mandarin ducks",
+            "duckling"
+          ],
+          "en": "a duck",
+          "it": "un'anatra"
+        },
+        {
+          "t": [
+            "goose",
+            "geese"
+          ],
+          "en": "a goose",
+          "it": "un'oca"
+        },
+        {
+          "t": [
+            "swan",
+            "swans"
+          ],
+          "en": "a swan",
+          "it": "un cigno"
+        },
+        {
+          "t": [
+            "rooster",
+            "roosters",
+            "cockerel",
+            "cockerels",
+            "haan"
+          ],
+          "en": "a rooster",
+          "it": "un gallo"
+        },
+        {
+          "t": [
+            "hen",
+            "hens",
+            "chicken",
+            "chickens",
+            "chick",
+            "chicks"
+          ],
+          "en": "a hen",
+          "it": "una gallina"
+        },
+        {
+          "t": [
+            "owl",
+            "owls",
+            "uil"
+          ],
+          "en": "an owl",
+          "it": "un gufo"
+        },
+        {
+          "t": [
+            "parrot",
+            "parrots",
+            "parakeet",
+            "parakeets",
+            "macaw",
+            "cockatoo"
+          ],
+          "en": "a parrot",
+          "it": "un pappagallo"
+        },
+        {
+          "t": [
+            "dove",
+            "doves",
+            "pigeon",
+            "pigeons"
+          ],
+          "en": "a dove",
+          "it": "una colomba"
+        },
+        {
+          "t": [
+            "heron",
+            "herons",
+            "egret",
+            "egrets",
+            "stork",
+            "storks"
+          ],
+          "en": "a heron",
+          "it": "un airone"
+        },
+        {
+          "t": [
+            "pheasant",
+            "pheasants",
+            "quail",
+            "quails",
+            "partridge"
+          ],
+          "en": "a pheasant",
+          "it": "un fagiano"
+        },
+        {
+          "t": [
+            "swallow",
+            "swallows"
+          ],
+          "en": "a swallow",
+          "it": "una rondine"
+        },
+        {
+          "t": [
+            "bird",
+            "birds",
+            "songbird",
+            "songbirds",
+            "sparrow",
+            "sparrows",
+            "magpie",
+            "magpies",
+            "kingfisher",
+            "hoopoe",
+            "finch",
+            "finches",
+            "robin",
+            "canary",
+            "jay",
+            "wren",
+            "lark",
+            "nightingale",
+            "bulbul",
+            "flamingo",
+            "pelican",
+            "hummingbird",
+            "woodpecker",
+            "vogel",
+            "vogels"
+          ],
+          "en": "a bird",
+          "it": "un uccellino"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "colour": "#e0a33a",
+      "story": "wake",
+      "name": {
+        "en": "Animals",
+        "it": "Animali"
+      },
+      "say": {
+        "en": "Animals!",
+        "it": "Gli animali!"
+      },
+      "tale": {
+        "en": "The animals wake up! Good morning, animals!",
+        "it": "Gli animali si svegliano! Buongiorno, animali!"
+      },
+      "words": [
+        {
+          "t": [
+            "cat",
+            "cats",
+            "kitten",
+            "kittens",
+            "kat"
+          ],
+          "en": "a cat",
+          "it": "un gatto"
+        },
+        {
+          "t": [
+            "dog",
+            "dogs",
+            "puppy",
+            "puppies",
+            "spaniel",
+            "poodle",
+            "pug",
+            "hond",
+            "honden"
+          ],
+          "en": "a dog",
+          "it": "un cane"
+        },
+        {
+          "t": [
+            "lion",
+            "lions",
+            "lioness",
+            "leeuw"
+          ],
+          "en": "a lion",
+          "it": "un leone"
+        },
+        {
+          "t": [
+            "tiger",
+            "tigers"
+          ],
+          "en": "a tiger",
+          "it": "una tigre"
+        },
+        {
+          "t": [
+            "elephant",
+            "elephants",
+            "olifant"
+          ],
+          "en": "an elephant",
+          "it": "un elefante"
+        },
+        {
+          "t": [
+            "deer",
+            "stag",
+            "stags",
+            "doe",
+            "fawn",
+            "reindeer",
+            "hert"
+          ],
+          "en": "a deer",
+          "it": "un cervo"
+        },
+        {
+          "t": [
+            "rabbit",
+            "rabbits",
+            "hare",
+            "hares",
+            "bunny",
+            "konijn",
+            "haas"
+          ],
+          "en": "a bunny",
+          "it": "un coniglietto"
+        },
+        {
+          "t": [
+            "monkey",
+            "monkeys",
+            "ape",
+            "apes",
+            "macaque",
+            "macaques",
+            "aap"
+          ],
+          "en": "a monkey",
+          "it": "una scimmietta"
+        },
+        {
+          "t": [
+            "cow",
+            "cows",
+            "ox",
+            "oxen",
+            "calf",
+            "cattle",
+            "buffalo",
+            "water buffalo",
+            "koe"
+          ],
+          "en": "a cow",
+          "it": "una mucca"
+        },
+        {
+          "t": [
+            "bull",
+            "bulls"
+          ],
+          "en": "a bull",
+          "it": "un toro"
+        },
+        {
+          "t": [
+            "sheep",
+            "lamb",
+            "lambs",
+            "ram",
+            "rams",
+            "ewe",
+            "schaap"
+          ],
+          "en": "a sheep",
+          "it": "una pecorella"
+        },
+        {
+          "t": [
+            "goat",
+            "goats"
+          ],
+          "en": "a goat",
+          "it": "una capra"
+        },
+        {
+          "t": [
+            "pig",
+            "pigs",
+            "piglet",
+            "boar",
+            "boars"
+          ],
+          "en": "a pig",
+          "it": "un maialino"
+        },
+        {
+          "t": [
+            "bear",
+            "bears"
+          ],
+          "en": "a bear",
+          "it": "un orso"
+        },
+        {
+          "t": [
+            "fox",
+            "foxes"
+          ],
+          "en": "a fox",
+          "it": "una volpe"
+        },
+        {
+          "t": [
+            "squirrel",
+            "squirrels"
+          ],
+          "en": "a squirrel",
+          "it": "uno scoiattolo"
+        },
+        {
+          "t": [
+            "mouse",
+            "mice",
+            "rat",
+            "rats"
+          ],
+          "en": "a mouse",
+          "it": "un topolino"
+        },
+        {
+          "t": [
+            "camel",
+            "camels",
+            "dromedary"
+          ],
+          "en": "a camel",
+          "it": "un cammello"
+        },
+        {
+          "t": [
+            "donkey",
+            "donkeys",
+            "mule",
+            "mules"
+          ],
+          "en": "a donkey",
+          "it": "un asinello"
+        },
+        {
+          "t": [
+            "leopard",
+            "leopards",
+            "panther",
+            "cheetah"
+          ],
+          "en": "a leopard",
+          "it": "un leopardo"
+        },
+        {
+          "t": [
+            "giraffe",
+            "giraffes"
+          ],
+          "en": "a giraffe",
+          "it": "una giraffa"
+        },
+        {
+          "t": [
+            "rhinoceros",
+            "rhino"
+          ],
+          "en": "a rhinoceros",
+          "it": "un rinoceronte"
+        },
+        {
+          "t": [
+            "frog",
+            "frogs",
+            "toad",
+            "toads"
+          ],
+          "en": "a frog",
+          "it": "una rana"
+        },
+        {
+          "t": [
+            "turtle",
+            "turtles",
+            "tortoise",
+            "tortoises"
+          ],
+          "en": "a turtle",
+          "it": "una tartaruga"
+        },
+        {
+          "t": [
+            "snail",
+            "snails"
+          ],
+          "en": "a snail",
+          "it": "una lumaca"
+        },
+        {
+          "t": [
+            "hedgehog",
+            "badger",
+            "otter",
+            "beaver",
+            "llama",
+            "zebra",
+            "kangaroo",
+            "animal",
+            "animals",
+            "dier",
+            "dieren"
+          ],
+          "en": "an animal",
+          "it": "un animale"
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "colour": "#3f8fd2",
+      "story": "waves",
+      "name": {
+        "en": "The sea and boats",
+        "it": "Il mare e le barche"
+      },
+      "say": {
+        "en": "The sea!",
+        "it": "Il mare!"
+      },
+      "tale": {
+        "en": "Splash! The waves dance and the boats set sail!",
+        "it": "Splash! Le onde ballano e le barche partono!"
+      },
+      "words": [
+        {
+          "t": [
+            "ship",
+            "ships",
+            "schip",
+            "schepen",
+            "galleon",
+            "steamship",
+            "steamer"
+          ],
+          "en": "a ship",
+          "it": "una nave"
+        },
+        {
+          "t": [
+            "boat",
+            "boats",
+            "sailboat",
+            "sailboats",
+            "sailing",
+            "sail",
+            "sails",
+            "gondola",
+            "gondolas",
+            "ferry",
+            "canoe",
+            "barge",
+            "yacht",
+            "rowboat",
+            "steamboat",
+            "boot",
+            "boten",
+            "junk boat"
+          ],
+          "en": "a boat",
+          "it": "una barca"
+        },
+        {
+          "t": [
+            "fish",
+            "fishes",
+            "goldfish",
+            "carp",
+            "koi",
+            "trout",
+            "salmon",
+            "catfish",
+            "vis",
+            "vissen"
+          ],
+          "en": "a fish",
+          "it": "un pesce"
+        },
+        {
+          "t": [
+            "shell",
+            "shells",
+            "seashell",
+            "seashells",
+            "conch",
+            "cowrie",
+            "nautilus",
+            "scallop",
+            "schelp",
+            "schelpen"
+          ],
+          "en": "a shell",
+          "it": "una conchiglia"
+        },
+        {
+          "t": [
+            "crab",
+            "crabs",
+            "lobster",
+            "lobsters",
+            "shrimp",
+            "prawn",
+            "prawns"
+          ],
+          "en": "a crab",
+          "it": "un granchio"
+        },
+        {
+          "t": [
+            "octopus"
+          ],
+          "en": "an octopus",
+          "it": "un polpo"
+        },
+        {
+          "t": [
+            "whale",
+            "whales"
+          ],
+          "en": "a whale",
+          "it": "una balena"
+        },
+        {
+          "t": [
+            "dolphin",
+            "dolphins"
+          ],
+          "en": "a dolphin",
+          "it": "un delfino"
+        },
+        {
+          "t": [
+            "starfish"
+          ],
+          "en": "a starfish",
+          "it": "una stella marina"
+        },
+        {
+          "t": [
+            "coral"
+          ],
+          "en": "coral",
+          "it": "il corallo"
+        },
+        {
+          "t": [
+            "sea",
+            "seas",
+            "seascape",
+            "seascapes",
+            "ocean",
+            "wave",
+            "waves",
+            "seaside",
+            "beach",
+            "shore",
+            "coast",
+            "harbor",
+            "harbour",
+            "zee"
+          ],
+          "en": "the sea",
+          "it": "il mare"
+        }
+      ]
+    },
+    {
+      "id": "flowers",
+      "colour": "#e66b9a",
+      "story": "bloom",
+      "name": {
+        "en": "Flowers and butterflies",
+        "it": "Fiori e farfalle"
+      },
+      "say": {
+        "en": "Flowers!",
+        "it": "I fiori!"
+      },
+      "tale": {
+        "en": "The flowers open and the butterflies dance!",
+        "it": "I fiori si aprono e le farfalle ballano!"
+      },
+      "words": [
+        {
+          "t": [
+            "butterfly",
+            "butterflies",
+            "vlinder",
+            "vlinders"
+          ],
+          "en": "a butterfly",
+          "it": "una farfalla"
+        },
+        {
+          "t": [
+            "dragonfly",
+            "dragonflies"
+          ],
+          "en": "a dragonfly",
+          "it": "una libellula"
+        },
+        {
+          "t": [
+            "bee",
+            "bees"
+          ],
+          "en": "a bee",
+          "it": "un'ape"
+        },
+        {
+          "t": [
+            "grasshopper",
+            "grasshoppers",
+            "cricket",
+            "crickets",
+            "cicada",
+            "cicadas"
+          ],
+          "en": "a grasshopper",
+          "it": "una cavalletta"
+        },
+        {
+          "t": [
+            "beetle",
+            "beetles",
+            "ladybird",
+            "ladybug",
+            "caterpillar",
+            "moth",
+            "moths",
+            "insect",
+            "insects"
+          ],
+          "en": "a little bug",
+          "it": "un insetto"
+        },
+        {
+          "t": [
+            "rose",
+            "roses"
+          ],
+          "en": "a rose",
+          "it": "una rosa"
+        },
+        {
+          "t": [
+            "tulip",
+            "tulips",
+            "tulp",
+            "tulpen"
+          ],
+          "en": "a tulip",
+          "it": "un tulipano"
+        },
+        {
+          "t": [
+            "sunflower",
+            "sunflowers"
+          ],
+          "en": "a sunflower",
+          "it": "un girasole"
+        },
+        {
+          "t": [
+            "daisy",
+            "daisies"
+          ],
+          "en": "a daisy",
+          "it": "una margherita"
+        },
+        {
+          "t": [
+            "poppy",
+            "poppies"
+          ],
+          "en": "a poppy",
+          "it": "un papavero"
+        },
+        {
+          "t": [
+            "lily",
+            "lilies"
+          ],
+          "en": "a lily",
+          "it": "un giglio"
+        },
+        {
+          "t": [
+            "flower",
+            "flowers",
+            "floral",
+            "blossom",
+            "blossoms",
+            "flowering",
+            "bouquet",
+            "peony",
+            "peonies",
+            "lotus",
+            "lotuses",
+            "chrysanthemum",
+            "chrysanthemums",
+            "iris",
+            "irises",
+            "carnation",
+            "carnations",
+            "camellia",
+            "camellias",
+            "orchid",
+            "orchids",
+            "magnolia",
+            "hydrangea",
+            "wisteria",
+            "morning glory",
+            "morning glories",
+            "narcissus",
+            "daffodil",
+            "daffodils",
+            "hollyhock",
+            "hollyhocks",
+            "plum blossom",
+            "cherry blossom",
+            "prunus",
+            "bloem",
+            "bloemen"
+          ],
+          "en": "a flower",
+          "it": "un fiore"
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "colour": "#f28c38",
+      "story": "bounce",
+      "name": {
+        "en": "Fruit",
+        "it": "Frutta"
+      },
+      "say": {
+        "en": "Fruit!",
+        "it": "La frutta!"
+      },
+      "tale": {
+        "en": "Yum! The fruit bounces and rolls!",
+        "it": "Gnam! La frutta salta e rotola!"
+      },
+      "words": [
+        {
+          "t": [
+            "apple",
+            "apples",
+            "appel",
+            "appels"
+          ],
+          "en": "an apple",
+          "it": "una mela"
+        },
+        {
+          "t": [
+            "pear",
+            "pears",
+            "peer",
+            "peren"
+          ],
+          "en": "a pear",
+          "it": "una pera"
+        },
+        {
+          "t": [
+            "grape",
+            "grapes",
+            "druif",
+            "druiven"
+          ],
+          "en": "grapes",
+          "it": "l'uva"
+        },
+        {
+          "t": [
+            "peach",
+            "peaches"
+          ],
+          "en": "a peach",
+          "it": "una pesca"
+        },
+        {
+          "t": [
+            "lemon",
+            "lemons",
+            "citron",
+            "citrons"
+          ],
+          "en": "a lemon",
+          "it": "un limone"
+        },
+        {
+          "t": [
+            "oranges"
+          ],
+          "en": "oranges",
+          "it": "le arance"
+        },
+        {
+          "t": [
+            "cherry",
+            "cherries"
+          ],
+          "en": "cherries",
+          "it": "le ciliegie"
+        },
+        {
+          "t": [
+            "melon",
+            "melons",
+            "watermelon",
+            "watermelons"
+          ],
+          "en": "a melon",
+          "it": "un melone"
+        },
+        {
+          "t": [
+            "pomegranate",
+            "pomegranates"
+          ],
+          "en": "a pomegranate",
+          "it": "una melagrana"
+        },
+        {
+          "t": [
+            "strawberry",
+            "strawberries"
+          ],
+          "en": "strawberries",
+          "it": "le fragole"
+        },
+        {
+          "t": [
+            "pumpkin",
+            "pumpkins",
+            "gourd",
+            "gourds",
+            "squash"
+          ],
+          "en": "a pumpkin",
+          "it": "una zucca"
+        },
+        {
+          "t": [
+            "fruit",
+            "fruits",
+            "plum",
+            "plums",
+            "fig",
+            "figs",
+            "persimmon",
+            "persimmons",
+            "quince",
+            "quinces",
+            "vegetable",
+            "vegetables",
+            "vrucht",
+            "vruchten"
+          ],
+          "en": "fruit",
+          "it": "la frutta"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "colour": "#d4574b",
+      "story": "notes",
+      "name": {
+        "en": "Music",
+        "it": "Musica"
+      },
+      "say": {
+        "en": "Music!",
+        "it": "La musica!"
+      },
+      "tale": {
+        "en": "La la la! Let's play music together!",
+        "it": "La la la! Suoniamo tutti insieme!"
+      },
+      "type": "instrument",
+      "words": [
+        {
+          "t": [
+            "drum",
+            "drums",
+            "trom"
+          ],
+          "en": "a drum",
+          "it": "un tamburo"
+        },
+        {
+          "t": [
+            "flute",
+            "flutes",
+            "pan pipes",
+            "panpipes",
+            "recorder",
+            "fluit"
+          ],
+          "en": "a flute",
+          "it": "un flauto"
+        },
+        {
+          "t": [
+            "guitar",
+            "guitars",
+            "gitaar"
+          ],
+          "en": "a guitar",
+          "it": "una chitarra"
+        },
+        {
+          "t": [
+            "violin",
+            "violins",
+            "viola",
+            "violoncello",
+            "cello",
+            "viol",
+            "fiddle",
+            "viool"
+          ],
+          "en": "a violin",
+          "it": "un violino"
+        },
+        {
+          "t": [
+            "harp",
+            "harps"
+          ],
+          "en": "a harp",
+          "it": "un'arpa"
+        },
+        {
+          "t": [
+            "trumpet",
+            "trumpets"
+          ],
+          "en": "a trumpet",
+          "it": "una tromba"
+        },
+        {
+          "t": [
+            "piano",
+            "pianoforte",
+            "harpsichord",
+            "spinet",
+            "virginal",
+            "clavichord"
+          ],
+          "en": "a piano",
+          "it": "un pianoforte"
+        },
+        {
+          "t": [
+            "lute",
+            "lutes",
+            "luit"
+          ],
+          "en": "a lute",
+          "it": "un liuto"
+        },
+        {
+          "t": [
+            "whistle",
+            "whistles"
+          ],
+          "en": "a whistle",
+          "it": "un fischietto"
+        },
+        {
+          "t": [
+            "musical instrument",
+            "musical instruments",
+            "music",
+            "musician",
+            "musicians",
+            "zither",
+            "koto",
+            "shamisen",
+            "biwa",
+            "sitar",
+            "vina",
+            "veena",
+            "sarangi",
+            "rebab",
+            "oud",
+            "mandolin",
+            "banjo",
+            "tambourine",
+            "castanets",
+            "cittern",
+            "guitarra",
+            "lyre",
+            "concert",
+            "singing",
+            "singer",
+            "singers",
+            "muziek",
+            "muzikant"
+          ],
+          "en": "music",
+          "it": "la musica"
+        }
+      ]
+    },
+    {
+      "id": "faces",
+      "colour": "#f2b84b",
+      "story": "smile",
+      "name": {
+        "en": "Faces and friends",
+        "it": "Facce e amici"
+      },
+      "say": {
+        "en": "Faces!",
+        "it": "Le facce!"
+      },
+      "tale": {
+        "en": "Hello, friends! Everyone smiles!",
+        "it": "Ciao amici! Tutti sorridono!"
+      },
+      "words": [
+        {
+          "t": [
+            "girl",
+            "girls",
+            "meisje"
+          ],
+          "en": "a girl",
+          "it": "una bambina"
+        },
+        {
+          "t": [
+            "boy",
+            "boys",
+            "jongen"
+          ],
+          "en": "a boy",
+          "it": "un bambino"
+        },
+        {
+          "t": [
+            "children",
+            "child",
+            "kinderen",
+            "kind"
+          ],
+          "en": "children",
+          "it": "dei bambini"
+        },
+        {
+          "t": [
+            "baby",
+            "infant"
+          ],
+          "en": "a baby",
+          "it": "un bebè"
+        },
+        {
+          "t": [
+            "mother",
+            "mothers"
+          ],
+          "en": "a mummy",
+          "it": "una mamma"
+        },
+        {
+          "t": [
+            "family",
+            "families"
+          ],
+          "en": "a family",
+          "it": "una famiglia"
+        },
+        {
+          "t": [
+            "portrait",
+            "portraits",
+            "self-portrait",
+            "self-portraits",
+            "face",
+            "faces",
+            "profiles",
+            "portret"
+          ],
+          "en": "a face",
+          "it": "una faccia"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "colour": "#e2463f",
+      "story": "colour",
+      "hue": "red",
+      "min_share": 0.15,
+      "name": {
+        "en": "Red",
+        "it": "Rosso"
+      },
+      "say": {
+        "en": "Red!",
+        "it": "Rosso!"
+      },
+      "tale": {
+        "en": "Red, red, everything is red!",
+        "it": "Rosso, rosso, tutto rosso!"
+      },
+      "words": []
+    },
+    {
+      "id": "blue",
+      "colour": "#3a6fd8",
+      "story": "colour",
+      "hue": "blue",
+      "min_share": 0.12,
+      "name": {
+        "en": "Blue",
+        "it": "Blu"
+      },
+      "say": {
+        "en": "Blue!",
+        "it": "Blu!"
+      },
+      "tale": {
+        "en": "Blue, blue, everything is blue!",
+        "it": "Blu, blu, tutto blu!"
+      },
+      "words": []
+    },
+    {
+      "id": "yellow",
+      "colour": "#f0c419",
+      "story": "colour",
+      "hue": "yellow",
+      "min_share": 0.2,
+      "name": {
+        "en": "Yellow and gold",
+        "it": "Giallo e oro"
+      },
+      "say": {
+        "en": "Yellow!",
+        "it": "Giallo!"
+      },
+      "tale": {
+        "en": "Yellow and gold, shining like the sun!",
+        "it": "Giallo e oro, splende come il sole!"
+      },
+      "words": []
+    }
+  ],
+  "things": {
+    "about": "Words for a work that is in a colour room only: what kind of thing it is, from its title and the museum's object name. A work none of these name is greeted with 'Look!'.",
+    "words": [
+      {
+        "t": [
+          "teapot",
+          "teapots"
+        ],
+        "en": "a teapot",
+        "it": "una teiera"
+      },
+      {
+        "t": [
+          "vase",
+          "vases",
+          "vaas"
+        ],
+        "en": "a vase",
+        "it": "un vaso"
+      },
+      {
+        "t": [
+          "bowl",
+          "bowls",
+          "kom",
+          "basin",
+          "basins"
+        ],
+        "en": "a bowl",
+        "it": "una ciotola"
+      },
+      {
+        "t": [
+          "cup",
+          "cups",
+          "teacup",
+          "teacups",
+          "beaker",
+          "mug",
+          "tankard",
+          "kop",
+          "beker"
+        ],
+        "en": "a cup",
+        "it": "una tazza"
+      },
+      {
+        "t": [
+          "plate",
+          "plates",
+          "dish",
+          "dishes",
+          "saucer",
+          "saucers",
+          "platter",
+          "charger",
+          "bord",
+          "schotel",
+          "schaal"
+        ],
+        "en": "a plate",
+        "it": "un piatto"
+      },
+      {
+        "t": [
+          "jar",
+          "jars",
+          "pot",
+          "pots",
+          "tureen",
+          "pot"
+        ],
+        "en": "a pot",
+        "it": "un vasetto"
+      },
+      {
+        "t": [
+          "bottle",
+          "bottles",
+          "flask",
+          "fles"
+        ],
+        "en": "a bottle",
+        "it": "una bottiglia"
+      },
+      {
+        "t": [
+          "jug",
+          "jugs",
+          "ewer",
+          "ewers",
+          "pitcher",
+          "kan"
+        ],
+        "en": "a jug",
+        "it": "una brocca"
+      },
+      {
+        "t": [
+          "box",
+          "boxes",
+          "casket",
+          "doos",
+          "doosje"
+        ],
+        "en": "a box",
+        "it": "una scatola"
+      },
+      {
+        "t": [
+          "clock",
+          "clocks",
+          "watch",
+          "klok",
+          "horloge"
+        ],
+        "en": "a clock",
+        "it": "un orologio"
+      },
+      {
+        "t": [
+          "tile",
+          "tiles",
+          "tegel",
+          "tegels"
+        ],
+        "en": "a tile",
+        "it": "una piastrella"
+      },
+      {
+        "t": [
+          "fan",
+          "fans",
+          "waaier"
+        ],
+        "en": "a fan",
+        "it": "un ventaglio"
+      },
+      {
+        "t": [
+          "quilt",
+          "quilts",
+          "coverlet",
+          "blanket",
+          "deken"
+        ],
+        "en": "a blanket",
+        "it": "una coperta"
+      },
+      {
+        "t": [
+          "rug",
+          "rugs",
+          "carpet",
+          "carpets",
+          "tapijt"
+        ],
+        "en": "a carpet",
+        "it": "un tappeto"
+      },
+      {
+        "t": [
+          "dress",
+          "robe",
+          "gown",
+          "kimono",
+          "coat",
+          "jacket",
+          "vest",
+          "jurk",
+          "japon"
+        ],
+        "en": "a dress",
+        "it": "un vestito"
+      },
+      {
+        "t": [
+          "hat",
+          "hats",
+          "cap",
+          "bonnet",
+          "hoed"
+        ],
+        "en": "a hat",
+        "it": "un cappello"
+      },
+      {
+        "t": [
+          "shoe",
+          "shoes",
+          "slipper",
+          "slippers",
+          "boot",
+          "boots",
+          "schoen"
+        ],
+        "en": "a shoe",
+        "it": "una scarpa"
+      },
+      {
+        "t": [
+          "chair",
+          "chairs",
+          "armchair",
+          "stool",
+          "stoel"
+        ],
+        "en": "a chair",
+        "it": "una sedia"
+      },
+      {
+        "t": [
+          "table",
+          "tables",
+          "tafel"
+        ],
+        "en": "a table",
+        "it": "un tavolo"
+      },
+      {
+        "t": [
+          "toy",
+          "toys",
+          "doll",
+          "dolls",
+          "speelgoed",
+          "pop"
+        ],
+        "en": "a toy",
+        "it": "un giocattolo"
+      },
+      {
+        "t": [
+          "basket",
+          "baskets",
+          "mand"
+        ],
+        "en": "a basket",
+        "it": "un cestino"
+      },
+      {
+        "t": [
+          "glass",
+          "goblet",
+          "wineglass",
+          "glas"
+        ],
+        "en": "a glass",
+        "it": "un bicchiere"
+      },
+      {
+        "t": [
+          "textile",
+          "fabric",
+          "cloth",
+          "panel",
+          "furnishing fabric",
+          "stof"
+        ],
+        "en": "a cloth",
+        "it": "una stoffa"
+      },
+      {
+        "t": [
+          "house",
+          "houses",
+          "huis"
+        ],
+        "en": "a house",
+        "it": "una casa"
+      },
+      {
+        "t": [
+          "tree",
+          "trees",
+          "boom"
+        ],
+        "en": "a tree",
+        "it": "un albero"
+      }
+    ],
+    "fallback": {
+      "en": "Look!",
+      "it": "Guarda!"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Corrections the visual review made: a work's rooms (comma-separated; empty keeps them) and its word
+# (English, Italian; empty keeps it), with the reason.
+id	rooms	en	it	reason
+aic-111559	animals,faces			a boy riding a sheep: no flowers to see
+aic-185905	flowers	a dragonfly	una libellula	the lamp's dragonflies
+aic-19169	birds,yellow	a bird	un uccellino	a bird of prey on a branch
+aic-196872	sea,blue	the sea	il mare	a landscape by the sea
+aic-210511	animals,yellow			no face but the monkey's
+aic-242423	sea	the sea	il mare	a round view of the sea, no ship to see
+aic-38930	flowers			pink rather than red
+aic-78530	red			the flowers are too small to see
+met-186155	blue			a blue bowl, no face to see
+met-322585	animals,blue			the glazed lion is blue
+met-40445	flowers	a flower	un fiore	plum blossom, not fruit
+met-42301	birds			cranes; no fruit to see
+met-446646	red			a carpet: red, but its flowers are a pattern
+aic-179781	red			a paisley textile: red, but its flowers are a pattern
+aic-179782	red			a paisley textile: red, but its flowers are a pattern
+met-453054	red			a velvet: red, but its poppies are a pattern
