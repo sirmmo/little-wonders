@@ -125,6 +125,8 @@ img { -webkit-user-drag: none; user-select: none; }
 .frame.empty .mat { background: transparent; border: 3px dashed color-mix(in srgb, var(--wall) 60%, #fff); }
 .frame.empty .ghost { width: 46%; height: 46%; opacity: .22; filter: grayscale(.2); }
 .frame.empty .ghost svg { width: 100%; height: 100%; }
+.room.hue .frame.empty .mat { background: color-mix(in srgb, var(--wall) 30%, transparent); border-style: solid; }
+.room.hue .frame.empty .ghost { opacity: .35; }
 .frame.just { animation: settle .55s cubic-bezier(.3, 1.6, .5, 1); }
 @keyframes settle { 0% { transform: scale(.7); } 60% { transform: scale(1.08); } }
 
@@ -176,11 +178,11 @@ img { -webkit-user-drag: none; user-select: none; }
 .work.wobble { animation: wobble .6s ease-in-out; }
 .room.show-me { box-shadow: 0 0 0 6px #fff, 0 0 0 14px color-mix(in srgb, var(--wall) 80%, #fff), 0 10px 26px rgba(80, 40, 10, .3); animation: nudge .5s ease-in-out 3; }
 /* Whose turn: the animal comes to the middle, big, then goes to its place by the basket. */
-.turn-moment { position: fixed; inset: 0; z-index: 55; display: grid; place-items: center; pointer-events: none; background: radial-gradient(circle, rgba(255, 244, 227, .85) 0 35%, transparent 70%); animation: tmfade 1.5s ease-in-out forwards; }
-.turn-moment .token { width: min(42vw, 42vh, 260px); aspect-ratio: 1; border-radius: 50%; background: var(--tc); padding: 8px; box-shadow: 0 0 0 10px #fff, 0 14px 30px rgba(60, 30, 10, .35); animation: tmpop 1.5s cubic-bezier(.3, 1.5, .5, 1) forwards; }
+.turn-moment { position: fixed; inset: 0; z-index: 55; display: grid; place-items: center; pointer-events: none; animation: tmfade 1.6s ease-in-out forwards; }
+.turn-moment .token { width: min(42vw, 42vh, 260px); aspect-ratio: 1; border-radius: 50%; background: var(--tc); padding: 8px; box-shadow: 0 0 0 10px #fff, 0 14px 30px rgba(60, 30, 10, .35); animation: tmpop 1.6s ease-out forwards; }
 .turn-moment .token svg { width: 100%; height: 100%; display: block; }
-@keyframes tmpop { 0% { transform: scale(0) rotate(-30deg); } 25% { transform: scale(1.1) rotate(6deg); } 35%, 70% { transform: scale(1) rotate(0); } 100% { transform: scale(.2) translate(-140vw, 120vh); opacity: .2; } }
-@keyframes tmfade { 0%, 75% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes tmpop { 0% { transform: scale(0) rotate(-30deg); opacity: 1; } 20% { transform: scale(1.12) rotate(6deg); opacity: 1; } 30%, 80% { transform: scale(1) rotate(0); opacity: 1; } 100% { transform: scale(.3); opacity: 0; } }
+@keyframes tmfade { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes wobble { 20% { transform: rotate(-8deg); } 40% { transform: rotate(7deg); } 60% { transform: rotate(-5deg); } 80% { transform: rotate(3deg); } }
 .drag-ghost { position: fixed; z-index: 50; pointer-events: none; transform: translate(-50%, -50%) scale(1.1) rotate(-3deg); }
 .fly-layer { position: fixed; inset: 0; pointer-events: none; z-index: 40; }
@@ -197,7 +199,7 @@ img { -webkit-user-drag: none; user-select: none; }
 .story .room .sign { height: 16%; }
 @keyframes storyin { from { transform: scale(.4) rotate(-6deg); opacity: 0; } }
 .story .fx { position: absolute; inset: 0; pointer-events: none; overflow: hidden; border-radius: var(--radius); }
-.story .bit { position: absolute; width: 14%; aspect-ratio: 1; }
+.story .bit { position: absolute; width: 10%; aspect-ratio: 1; }
 .story .bit svg { width: 100%; height: 100%; display: block; }
 .story .big-star { position: absolute; left: 50%; top: 50%; width: 34%; aspect-ratio: 1; transform: translate(-50%, -50%) scale(0); z-index: 3; }
 .story .big-star svg { width: 100%; height: 100%; filter: drop-shadow(0 6px 10px rgba(160, 100, 0, .45)); }
@@ -304,7 +306,8 @@ img { -webkit-user-drag: none; user-select: none; }
   .top { height: 52px; }
   .sticker { width: 40px; height: 40px; }
   .stars .star { width: 28px; height: 28px; }
-  .basket-zone { height: clamp(130px, 22vh, 190px); }
+  .basket-zone { height: 150px; }
+  .turn { width: 64px; }
   .room { padding: 5px; border-width: 4px; }
   .room .sign { height: clamp(40px, 14%, 64px); }
 }

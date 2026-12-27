@@ -37,13 +37,13 @@
    "horses": 6,
    "birds": 25,
    "animals": 31,
-   "sea": 12,
-   "flowers": 41,
+   "sea": 11,
+   "flowers": 40,
    "fruit": 14,
    "music": 7,
    "faces": 40,
    "red": 22,
-   "blue": 13,
+   "blue": 12,
    "yellow": 26
   }
  },
@@ -1281,9 +1281,7 @@
    "accession": "1958.246a-b",
    "qid": "",
    "rooms": [
-    "animals",
-    "sea",
-    "flowers"
+    "animals"
    ],
    "word": {
     "en": "a dog",
@@ -2703,8 +2701,7 @@
    "accession": "50.135.4",
    "qid": "Q19911428",
    "rooms": [
-    "faces",
-    "blue"
+    "faces"
    ],
    "word": {
     "en": "a face",

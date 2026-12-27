@@ -17,6 +17,15 @@ function goodMove(st) {
   return null;
 }
 
+/** A move a child might make: any basket work, into any open room it fits (seeded). */
+let lcg = 12345;
+function anyMove(st) {
+  const moves = [];
+  for (const id of st.basket) for (const i of roomsFor(data, st, id)) moves.push([id, i]);
+  lcg = (lcg * 1103515245 + 12345) % 2147483648;
+  return moves[lcg % moves.length];
+}
+
 /** A move that does not fit, if the basket has one. */
 function badMove(st) {
   for (const id of st.basket) for (let i = 0; i < st.open.length; i++) if (!fits(data, st, id, i) && st.open[i].works.length < st.slots) return [id, i];
@@ -105,9 +114,23 @@ test('a full room gives a star and goes to the hall; rooms open up to the limit,
   }
 });
 
+test('no room waits long for its works: every open room is offered a work within three moves', () => {
+  const st = newMuseum(data, { seed: 'wait', rooms: 4 });
+  const waiting = new Map();
+  for (let k = 0; k < 300; k++) {
+    st.open.forEach((o, i) => {
+      const offered = st.basket.some((id) => fits(data, st, id, i));
+      const n = offered ? 0 : (waiting.get(o.room) || 0) + 1;
+      waiting.set(o.room, n);
+      assert.ok(n <= 3, `room ${o.room} offered nothing for ${n} moves`);
+    });
+    place(data, st, ...anyMove(st));
+  }
+});
+
 test('every room is visited in a long game', () => {
   const st = newMuseum(data, { seed: 'long', rooms: 4 });
-  for (let k = 0; k < 400; k++) place(data, st, ...goodMove(st));
+  for (let k = 0; k < 400; k++) place(data, st, ...anyMove(st));
   const seen = new Set(st.hall.map((h) => h.room));
   for (const id of st.usable) assert.ok(seen.has(id), `room ${id} was finished at least once`);
 });

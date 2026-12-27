@@ -100,7 +100,7 @@ the game itself, and after the context-free reviewer's reading of the screenshot
   picture (a cabinet named for a butterfly no one can see, carpets whose flowers are only a
   pattern, celadons whose flowers are too faint, a melon-shaped teapot in the fruit room).
 
-The review also corrected 18 works' rooms or words (`curation/fixes.tsv`): a boy riding a sheep
+The review also corrected 20 works' rooms or words (`curation/fixes.tsv`): a boy riding a sheep
 is not in the flower room, a round view of the sea is "the sea", not "a ship".
 
 ## The rooms and their works

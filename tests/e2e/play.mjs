@@ -143,6 +143,13 @@ async function run(dev, lang) {
     if (!next) break;
     const before = await page.evaluate(() => window.__kids.st.stars);
     await move(page, dev, next.id, next.i, step % 2 ? 'tap' : 'drag');
+    if (step === 0) {
+      const moment = await page.waitForSelector('.turn-moment', { timeout: 4000 }).then(() => true, () => false);
+      const seen = await page.evaluate(async () => { let max = 0; for (let k = 0; k < 12; k++) { const t = document.querySelector('.turn-moment .token'); if (t) max = Math.max(max, Number(getComputedStyle(t).opacity)); await new Promise((r) => setTimeout(r, 80)); } return max; });
+      check(moment && seen > 0.9, `${tag}: the bear comes to the middle of the screen for its turn, plainly visible (opacity ${seen})`);
+      await page.waitForTimeout(100);
+      await page.screenshot({ path: `${OUT}${tag}-4b-turn-moment.png` });
+    }
     const saidWord = await page.evaluate((w) => window.__kids.said.some((s) => s.toLowerCase().includes(w)), next.word[lang].toLowerCase());
     if (step < 2) check(saidWord, `${tag}: the voice names "${next.word[lang]}" when it is picked`);
     // The story, if the room is full now.
@@ -156,7 +163,6 @@ async function run(dev, lang) {
       stories++;
     }
     await idle(page);
-    if (step === 0) { await page.waitForSelector('.turn-moment', { timeout: 3000 }).catch(() => {}); await page.waitForTimeout(350); await page.screenshot({ path: `${OUT}${tag}-4b-turn-moment.png` }); }
     await page.waitForTimeout(1600);
     const now = await page.evaluate(() => ({ stars: window.__kids.st.stars, turn: window.__kids.st.turn, token: document.querySelector('#turn .token')?.dataset.player }));
     turnsSeen.add(now.token);

@@ -93,18 +93,22 @@ function nextRoom(st) {
 }
 
 /**
- * Fills the basket to three: each new work belongs in an open room that still needs works, the
- * room that has least on its way first, so every room can be finished. Works not yet seen in
+ * Fills the basket to three: each new work belongs in an open room that still needs works:
+ * first a room the basket offers nothing for (the one that has waited longest first), so
+ * every room gets its turn and none waits long. Works not yet seen in
  * this museum come first; when a room's works have all been seen, they may come again.
  */
 function fillBasket(data, st) {
   const want = data.params.basket;
   let guard = 0;
   while (st.basket.length < want && guard++ < 50) {
+    // Rooms with nothing in the basket for them come first, the one that has waited longest
+    // first (`since`: the move it was last offered a work), so no room waits long; then the
+    // rooms with least on its way.
     const need = st.open
-      .map((o, i) => ({ i, o, coming: o.works.length + st.basket.filter((id) => fits(data, st, id, i)).length }))
-      .filter((x) => x.o.works.length < st.slots)
-      .sort((a, b) => (a.coming - b.coming) || (a.i - b.i));
+      .map((o, i) => ({ i, o, offered: st.basket.filter((id) => fits(data, st, id, i)).length }))
+      .filter((x) => x.o.works.length + x.offered < st.slots || (x.o.works.length < st.slots && !x.offered))
+      .sort((a, b) => (Math.min(a.offered, 1) - Math.min(b.offered, 1)) || ((a.o.since || 0) - (b.o.since || 0)) || ((a.o.works.length + a.offered) - (b.o.works.length + b.offered)) || (a.i - b.i));
     if (!need.length) break;
     const used = inPlay(st);
     let picked = null;
@@ -112,7 +116,7 @@ function fillBasket(data, st) {
       const pool = data.members.get(o.room).filter((id) => !used.has(id));
       const fresh = pool.filter((id) => !st.seen.includes(id));
       const from = fresh.length ? fresh : pool;
-      if (from.length) { picked = from[randInt(st, from.length)]; break; }
+      if (from.length) { picked = from[randInt(st, from.length)]; o.since = st.moves + 1; break; }
     }
     if (!picked) break;
     st.basket.push(picked);
@@ -145,12 +149,12 @@ export function place(data, st, id, i) {
     st.hall.push({ room: o.room, works: o.works.slice() });
     res.full = { room: o.room, works: o.works.slice() };
     const r = nextRoom(st);
-    if (r) { st.open[i] = { room: r, works: [] }; res.opened.push(r); } else st.open.splice(i, 1);
+    if (r) { st.open[i] = { room: r, works: [], since: st.moves }; res.opened.push(r); } else st.open.splice(i, 1);
     const target = Math.min(st.options.rooms, data.params.start_rooms + st.hall.length);
     while (st.open.length < target) {
       const more = nextRoom(st);
       if (!more) break;
-      st.open.push({ room: more, works: [] });
+      st.open.push({ room: more, works: [], since: st.moves });
       res.opened.push(more);
     }
   }
@@ -187,7 +191,7 @@ export function setOptions(data, st, options) {
   while (st.open.length < Math.min(st.options.rooms, data.params.start_rooms + st.hall.length)) {
     const r = nextRoom(st);
     if (!r) break;
-    st.open.push({ room: r, works: [] });
+    st.open.push({ room: r, works: [], since: st.moves });
   }
   // Rooms beyond the limit close only if empty; a started room stays to be finished.
   for (let i = st.open.length - 1; i >= 0 && st.open.length > st.options.rooms; i--) {

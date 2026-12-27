@@ -118,7 +118,7 @@ function frameHTML(id, wall, roomId, just) {
 function roomEl(o, i, { justId, story } = {}) {
   const r = roomOf(o.room);
   const el = document.createElement('div');
-  el.className = 'room';
+  el.className = r.hue ? 'room hue' : 'room';
   el.dataset.i = i;
   el.dataset.room = o.room;
   el.style.setProperty('--wall', r.colour);
@@ -204,7 +204,7 @@ function announceTurn() {
   m.dataset.player = p.id;
   m.innerHTML = `<div class="token" style="--tc:${p.colour}">${TOKENS[p.id]}</div>`;
   document.body.appendChild(m);
-  setTimeout(() => { m.remove(); drawTurn(true); }, 1500);
+  setTimeout(() => { m.remove(); drawTurn(true); }, 1600);
   play('turn');
   say(p.turn[settings.lang]);
 }
